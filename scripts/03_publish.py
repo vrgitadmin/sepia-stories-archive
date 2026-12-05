@@ -1,1 +1,40 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIwM19wdWJsaXNoIOKAlCBwdWJsaXNoaW5nIHN0ZXAgKFNLRUxFVE9OLCBEYXkgMSkuCgpQdWJsaXNoaW5nIGlzIERJU0FCTEVEIGluIHRoaXMgcGhhc2U6IC0tZHJ5LXJ1biBwcmludHMgdGhlIHBsYW5uZWQgcG9zdHMgYW5kCmV4aXRzIDAuIFJlYWwgcG9zdGluZyAoQmx1ZXNreSBEYXkgMiwgWCBhZnRlciB0aGUgT0F1dGggZ2F0ZSBvcGVucykgcGx1Z3MgaW4KYmVoaW5kIHRoZSBFTkFCTEVfUE9TVElORyBlbnYgZmxhZywgd2hpY2ggbXVzdCBzdGF5IHVuc2V0IGZvciBub3cuCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IG9zCgpST09UID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKU1RBVEVfUEFUSCA9IG9zLnBhdGguam9pbihST09ULCAiZGF0YSIsICJzdGF0ZS5qc29uIikKU0xPVFNfUEVSX1JVTiA9IDEKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tZHJ5LXJ1biIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsCiAgICAgICAgICAgICAgICAgICAgaGVscD0icHJpbnQgcGxhbm5lZCBwb3N0cyB3aXRob3V0IHNlbmRpbmcgYW55dGhpbmciKQogICAgYXJncyA9IGFwLnBhcnNlX2FyZ3MoKQogICAgc3RhdGUgPSBqc29uLmxvYWQob3BlbihTVEFURV9QQVRIKSkKICAgIHJlYWR5ID0gW2MgZm9yIGMgaW4gc3RhdGVbImNhbmRpZGF0ZXMiXSBpZiBjLmdldCgic3RhdHVzIikgPT0gImNhcHRpb25lZCJdCiAgICBpZiBub3QgYXJncy5kcnlfcnVuIGFuZCBvcy5lbnZpcm9uLmdldCgiRU5BQkxFX1BPU1RJTkciKSAhPSAiMSI6CiAgICAgICAgcHJpbnQoIlBvc3RpbmcgaXMgZGlzYWJsZWQgKERheSAxIHNrZWxldG9uKS4gVXNlIC0tZHJ5LXJ1bi4gTm90aGluZyBzZW50LiIpCiAgICAgICAgcmV0dXJuCiAgICBwbGFuID0gcmVhZHlbOlNMT1RTX1BFUl9SVU5dCiAgICBpZiBub3QgcGxhbjoKICAgICAgICBwcmludCgiW2RyeS1ydW5dIG5vIGNhcHRpb25lZCBjYW5kaWRhdGVzIHJlYWR5IHRvIHBvc3QuIikKICAgICAgICByZXR1cm4KICAgIGZvciBjIGluIHBsYW46CiAgICAgICAgcHJpbnQoZiJbZHJ5LXJ1bl0gd291bGQgcG9zdCBbe2NbJ3NvdXJjZSddfV0ge2MuZ2V0KCd5ZWFyJyl9IOKAlCB7Y1sndGl0bGUnXVs6NjBdfSIpCiAgICAgICAgcHJpbnQoZiIgICAgICAgICAgaW1hZ2U6IHtjLmdldCgncjJfdXJsJyl9IikKICAgICAgICBwcmludChmIiAgICAgICAgICBjYXB0aW9uOiB7Yy5nZXQoJ2NhcHRpb24nKX0iKQogICAgICAgIHByaW50KGYiICAgICAgICAgIGFsdDoge2MuZ2V0KCdhbHRfdGV4dCcpfSIpCiAgICBwcmludChmIltkcnktcnVuXSB7bGVuKHBsYW4pfSBwb3N0KHMpIHBsYW5uZWQ7IG5vdGhpbmcgd2FzIHB1Ymxpc2hlZC4iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""03_publish — publishing step (SKELETON, Day 1).
+
+Publishing is DISABLED in this phase: --dry-run prints the planned posts and
+exits 0. Real posting (Bluesky Day 2, X after the OAuth gate opens) plugs in
+behind the ENABLE_POSTING env flag, which must stay unset for now.
+"""
+import argparse
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATE_PATH = os.path.join(ROOT, "data", "state.json")
+SLOTS_PER_RUN = 1
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true",
+                    help="print planned posts without sending anything")
+    args = ap.parse_args()
+    state = json.load(open(STATE_PATH))
+    ready = [c for c in state["candidates"] if c.get("status") == "captioned"]
+    if not args.dry_run and os.environ.get("ENABLE_POSTING") != "1":
+        print("Posting is disabled (Day 1 skeleton). Use --dry-run. Nothing sent.")
+        return
+    plan = ready[:SLOTS_PER_RUN]
+    if not plan:
+        print("[dry-run] no captioned candidates ready to post.")
+        return
+    for c in plan:
+        print(f"[dry-run] would post [{c['source']}] {c.get('year')} — {c['title'][:60]}")
+        print(f"          image: {c.get('r2_url')}")
+        print(f"          caption: {c.get('caption')}")
+        print(f"          alt: {c.get('alt_text')}")
+    print(f"[dry-run] {len(plan)} post(s) planned; nothing was published.")
+
+
+if __name__ == "__main__":
+    main()
