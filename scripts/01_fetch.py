@@ -188,14 +188,13 @@ def process_candidate(cand, seen_ids):
                 img, w, h = img_o, img_o.size[0], img_o.size[1]
         except Exception:  # noqa: BLE001 - fall back to the preview silently
             pass
-    if max(img.size) > 3000:  # keep the 2x enhancement bounded
+    if max(img.size) > 3000:  # keep stored originals bounded
         img.thumbnail((3000, 3000), Image.LANCZOS)
-    img = enhance_image(img)
     w, h = img.size
     year = cand.get("year")
     key = f"{year or 'unknown'}/{slugify(cand['title'], cand['id'])}.jpg"
     buf = io.BytesIO()
-    img.save(buf, "JPEG", quality=90)
+    img.convert("RGB").save(buf, "JPEG", quality=90)
     raw = buf.getvalue()
     r2_url = r2_upload(key, raw)
     # Foundation for the future map/search site: WebP thumbnail (400px,
@@ -213,7 +212,6 @@ def process_candidate(cand, seen_ids):
     entry = dict(cand)
     entry.update({"width": w, "height": h, "r2_key": key, "r2_url": r2_url,
                   "thumb_url": thumb_url, "display_url": display_url,
-                  "enhanced": True,
                   "status": "candidate", "caption": None, "alt_text": None})
     return entry
 
