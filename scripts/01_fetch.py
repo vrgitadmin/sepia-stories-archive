@@ -119,6 +119,17 @@ def r2_upload(key, data, content_type="image/jpeg"):
     return None
 
 
+def make_webp(img, width, quality):
+    """Resize a copy of the PIL image to `width` px wide and return WebP bytes."""
+    im = img.convert("RGB")
+    if im.width > width:
+        im = im.resize((width, max(1, round(im.height * width / im.width))),
+                       Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "WEBP", quality=quality)
+    return buf.getvalue()
+
+
 def process_candidate(cand, seen_ids):
     """Download image, verify size with PIL, upload to R2, return state entry."""
     if cand["id"] in seen_ids or not title_is_photo(cand["title"]):
@@ -145,8 +156,21 @@ def process_candidate(cand, seen_ids):
         img.convert("RGB").save(buf, "JPEG", quality=90)
         raw = buf.getvalue()
     r2_url = r2_upload(key, raw)
+    # Foundation for the future map/search site: WebP thumbnail (400px,
+    # for grids) + display image (1024px, for detail pages), stored
+    # alongside the original in R2. Never backfill these later at scale.
+    base = key.rsplit(".", 1)[0]
+    thumb_url = display_url = None
+    try:
+        thumb_url = r2_upload(f"thumb/{base}.webp",
+                              make_webp(img, 400, 80), "image/webp")
+        display_url = r2_upload(f"disp/{base}.webp",
+                                make_webp(img, 1024, 82), "image/webp")
+    except Exception as e:  # noqa: BLE001
+        print(f"  webp variants failed for {key}: {e}", file=sys.stderr)
     entry = dict(cand)
     entry.update({"width": w, "height": h, "r2_key": key, "r2_url": r2_url,
+                  "thumb_url": thumb_url, "display_url": display_url,
                   "status": "candidate", "caption": None, "alt_text": None})
     return entry
 
