@@ -1,0 +1,56 @@
+{
+  "id": "commons-62ee46dfbc",
+  "source": "commons",
+  "title": "Aerial Photograph of Lower Manhattan in New York City - NARA - 7455641",
+  "year": 1926,
+  "year_end": 1926,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_Photograph_of_Lower_Manhattan_in_New_York_City_-_NARA_-_7455641.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Aerial_Photograph_of_Lower_Manhattan_in_New_York_City_-_NARA_-_7455641.jpg/1920px-Aerial_Photograph_of_Lower_Manhattan_in_New_York_City_-_NARA_-_7455641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Aerial_Photograph_of_Lower_Manhattan_in_New_York_City_-_NARA_-_7455641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 1448,
+  "r2_key": "1926/aerial-photograph-of-lower-manhattan-in-new-york.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/aerial-photograph-of-lower-manhattan-in-new-york.jpg",
+  "status": "captioned",
+  "caption": "May 26, 1926: An Army Air Service camera looks down on Lower Manhattan, New York City. Steam curls from rooftops as skyscrapers rise toward a harbor dotted with ships.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white aerial photograph of Lower Manhattan's dense blocks and skyscrapers, with steam rising from rooftops and a harbor full of boats beyond. Handwritten text along the bottom reads '(046-870N-14) (5-26-26-10A) (12-800) Lower Manhattan, New York City,' and a faint Air Service U.S. Army photo section stamp appears at lower left.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
+  "city": "New York City",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 40.7127281,
+  "lng": -74.0060152,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
