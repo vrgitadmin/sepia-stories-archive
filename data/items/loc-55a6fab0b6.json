@@ -1,0 +1,55 @@
+{
+  "id": "loc-55a6fab0b6",
+  "source": "loc",
+  "title": "East of the Jordan and Dead Sea. The grand colonnade [Jerash]",
+  "year": 1900,
+  "year_end": null,
+  "location": "extinct city, gerasa (extinct city), jordan, gerasa",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2019695332/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/matpc/05300/05348v.jpg#h=751&w=1024",
+  "width": 1024,
+  "height": 751,
+  "r2_key": "1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.jpg",
+  "status": "captioned",
+  "caption": "Jerash, Jordan, 1900: wind-bent trees frame the grand colonnade of ancient Gerasa, its Roman columns standing in open fields beyond a low stone wall and thick brush.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white stereograph showing two nearly identical views of a row of ancient stone columns across a grassy field at Jerash. Tall, windblown trees and dense brush fill the foreground.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
+  "city": "Jerash",
+  "country": "Jordan",
+  "country_code": "JO",
+  "lat": 32.278448,
+  "lng": 35.8896803,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
