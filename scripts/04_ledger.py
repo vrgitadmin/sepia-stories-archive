@@ -5,12 +5,14 @@ import json
 import os
 from datetime import datetime, timezone
 
+from _store import load_all
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_PATH = os.path.join(ROOT, "data", "state.json")
 
 
 def main():
-    state = json.load(open(STATE_PATH))
+    state = load_all()
     now = datetime.now(timezone.utc)
     cands = state.get("candidates", [])
     pubs = state.get("published", [])
@@ -28,7 +30,7 @@ def main():
             "thumb_url": c.get("thumb_url"),
             "display_url": c.get("display_url"),
             "caption": c.get("caption"), "alt_text": c.get("alt_text"),
-            "status": c.get("status"),
+            "status": c.get("status"), "channels": c.get("channels"),
         })
     ledger = {
         "generated_at": now.isoformat(),
