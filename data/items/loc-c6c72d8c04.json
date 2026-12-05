@@ -1,0 +1,55 @@
+{
+  "id": "loc-c6c72d8c04",
+  "source": "loc",
+  "title": "G.A.R. & C.S.A. ? Veterans, Gettysburg, Pa., 1913",
+  "year": 1913,
+  "year_end": null,
+  "location": "united states, gettysburg, pennsylvania",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2016851257/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/28200/28209v.jpg#h=737&w=1024",
+  "width": 1024,
+  "height": 737,
+  "r2_key": "1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
+  "status": "captioned",
+  "caption": "Gettysburg, Pennsylvania, 1913: five Civil War veterans stand hats in hand before the reunion tents, two of them clasping hands in the tall grass fifty years after the battle.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white photograph of five elderly, mostly bearded men in dark suits standing in tall grass in front of large canvas tents, most holding straw or felt hats. The second and third men from the left are shaking hands.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
+  "city": "Gettysburg",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 39.8308973,
+  "lng": -77.231012,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
