@@ -1,0 +1,55 @@
+{
+  "id": "loc-463681700c",
+  "source": "loc",
+  "title": "Interior of home of FSA (Farm Security Administration) client, potato farmer near Lille, Maine",
+  "year": 1940,
+  "year_end": null,
+  "location": "united states, maine, aroostook county, lille",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2017792488/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c03000/8c03600/8c03657v.jpg#h=789&w=1024",
+  "width": 1024,
+  "height": 789,
+  "r2_key": "1940/interior-of-home-of-fsa-farm-security-administra.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/interior-of-home-of-fsa-farm-security-administra.jpg",
+  "status": "captioned",
+  "caption": "Lille, Maine, 1940: a toddler sits still on a wooden chair in an FSA potato farmer's home. Behind is a Singer sewing machine, and the family's coats hang on the wall.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white photo of a farmhouse room with patterned wallpaper and linoleum floor, where a small child sits on a wooden chair in front of a Singer sewing machine. Around the room are coats on wall hooks, a high chair, a dresser with a mirror and clock, framed pictures, and a table covered in oilcloth.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/interior-of-home-of-fsa-farm-security-administra.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/interior-of-home-of-fsa-farm-security-administra.webp",
+  "city": "Lille",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 47.2800412,
+  "lng": -68.1097553,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
