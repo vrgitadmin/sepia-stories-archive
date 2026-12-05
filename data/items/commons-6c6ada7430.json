@@ -58,5 +58,13 @@
       "url": null
     }
   },
-  "list": "published"
+  "list": "published",
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-6c6ada7430.jpg",
+  "restored_posts": [
+    {
+      "platform": "x",
+      "url": "https://x.com/SepiaStoriesHQ/status/2129250269494182031",
+      "at": "2026-12-05T16:23:00Z"
+    }
+  ]
 }
