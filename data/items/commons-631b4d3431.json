@@ -1,0 +1,50 @@
+{
+  "id": "commons-631b4d3431",
+  "source": "commons",
+  "title": "Tcitp d085 street scene in tientsin",
+  "year": 1908,
+  "year_end": null,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tcitp_d085_street_scene_in_tientsin.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tcitp_d085_street_scene_in_tientsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tcitp_d085_street_scene_in_tientsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1365,
+  "height": 970,
+  "r2_key": "1908/tcitp-d085-street-scene-in-tientsin.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/tcitp-d085-street-scene-in-tientsin.jpg",
+  "status": "captioned",
+  "caption": "Tientsin (Tianjin), 1908: winter sun throws long shadows across a wide dirt street. A figure in a dark cloak strides past bare trees in protective frames, beside a brick building with tall arched windows.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/tcitp-d085-street-scene-in-tientsin.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/tcitp-d085-street-scene-in-tientsin.webp",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
