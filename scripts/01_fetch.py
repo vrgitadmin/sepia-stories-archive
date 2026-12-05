@@ -20,6 +20,8 @@ from datetime import datetime, timezone
 
 from PIL import Image
 
+from _store import load_all, save_all
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_PATH = os.path.join(ROOT, "data", "state.json")
 TARGET_TOTAL = 30
@@ -269,8 +271,7 @@ def fetch_commons(want):
 
 
 def main():
-    state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {
-        "version": 1, "updated_at": None, "candidates": [], "published": []}
+    state = load_all()
     seen = {c["id"] for c in state["candidates"]}
     need = TARGET_TOTAL - len(state["candidates"])
     if need <= 0:
@@ -289,9 +290,7 @@ def main():
             print(f"  + [{entry['source']}] {entry['title'][:60]} "
                   f"({entry['width']}x{entry['height']}, {entry.get('year')}) "
                   f"r2={'ok' if entry['r2_url'] else 'FAILED'}")
-    state["updated_at"] = datetime.now(timezone.utc).isoformat()
-    with open(STATE_PATH, "w") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
+    save_all(state)
     print(f"Done. Added {added}; total candidates = {len(state['candidates'])}")
 
 
