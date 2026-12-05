@@ -1,0 +1,55 @@
+{
+  "id": "loc-4458319a78",
+  "source": "loc",
+  "title": "Posters. One of the posters used by the American Red Cross Child Welfare Department in it's work. The artist, Miss A.M. Upjohn, is a member of the American Red Cross personnel in Paris",
+  "year": 1914,
+  "year_end": null,
+  "location": "",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2017684953/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/anrc/19900/19982v.jpg#h=1024&w=746",
+  "width": 746,
+  "height": 1024,
+  "r2_key": "1914/posters-one-of-the-posters-used-by-the-american-.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1914/posters-one-of-the-posters-used-by-the-american-.jpg",
+  "status": "captioned",
+  "caption": "1914: In a snowy wood, children in wooden clogs gather firewood, one boy kneeling to bundle sticks. A poster by A.M. Upjohn for the American Red Cross Child Welfare Department.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white photograph of an illustrated poster showing four children in winter clothes and wooden clogs gathering firewood in a snowy forest. Three stand beside a tall stack of bundled sticks while a fourth kneels in the foreground holding a bundle; the artwork is signed \"A.M. Upjohn.\"",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1914/posters-one-of-the-posters-used-by-the-american-.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1914/posters-one-of-the-posters-used-by-the-american-.webp",
+  "city": "Paris",
+  "country": "France",
+  "country_code": "FR",
+  "lat": 48.8588897,
+  "lng": 2.320041,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
