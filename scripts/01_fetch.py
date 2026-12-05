@@ -1,1 +1,275 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIwMV9mZXRjaCDigJQgY29sbGVjdCBwdWJsaWMtZG9tYWluIGhpc3RvcmljYWwgcGhvdG8gY2FuZGlkYXRlcy4KClNvdXJjZXM6IExpYnJhcnkgb2YgQ29uZ3Jlc3MgSlNPTiBBUEkgKyBXaWtpbWVkaWEgQ29tbW9ucyBBUEkuCkhhcmQgZmlsdGVyczogbG9uZyBlZGdlIDwgMTAwMHB4IHJlamVjdGVkOyBub24tcGhvdG8gdGl0bGUga2V5d29yZHMgcmVqZWN0ZWQ7CkNvbW1vbnMgZnV6enkgZGF0ZXMgKGNpcmNhIC8gYmV0d2VlbikgcGFyc2VkIGludG8geWVhciByYW5nZXMuCk9yaWdpbmFscyBhcmUgdXBsb2FkZWQgdG8gdGhlIENsb3VkZmxhcmUgUjIgYnVja2V0IGBzZXBpYS1hcmNoaXZlYAooaWYgQ0YgY3JlZGVudGlhbHMgYXJlIGF2YWlsYWJsZSk7IG9ubHkgUjIgVVJMcyArIG1ldGFkYXRhIGdvIGludG8gc3RhdGUuanNvbi4KT3JpZ2luYWxzIE5FVkVSIGVudGVyIGdpdC4KIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBpbwppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHJlCmltcG9ydCBzeXMKaW1wb3J0IHVybGxpYi5wYXJzZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCgpmcm9tIFBJTCBpbXBvcnQgSW1hZ2UKClJPT1QgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQpTVEFURV9QQVRIID0gb3MucGF0aC5qb2luKFJPT1QsICJkYXRhIiwgInN0YXRlLmpzb24iKQpUQVJHRVRfVE9UQUwgPSAzMApOT05fUEhPVE9fV09SRFMgPSBbIm1hcCIsICJkb2N1bWVudCIsICJsZXR0ZXIiLCAibWFudXNjcmlwdCIsICJkaWFncmFtIiwKICAgICAgICAgICAgICAgICAgICJibHVlcHJpbnQiLCAiY2hhcnQiLCAiZHJhd2luZyIsICJwYWludGluZyIsICJwb3N0ZXIiLAogICAgICAgICAgICAgICAgICAgImNhcnRvb24iLCAiY2VydGlmaWNhdGUiLCAibmV3c3BhcGVyIiwgInBhZ2UiLCAidGV4dCIsCiAgICAgICAgICAgICAgICAgICAib2lsIG9uIGNhbnZhcyIsICJ3YXRlcmNvbG9yIiwgIndhdGVyY29sb3VyIiwgImVuZ3JhdmluZyIsCiAgICAgICAgICAgICAgICAgICAibGl0aG9ncmFwaCIsICJldGNoaW5nIiwgImZyZXNjbyIsICJ0ZW1wZXJhIl0KVUEgPSB7IlVzZXItQWdlbnQiOiAiU2VwaWFTdG9yaWVzQm90LzAuMSAoaGlzdG9yaWNhbCBwaG90byBhcmNoaXZlKSJ9CgoKZGVmIGh0dHBfZ2V0KHVybCwgdGltZW91dD0zMCwgbWF4X2J5dGVzPU5vbmUsIGRlYWRsaW5lX3M9Tm9uZSk6CiAgICBpbXBvcnQgdGltZQogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGhlYWRlcnM9VUEpCiAgICBzdGFydCA9IHRpbWUudGltZSgpCiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PXRpbWVvdXQpIGFzIHJlc3A6CiAgICAgICAgaWYgbWF4X2J5dGVzIGlzIE5vbmU6CiAgICAgICAgICAgIHJldHVybiByZXNwLnJlYWQoKQogICAgICAgIGNodW5rcywgZ290ID0gW10sIDAKICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICBpZiBkZWFkbGluZV9zIGFuZCB0aW1lLnRpbWUoKSAtIHN0YXJ0ID4gZGVhZGxpbmVfczoKICAgICAgICAgICAgICAgIHJhaXNlIFRpbWVvdXRFcnJvcihmImRvd25sb2FkIGRlYWRsaW5lIHtkZWFkbGluZV9zfXMgZXhjZWVkZWQiKQogICAgICAgICAgICBjaHVuayA9IHJlc3AucmVhZCg2NTUzNikKICAgICAgICAgICAgaWYgbm90IGNodW5rOgogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgY2h1bmtzLmFwcGVuZChjaHVuaykKICAgICAgICAgICAgZ290ICs9IGxlbihjaHVuaykKICAgICAgICAgICAgaWYgZ290ID4gbWF4X2J5dGVzOgogICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmImRvd25sb2FkIGV4Y2VlZHMge21heF9ieXRlc30gYnl0ZXMiKQogICAgICAgIHJldHVybiBiIiIuam9pbihjaHVua3MpCgoKZGVmIGdldF9qc29uKHVybCwgcmV0cmllcz0zKToKICAgIGltcG9ydCB0aW1lCiAgICBsYXN0ID0gTm9uZQogICAgZm9yIGkgaW4gcmFuZ2UocmV0cmllcyk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4ganNvbi5sb2FkcyhodHRwX2dldCh1cmwsIHRpbWVvdXQ9MzApLmRlY29kZSgidXRmLTgiKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgICAgICBsYXN0ID0gZQogICAgICAgICAgICB0aW1lLnNsZWVwKDIgKiAoaSArIDEpKQogICAgcmFpc2UgbGFzdAoKCmRlZiBzbHVnaWZ5KHRleHQsIGZhbGxiYWNrKToKICAgIHMgPSByZS5zdWIociJbXmEtejAtOV0rIiwgIi0iLCAodGV4dCBvciAiIikubG93ZXIoKSkuc3RyaXAoIi0iKQogICAgcmV0dXJuIChzWzo0OF0gb3IgZmFsbGJhY2spCgoKZGVmIHBhcnNlX3llYXJfcmFuZ2UodGV4dCk6CiAgICAiIiJQYXJzZSAnY2lyY2EgMTkxMCcsICdiZXR3ZWVuIDE5MDAgYW5kIDE5MTAnLCAnMTkwOScgLT4gKHN0YXJ0LCBlbmR8Tm9uZSkuIiIiCiAgICBpZiBub3QgdGV4dDoKICAgICAgICByZXR1cm4gTm9uZSwgTm9uZQogICAgeWVhcnMgPSBbaW50KHkpIGZvciB5IGluIHJlLmZpbmRhbGwociJcYigxWzY3ODldXGRcZHwyMFswLTJdXGQpXGIiLCBzdHIodGV4dCkpXQogICAgaWYgbm90IHllYXJzOgogICAgICAgIHJldHVybiBOb25lLCBOb25lCiAgICBpZiBsZW4oeWVhcnMpID49IDI6CiAgICAgICAgcmV0dXJuIG1pbih5ZWFycyksIG1heCh5ZWFycykKICAgIHJldHVybiB5ZWFyc1swXSwgTm9uZQoKCmRlZiB0aXRsZV9pc19waG90byh0aXRsZSk6CiAgICB0ID0gKHRpdGxlIG9yICIiKS5sb3dlcigpCiAgICByZXR1cm4gbm90IGFueShyZS5zZWFyY2gocmYiXGJ7d31cYiIsIHQpIGZvciB3IGluIE5PTl9QSE9UT19XT1JEUykKCgojIC0tLS0tLS0tLS0gQ2xvdWRmbGFyZSBSMiB1cGxvYWQgKG9wdGlvbmFsOyBuZWVkcyBzdXJyb2dhdGUgaGVscGVyIGxvY2FsbHkKIyBvciBSMiBTMyBjcmVkcyBpbiBBY3Rpb25zKS4gUmV0dXJucyBwdWJsaWMgVVJMIG9yIE5vbmUuIC0tLS0tLS0tLS0KQ0ZfSEVMUEVSX0RJUlMgPSBbIi9vcHQvbXVzZS9za2lsbHMvY3VzdG9tLWNvbm5lY3Rvci1zZXR1cC9iaW4iXQpDRl9BQ0NPVU5UID0gb3MuZW52aXJvbi5nZXQoIkNGX0FDQ09VTlRfSUQiLCAiMzA0ZGQ3ZjIzZWU5N2I1ZGMxMmE4M2RmY2JiYTk3NzYiKQpSMl9CVUNLRVQgPSAic2VwaWEtYXJjaGl2ZSIKUjJfUFVCTElDX0JBU0UgPSBvcy5lbnZpcm9uLmdldCgKICAgICJSMl9QVUJMSUNfQkFTRSIsICJodHRwczovL3B1Yi0yYWVjMDk5NWU5YTM0ODBiYTA0MmU1Y2ZmMDc0ZTI2MC5yMi5kZXYiKQoKCmRlZiByMl91cGxvYWQoa2V5LCBkYXRhLCBjb250ZW50X3R5cGU9ImltYWdlL2pwZWciKToKICAgIGZvciBkIGluIENGX0hFTFBFUl9ESVJTOgogICAgICAgIGlmIG9zLnBhdGguZXhpc3RzKG9zLnBhdGguam9pbihkLCAiZHluYW1pY19jcmVkZW50aWFscy5weSIpKToKICAgICAgICAgICAgc3lzLnBhdGguaW5zZXJ0KDAsIGQpCiAgICAgICAgICAgIGJyZWFrCiAgICBlbHNlOgogICAgICAgIHJldHVybiBOb25lCiAgICB0cnk6CiAgICAgICAgZnJvbSBkeW5hbWljX2NyZWRlbnRpYWxzIGltcG9ydCBhZGRfc3Vycm9nYXRlX3RvX3JlcXVlc3QKICAgICAgICB1cmwgPSAoZiJodHRwczovL2FwaS5jbG91ZGZsYXJlLmNvbS9jbGllbnQvdjQvYWNjb3VudHMve0NGX0FDQ09VTlR9IgogICAgICAgICAgICAgICBmIi9yMi9idWNrZXRzL3tSMl9CVUNLRVR9L29iamVjdHMve3VybGxpYi5wYXJzZS5xdW90ZShrZXksIHNhZmU9Jy8nKX0iKQogICAgICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodXJsLCBtZXRob2Q9IlBVVCIsIGRhdGE9ZGF0YSkKICAgICAgICByZXEuYWRkX2hlYWRlcigiQ29udGVudC1UeXBlIiwgY29udGVudF90eXBlKQogICAgICAgIGFkZF9zdXJyb2dhdGVfdG9fcmVxdWVzdChyZXEsICJjdXN0b20uY2xvdWRmbGFyZSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFsbG93ZWRfaG9zdHM9WyJhcGkuY2xvdWRmbGFyZS5jb20iXSkKICAgICAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTYwKSBhcyByZXNwOgogICAgICAgICAgICBib2R5ID0ganNvbi5sb2FkcyhyZXNwLnJlYWQoKS5kZWNvZGUoInV0Zi04IikpCiAgICAgICAgaWYgYm9keS5nZXQoInN1Y2Nlc3MiKToKICAgICAgICAgICAgcmV0dXJuIGYie1IyX1BVQkxJQ19CQVNFfS97a2V5fSIKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogICMgbm9xYTogQkxFMDAxCiAgICAgICAgcHJpbnQoZiIgIFIyIHVwbG9hZCBmYWlsZWQgZm9yIHtrZXl9OiB7ZX0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICByZXR1cm4gTm9uZQoKCmRlZiBwcm9jZXNzX2NhbmRpZGF0ZShjYW5kLCBzZWVuX2lkcyk6CiAgICAiIiJEb3dubG9hZCBpbWFnZSwgdmVyaWZ5IHNpemUgd2l0aCBQSUwsIHVwbG9hZCB0byBSMiwgcmV0dXJuIHN0YXRlIGVudHJ5LiIiIgogICAgaWYgY2FuZFsiaWQiXSBpbiBzZWVuX2lkcyBvciBub3QgdGl0bGVfaXNfcGhvdG8oY2FuZFsidGl0bGUiXSk6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGlmIGNhbmQuZ2V0KCJ5ZWFyIikgYW5kIGNhbmRbInllYXIiXSA+IDE5NTA6CiAgICAgICAgcHJpbnQoZiIgIHNraXAge2NhbmRbJ2lkJ119OiBub3QgaGlzdG9yaWNhbCAoeWVhciB7Y2FuZFsneWVhciddfSkiLAogICAgICAgICAgICAgIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gTm9uZQogICAgdHJ5OgogICAgICAgIHJhdyA9IGh0dHBfZ2V0KGNhbmRbImltYWdlX3VybCJdLCB0aW1lb3V0PTIwLCBtYXhfYnl0ZXM9MTJfMDAwXzAwMCwKICAgICAgICAgICAgICAgICAgICAgICBkZWFkbGluZV9zPTQwKQogICAgICAgIGltZyA9IEltYWdlLm9wZW4oaW8uQnl0ZXNJTyhyYXcpKQogICAgICAgIHcsIGggPSBpbWcuc2l6ZQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEKICAgICAgICBwcmludChmIiAgc2tpcCB7Y2FuZFsnaWQnXX06IGRvd25sb2FkL2luc3BlY3QgZmFpbGVkOiB7ZX0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGlmIG1heCh3LCBoKSA8IDEwMDA6CiAgICAgICAgcHJpbnQoZiIgIHNraXAge2NhbmRbJ2lkJ119OiB0b28gc21hbGwge3d9eHtofSIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gTm9uZQogICAgeWVhciA9IGNhbmQuZ2V0KCJ5ZWFyIikKICAgIGtleSA9IGYie3llYXIgb3IgJ3Vua25vd24nfS97c2x1Z2lmeShjYW5kWyd0aXRsZSddLCBjYW5kWydpZCddKX0uanBnIgogICAgaWYgaW1nLmZvcm1hdCAhPSAiSlBFRyI6CiAgICAgICAgYnVmID0gaW8uQnl0ZXNJTygpCiAgICAgICAgaW1nLmNvbnZlcnQoIlJHQiIpLnNhdmUoYnVmLCAiSlBFRyIsIHF1YWxpdHk9OTApCiAgICAgICAgcmF3ID0gYnVmLmdldHZhbHVlKCkKICAgIHIyX3VybCA9IHIyX3VwbG9hZChrZXksIHJhdykKICAgIGVudHJ5ID0gZGljdChjYW5kKQogICAgZW50cnkudXBkYXRlKHsid2lkdGgiOiB3LCAiaGVpZ2h0IjogaCwgInIyX2tleSI6IGtleSwgInIyX3VybCI6IHIyX3VybCwKICAgICAgICAgICAgICAgICAgInN0YXR1cyI6ICJjYW5kaWRhdGUiLCAiY2FwdGlvbiI6IE5vbmUsICJhbHRfdGV4dCI6IE5vbmV9KQogICAgcmV0dXJuIGVudHJ5CgoKZGVmIGZldGNoX2xvYyh3YW50KToKICAgIG91dCA9IFtdCiAgICBmb3IgcGFnZSBpbiByYW5nZSgxLCA2KToKICAgICAgICB1cmwgPSAoImh0dHBzOi8vd3d3LmxvYy5nb3YvcGhvdG9zLz9mbz1qc29uJmM9NTAiCiAgICAgICAgICAgICAgIGYiJnNwPXtwYWdlfSZhdD1yZXN1bHRzLHBhZ2luYXRpb24iKQogICAgICAgIHRyeToKICAgICAgICAgICAgZGF0YSA9IGdldF9qc29uKHVybCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgICAgICBwcmludChmIkxPQyBwYWdlIHtwYWdlfSBmYWlsZWQ6IHtlfSIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICAgICAgYnJlYWsKICAgICAgICBmb3IgciBpbiBkYXRhLmdldCgicmVzdWx0cyIsIFtdKToKICAgICAgICAgICAgaWYgci5nZXQoImFjY2Vzc19yZXN0cmljdGVkIik6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpdGVtX3VybCA9IHIuZ2V0KCJ1cmwiKSBvciByLmdldCgiaWQiKQogICAgICAgICAgICBpbWcgPSByLmdldCgiaW1hZ2VfdXJsIikKICAgICAgICAgICAgaWYgaXNpbnN0YW5jZShpbWcsIGxpc3QpOiAgIyBMT0Mgc29tZXRpbWVzIHJldHVybnMgYSBsaXN0IG9mIHNpemVzCiAgICAgICAgICAgICAgICBpbWcgPSBpbWdbLTFdIGlmIGltZyBlbHNlIE5vbmUKICAgICAgICAgICAgaWYgaXNpbnN0YW5jZShpbWcsIHN0cikgYW5kIGltZy5zdGFydHN3aXRoKCJbIik6CiAgICAgICAgICAgICAgICBwYXJ0cyA9IHJlLmZpbmRhbGwociJodHRwcz86Ly9bXlxzJ1xdXCJdKyIsIGltZykKICAgICAgICAgICAgICAgIGltZyA9IHBhcnRzWy0xXSBpZiBwYXJ0cyBlbHNlIE5vbmUKICAgICAgICAgICAgaWYgbm90IGltZyBvciBub3QgaXRlbV91cmw6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB5ZWFyLCB5ZWFyX2VuZCA9IHBhcnNlX3llYXJfcmFuZ2Uoci5nZXQoImRhdGUiKSBvciAiIikKICAgICAgICAgICAgbG9jcyA9IHIuZ2V0KCJsb2NhdGlvbiIpIG9yIFtdCiAgICAgICAgICAgIG91dC5hcHBlbmQoewogICAgICAgICAgICAgICAgImlkIjogImxvYy0iICsgaGFzaGxpYi5zaGExKGl0ZW1fdXJsLmVuY29kZSgpKS5oZXhkaWdlc3QoKVs6MTBdLAogICAgICAgICAgICAgICAgInNvdXJjZSI6ICJsb2MiLAogICAgICAgICAgICAgICAgInRpdGxlIjogKHIuZ2V0KCJ0aXRsZSIpIG9yICJVbnRpdGxlZCIpLnN0cmlwKCksCiAgICAgICAgICAgICAgICAieWVhciI6IHllYXIsICJ5ZWFyX2VuZCI6IHllYXJfZW5kLAogICAgICAgICAgICAgICAgImxvY2F0aW9uIjogIiwgIi5qb2luKGxvY3MpIGlmIGlzaW5zdGFuY2UobG9jcywgbGlzdCkgZWxzZSBzdHIobG9jcyksCiAgICAgICAgICAgICAgICAic291cmNlX25hbWUiOiAiTGlicmFyeSBvZiBDb25ncmVzcywgUHJpbnRzICYgUGhvdG9ncmFwaHMgRGl2aXNpb24iLAogICAgICAgICAgICAgICAgImxpY2Vuc2UiOiAiUHVibGljIGRvbWFpbiIsCiAgICAgICAgICAgICAgICAic291cmNlX3VybCI6IGl0ZW1fdXJsLAogICAgICAgICAgICAgICAgImltYWdlX3VybCI6IGltZywKICAgICAgICAgICAgfSkKICAgICAgICAgICAgaWYgbGVuKG91dCkgPj0gd2FudCAqIDI6CiAgICAgICAgICAgICAgICByZXR1cm4gb3V0CiAgICByZXR1cm4gb3V0CgoKZGVmIGZldGNoX2NvbW1vbnMod2FudCk6CiAgICBvdXQgPSBbXQogICAgcXVlcmllcyA9IFsKICAgICAgICAic3RyZWV0IHNjZW5lIHBob3RvZ3JhcGggLXBhaW50aW5nIC1kcmF3aW5nIC1wb3N0ZXIgLW1hcCIsCiAgICAgICAgImNpdHkgc3RyZWV0IHBob3RvZ3JhcGggMTkwNSAtcGFpbnRpbmcgLWRyYXdpbmciLAogICAgICAgICJtYXJrZXQgcGhvdG9ncmFwaCAxOTEwIC1wYWludGluZyAtZHJhd2luZyIsCiAgICAgICAgImhhcmJvciBwaG90b2dyYXBoIDE5MDAgLXBhaW50aW5nIC1kcmF3aW5nIiwKICAgIF0KICAgIGZvciBxIGluIHF1ZXJpZXM6CiAgICAgICAgcGFyYW1zID0gewogICAgICAgICAgICAiYWN0aW9uIjogInF1ZXJ5IiwgImZvcm1hdCI6ICJqc29uIiwKICAgICAgICAgICAgImdlbmVyYXRvciI6ICJzZWFyY2giLCAiZ3NybmFtZXNwYWNlIjogNiwgImdzcmxpbWl0IjogNTAsCiAgICAgICAgICAgICJnc3JzZWFyY2giOiBxICsgIiBmaWxldHlwZTpiaXRtYXAiLAogICAgICAgICAgICAicHJvcCI6ICJpbWFnZWluZm8iLCAiaWlwcm9wIjogInVybHxzaXplfGV4dG1ldGFkYXRhIiwKICAgICAgICAgICAgImlpdXJsd2lkdGgiOiAxNjAwLAogICAgICAgIH0KICAgICAgICB1cmwgPSAiaHR0cHM6Ly9jb21tb25zLndpa2ltZWRpYS5vcmcvdy9hcGkucGhwPyIgKyB1cmxsaWIucGFyc2UudXJsZW5jb2RlKHBhcmFtcykKICAgICAgICB0cnk6CiAgICAgICAgICAgIGRhdGEgPSBnZXRfanNvbih1cmwpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEKICAgICAgICAgICAgcHJpbnQoZiJDb21tb25zIHNlYXJjaCBmYWlsZWQ6IHtlfSIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICAgICAgY29udGludWUKICAgICAgICBwYWdlcyA9IChkYXRhLmdldCgicXVlcnkiKSBvciB7fSkuZ2V0KCJwYWdlcyIpIG9yIHt9CiAgICAgICAgZm9yIHAgaW4gcGFnZXMudmFsdWVzKCk6CiAgICAgICAgICAgIGlpID0gKHAuZ2V0KCJpbWFnZWluZm8iKSBvciBbe31dKVswXQogICAgICAgICAgICBpZiBub3QgaWkuZ2V0KCJ1cmwiKToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIG1ldGEgPSBpaS5nZXQoImV4dG1ldGFkYXRhIikgb3Ige30KICAgICAgICAgICAgbGljID0gKG1ldGEuZ2V0KCJMaWNlbnNlU2hvcnROYW1lIikgb3Ige30pLmdldCgidmFsdWUiLCAiIikKICAgICAgICAgICAgaWYgbm90IGFueShrIGluIGxpYyBmb3IgayBpbiAoIlB1YmxpYyBkb21haW4iLCAiQ0MwIiwgIkNDIEJZIikpOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgZGF0ZV9yYXcgPSAobWV0YS5nZXQoIkRhdGVUaW1lT3JpZ2luYWwiKSBvciB7fSkuZ2V0KCJ2YWx1ZSIsICIiKQogICAgICAgICAgICB5ZWFyLCB5ZWFyX2VuZCA9IHBhcnNlX3llYXJfcmFuZ2UocmUuc3ViKHIiPFtePl0rPiIsICIgIiwgZGF0ZV9yYXcpKQogICAgICAgICAgICB0aXRsZSA9IHJlLnN1YihyIl5GaWxlOiIsICIiLCBwLmdldCgidGl0bGUiLCAiIikpLnJzcGxpdCgiLiIsIDEpWzBdCiAgICAgICAgICAgIG91dC5hcHBlbmQoewogICAgICAgICAgICAgICAgImlkIjogImNvbW1vbnMtIiArIGhhc2hsaWIuc2hhMShpaVsidXJsIl0uZW5jb2RlKCkpLmhleGRpZ2VzdCgpWzoxMF0sCiAgICAgICAgICAgICAgICAic291cmNlIjogImNvbW1vbnMiLAogICAgICAgICAgICAgICAgInRpdGxlIjogdGl0bGUucmVwbGFjZSgiXyIsICIgIiksCiAgICAgICAgICAgICAgICAieWVhciI6IHllYXIsICJ5ZWFyX2VuZCI6IHllYXJfZW5kLAogICAgICAgICAgICAgICAgImxvY2F0aW9uIjogIiIsCiAgICAgICAgICAgICAgICAic291cmNlX25hbWUiOiAiV2lraW1lZGlhIENvbW1vbnMiLAogICAgICAgICAgICAgICAgImxpY2Vuc2UiOiBsaWMsCiAgICAgICAgICAgICAgICAic291cmNlX3VybCI6IGlpLmdldCgiZGVzY3JpcHRpb251cmwiLCAiIiksCiAgICAgICAgICAgICAgICAjIGRvd25sb2FkIHRoZSAxNjAwcHggdGh1bWIgKGZhc3QsIHN0aWxsID49MTAwMHB4IGxvbmcgZWRnZSk7CiAgICAgICAgICAgICAgICAjIHRoZSBmdWxsIG9yaWdpbmFsIHN0YXlzIGxpbmtlZCBhcyBpbWFnZV91cmxfb3JpZ2luYWwKICAgICAgICAgICAgICAgICJpbWFnZV91cmwiOiBpaS5nZXQoInRodW1idXJsIikgb3IgaWlbInVybCJdLAogICAgICAgICAgICAgICAgImltYWdlX3VybF9vcmlnaW5hbCI6IGlpWyJ1cmwiXSwKICAgICAgICAgICAgfSkKICAgICAgICBpZiBsZW4ob3V0KSA+PSB3YW50ICogMjoKICAgICAgICAgICAgYnJlYWsKICAgIHJldHVybiBvdXQKCgpkZWYgbWFpbigpOgogICAgc3RhdGUgPSBqc29uLmxvYWQob3BlbihTVEFURV9QQVRIKSkgaWYgb3MucGF0aC5leGlzdHMoU1RBVEVfUEFUSCkgZWxzZSB7CiAgICAgICAgInZlcnNpb24iOiAxLCAidXBkYXRlZF9hdCI6IE5vbmUsICJjYW5kaWRhdGVzIjogW10sICJwdWJsaXNoZWQiOiBbXX0KICAgIHNlZW4gPSB7Y1siaWQiXSBmb3IgYyBpbiBzdGF0ZVsiY2FuZGlkYXRlcyJdfQogICAgbmVlZCA9IFRBUkdFVF9UT1RBTCAtIGxlbihzdGF0ZVsiY2FuZGlkYXRlcyJdKQogICAgaWYgbmVlZCA8PSAwOgogICAgICAgIHByaW50KGYiQWxyZWFkeSBoYXZlIHtsZW4oc3RhdGVbJ2NhbmRpZGF0ZXMnXSl9IGNhbmRpZGF0ZXM7IG5vdGhpbmcgdG8gZG8uIikKICAgICAgICByZXR1cm4KICAgIHBvb2wgPSBmZXRjaF9sb2MobmVlZCkgKyBmZXRjaF9jb21tb25zKG5lZWQpCiAgICBhZGRlZCA9IDAKICAgIGZvciBjYW5kIGluIHBvb2w6CiAgICAgICAgaWYgbGVuKHN0YXRlWyJjYW5kaWRhdGVzIl0pID49IFRBUkdFVF9UT1RBTDoKICAgICAgICAgICAgYnJlYWsKICAgICAgICBlbnRyeSA9IHByb2Nlc3NfY2FuZGlkYXRlKGNhbmQsIHNlZW4pCiAgICAgICAgaWYgZW50cnk6CiAgICAgICAgICAgIHN0YXRlWyJjYW5kaWRhdGVzIl0uYXBwZW5kKGVudHJ5KQogICAgICAgICAgICBzZWVuLmFkZChlbnRyeVsiaWQiXSkKICAgICAgICAgICAgYWRkZWQgKz0gMQogICAgICAgICAgICBwcmludChmIiAgKyBbe2VudHJ5Wydzb3VyY2UnXX1dIHtlbnRyeVsndGl0bGUnXVs6NjBdfSAiCiAgICAgICAgICAgICAgICAgIGYiKHtlbnRyeVsnd2lkdGgnXX14e2VudHJ5WydoZWlnaHQnXX0sIHtlbnRyeS5nZXQoJ3llYXInKX0pICIKICAgICAgICAgICAgICAgICAgZiJyMj17J29rJyBpZiBlbnRyeVsncjJfdXJsJ10gZWxzZSAnRkFJTEVEJ30iKQogICAgc3RhdGVbInVwZGF0ZWRfYXQiXSA9IGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpLmlzb2Zvcm1hdCgpCiAgICB3aXRoIG9wZW4oU1RBVEVfUEFUSCwgInciKSBhcyBmOgogICAgICAgIGpzb24uZHVtcChzdGF0ZSwgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKICAgIHByaW50KGYiRG9uZS4gQWRkZWQge2FkZGVkfTsgdG90YWwgY2FuZGlkYXRlcyA9IHtsZW4oc3RhdGVbJ2NhbmRpZGF0ZXMnXSl9IikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""01_fetch — collect public-domain historical photo candidates.
+
+Sources: Library of Congress JSON API + Wikimedia Commons API.
+Hard filters: long edge < 1000px rejected; non-photo title keywords rejected;
+Commons fuzzy dates (circa / between) parsed into year ranges.
+Originals are uploaded to the Cloudflare R2 bucket `sepia-archive`
+(if CF credentials are available); only R2 URLs + metadata go into state.json.
+Originals NEVER enter git.
+"""
+import hashlib
+import io
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATE_PATH = os.path.join(ROOT, "data", "state.json")
+TARGET_TOTAL = 30
+NON_PHOTO_WORDS = ["map", "document", "letter", "manuscript", "diagram",
+                   "blueprint", "chart", "drawing", "painting", "poster",
+                   "cartoon", "certificate", "newspaper", "page", "text",
+                   "oil on canvas", "watercolor", "watercolour", "engraving",
+                   "lithograph", "etching", "fresco", "tempera"]
+UA = {"User-Agent": "SepiaStoriesBot/0.1 (historical photo archive)"}
+
+
+def http_get(url, timeout=30, max_bytes=None, deadline_s=None):
+    import time
+    req = urllib.request.Request(url, headers=UA)
+    start = time.time()
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        if max_bytes is None:
+            return resp.read()
+        chunks, got = [], 0
+        while True:
+            if deadline_s and time.time() - start > deadline_s:
+                raise TimeoutError(f"download deadline {deadline_s}s exceeded")
+            chunk = resp.read(65536)
+            if not chunk:
+                break
+            chunks.append(chunk)
+            got += len(chunk)
+            if got > max_bytes:
+                raise ValueError(f"download exceeds {max_bytes} bytes")
+        return b"".join(chunks)
+
+
+def get_json(url, retries=3):
+    import time
+    last = None
+    for i in range(retries):
+        try:
+            return json.loads(http_get(url, timeout=30).decode("utf-8"))
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 * (i + 1))
+    raise last
+
+
+def slugify(text, fallback):
+    s = re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")
+    return (s[:48] or fallback)
+
+
+def parse_year_range(text):
+    """Parse 'circa 1910', 'between 1900 and 1910', '1909' -> (start, end|None)."""
+    if not text:
+        return None, None
+    years = [int(y) for y in re.findall(r"\b(1[6789]\d\d|20[0-2]\d)\b", str(text))]
+    if not years:
+        return None, None
+    if len(years) >= 2:
+        return min(years), max(years)
+    return years[0], None
+
+
+def title_is_photo(title):
+    t = (title or "").lower()
+    return not any(re.search(rf"\b{w}\b", t) for w in NON_PHOTO_WORDS)
+
+
+# ---------- Cloudflare R2 upload (optional; needs surrogate helper locally
+# or R2 S3 creds in Actions). Returns public URL or None. ----------
+CF_HELPER_DIRS = ["/opt/muse/skills/custom-connector-setup/bin"]
+CF_ACCOUNT = os.environ.get("CF_ACCOUNT_ID", "304dd7f23ee97b5dc12a83dfcbba9776")
+R2_BUCKET = "sepia-archive"
+R2_PUBLIC_BASE = os.environ.get(
+    "R2_PUBLIC_BASE", "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev")
+
+
+def r2_upload(key, data, content_type="image/jpeg"):
+    for d in CF_HELPER_DIRS:
+        if os.path.exists(os.path.join(d, "dynamic_credentials.py")):
+            sys.path.insert(0, d)
+            break
+    else:
+        return None
+    try:
+        from dynamic_credentials import add_surrogate_to_request
+        url = (f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}"
+               f"/r2/buckets/{R2_BUCKET}/objects/{urllib.parse.quote(key, safe='/')}")
+        req = urllib.request.Request(url, method="PUT", data=data)
+        req.add_header("Content-Type", content_type)
+        add_surrogate_to_request(req, "custom.cloudflare",
+                                 allowed_hosts=["api.cloudflare.com"])
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+        if body.get("success"):
+            return f"{R2_PUBLIC_BASE}/{key}"
+    except Exception as e:  # noqa: BLE001
+        print(f"  R2 upload failed for {key}: {e}", file=sys.stderr)
+    return None
+
+
+def process_candidate(cand, seen_ids):
+    """Download image, verify size with PIL, upload to R2, return state entry."""
+    if cand["id"] in seen_ids or not title_is_photo(cand["title"]):
+        return None
+    if cand.get("year") and cand["year"] > 1950:
+        print(f"  skip {cand['id']}: not historical (year {cand['year']})",
+              file=sys.stderr)
+        return None
+    try:
+        raw = http_get(cand["image_url"], timeout=20, max_bytes=12_000_000,
+                       deadline_s=40)
+        img = Image.open(io.BytesIO(raw))
+        w, h = img.size
+    except Exception as e:  # noqa: BLE001
+        print(f"  skip {cand['id']}: download/inspect failed: {e}", file=sys.stderr)
+        return None
+    if max(w, h) < 1000:
+        print(f"  skip {cand['id']}: too small {w}x{h}", file=sys.stderr)
+        return None
+    year = cand.get("year")
+    key = f"{year or 'unknown'}/{slugify(cand['title'], cand['id'])}.jpg"
+    if img.format != "JPEG":
+        buf = io.BytesIO()
+        img.convert("RGB").save(buf, "JPEG", quality=90)
+        raw = buf.getvalue()
+    r2_url = r2_upload(key, raw)
+    entry = dict(cand)
+    entry.update({"width": w, "height": h, "r2_key": key, "r2_url": r2_url,
+                  "status": "candidate", "caption": None, "alt_text": None})
+    return entry
+
+
+def fetch_loc(want):
+    out = []
+    for page in range(1, 6):
+        url = ("https://www.loc.gov/photos/?fo=json&c=50"
+               f"&sp={page}&at=results,pagination")
+        try:
+            data = get_json(url)
+        except Exception as e:  # noqa: BLE001
+            print(f"LOC page {page} failed: {e}", file=sys.stderr)
+            break
+        for r in data.get("results", []):
+            if r.get("access_restricted"):
+                continue
+            item_url = r.get("url") or r.get("id")
+            img = r.get("image_url")
+            if isinstance(img, list):  # LOC sometimes returns a list of sizes
+                img = img[-1] if img else None
+            if isinstance(img, str) and img.startswith("["):
+                parts = re.findall(r"https?://[^\s'\]\"]+", img)
+                img = parts[-1] if parts else None
+            if not img or not item_url:
+                continue
+            year, year_end = parse_year_range(r.get("date") or "")
+            locs = r.get("location") or []
+            out.append({
+                "id": "loc-" + hashlib.sha1(item_url.encode()).hexdigest()[:10],
+                "source": "loc",
+                "title": (r.get("title") or "Untitled").strip(),
+                "year": year, "year_end": year_end,
+                "location": ", ".join(locs) if isinstance(locs, list) else str(locs),
+                "source_name": "Library of Congress, Prints & Photographs Division",
+                "license": "Public domain",
+                "source_url": item_url,
+                "image_url": img,
+            })
+            if len(out) >= want * 2:
+                return out
+    return out
+
+
+def fetch_commons(want):
+    out = []
+    queries = [
+        "street scene photograph -painting -drawing -poster -map",
+        "city street photograph 1905 -painting -drawing",
+        "market photograph 1910 -painting -drawing",
+        "harbor photograph 1900 -painting -drawing",
+    ]
+    for q in queries:
+        params = {
+            "action": "query", "format": "json",
+            "generator": "search", "gsrnamespace": 6, "gsrlimit": 50,
+            "gsrsearch": q + " filetype:bitmap",
+            "prop": "imageinfo", "iiprop": "url|size|extmetadata",
+            "iiurlwidth": 1600,
+        }
+        url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
+        try:
+            data = get_json(url)
+        except Exception as e:  # noqa: BLE001
+            print(f"Commons search failed: {e}", file=sys.stderr)
+            continue
+        pages = (data.get("query") or {}).get("pages") or {}
+        for p in pages.values():
+            ii = (p.get("imageinfo") or [{}])[0]
+            if not ii.get("url"):
+                continue
+            meta = ii.get("extmetadata") or {}
+            lic = (meta.get("LicenseShortName") or {}).get("value", "")
+            if not any(k in lic for k in ("Public domain", "CC0", "CC BY")):
+                continue
+            date_raw = (meta.get("DateTimeOriginal") or {}).get("value", "")
+            year, year_end = parse_year_range(re.sub(r"<[^>]+>", " ", date_raw))
+            title = re.sub(r"^File:", "", p.get("title", "")).rsplit(".", 1)[0]
+            out.append({
+                "id": "commons-" + hashlib.sha1(ii["url"].encode()).hexdigest()[:10],
+                "source": "commons",
+                "title": title.replace("_", " "),
+                "year": year, "year_end": year_end,
+                "location": "",
+                "source_name": "Wikimedia Commons",
+                "license": lic,
+                "source_url": ii.get("descriptionurl", ""),
+                # download the 1600px thumb (fast, still >=1000px long edge);
+                # the full original stays linked as image_url_original
+                "image_url": ii.get("thumburl") or ii["url"],
+                "image_url_original": ii["url"],
+            })
+        if len(out) >= want * 2:
+            break
+    return out
+
+
+def main():
+    state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {
+        "version": 1, "updated_at": None, "candidates": [], "published": []}
+    seen = {c["id"] for c in state["candidates"]}
+    need = TARGET_TOTAL - len(state["candidates"])
+    if need <= 0:
+        print(f"Already have {len(state['candidates'])} candidates; nothing to do.")
+        return
+    pool = fetch_loc(need) + fetch_commons(need)
+    added = 0
+    for cand in pool:
+        if len(state["candidates"]) >= TARGET_TOTAL:
+            break
+        entry = process_candidate(cand, seen)
+        if entry:
+            state["candidates"].append(entry)
+            seen.add(entry["id"])
+            added += 1
+            print(f"  + [{entry['source']}] {entry['title'][:60]} "
+                  f"({entry['width']}x{entry['height']}, {entry.get('year')}) "
+                  f"r2={'ok' if entry['r2_url'] else 'FAILED'}")
+    state["updated_at"] = datetime.now(timezone.utc).isoformat()
+    with open(STATE_PATH, "w") as f:
+        json.dump(state, f, ensure_ascii=False, indent=2)
+    print(f"Done. Added {added}; total candidates = {len(state['candidates'])}")
+
+
+if __name__ == "__main__":
+    main()
