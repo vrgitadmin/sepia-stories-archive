@@ -1,0 +1,56 @@
+{
+  "id": "commons-a1d2485540",
+  "source": "commons",
+  "title": "Atlantic Avenue station and footbridge to State Street station, December 1905",
+  "year": 1905,
+  "year_end": null,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Avenue_station_and_footbridge_to_State_Street_station,_December_1905.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg/1920px-Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 1552,
+  "r2_key": "1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
+  "status": "captioned",
+  "caption": "December 19, 1905, Boston: a man in a bowler hat waits on a rutted street as a covered footbridge links Atlantic Avenue's elevated station to State Street, gateway to the new East Boston Tunnel.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white photo of a curved stone station building with lattice windows, joined by an enclosed footbridge to a steel elevated railway platform where a few people stand. A man in a bowler hat stands on the unpaved street at right, with a blurred horse-drawn wagon and brick buildings behind; handwritten text at the bottom reads 'State St. Station connection with E. Boston Tunnel, Dec. 19, 05.'",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
+  "city": "Boston",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 42.3588336,
+  "lng": -71.0578303,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
