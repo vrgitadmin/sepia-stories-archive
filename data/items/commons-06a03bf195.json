@@ -14,7 +14,7 @@
   "height": 1644,
   "r2_key": "1890/charles-john-watson-watson-98267-street-scene-pr.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1890/charles-john-watson-watson-98267-street-scene-pr.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Market day beside a Gothic church, probably in northern France. Women in white caps and aprons gather with baskets by the stalls in this watercolor by Charles John Watson, catalogued c. 1890 but signed 1905.\nSource: Wikimedia Commons",
   "alt_text": "Watercolor painting of a sunlit street with a tall Gothic church facade at center, a shop with a blue 'Cafés' sign and posters on the left, and a crowd of townspeople with baskets around market stalls under awnings. Signed lower left 'Charles J. Watson 1905'.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1890/charles-john-watson-watson-98267-street-scene-pr.webp",
@@ -34,10 +34,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n3wicdm2yf2u",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wicdm2yf2u",
+      "at": "2026-12-05T14:11:12.348194+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,5 +52,5 @@
       "url": null
     }
   },
-  "list": "candidates"
+  "list": "published"
 }
