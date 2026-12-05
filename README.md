@@ -1,1 +1,10 @@
-IyBTZXBpYSBTdG9yaWVzIOKAlCBBcmNoaXZlICYgUHVibGlzaGluZyBQaXBlbGluZQoKVmVyaWZpZWQgaGlzdG9yaWNhbCBwaG90b3Mgd2l0aCBleGFjdCB5ZWFycyBhbmQgcmVhbCBzdG9yaWVzIOKAlCBTdHJlZXRzIMK3IEV2ZXJ5ZGF5IExpZmUgwrcgVmFuaXNoaW5nIFRyYWRlcyDCtyBKb3VybmV5cyDCtyBGYW1pbHkgQWxidW0uCgpUaGlzIHJlcG9zaXRvcnkgaG9sZHMgdGhlIHB1Ymxpc2hpbmcgcGlwZWxpbmUgKEdpdEh1YiBBY3Rpb25zKSwgdGhlIGRhaWx5IGxlZGdlciwgYW5kIHRoZSBwdWJsaWMgYXJjaGl2ZSBzaXRlIGZvciAqKlNlcGlhIFN0b3JpZXMqKiAoQFNlcGlhU3Rvcmllc0hRKS4gT3JpZ2luYWwgZnVsbC1yZXNvbHV0aW9uIHBob3RvcyBsaXZlIGluIGEgQ2xvdWRmbGFyZSBSMiBidWNrZXQgKGBzZXBpYS1hcmNoaXZlYCk7IHRoaXMgcmVwbyBzdG9yZXMgb25seSB0ZXh0OiBtZXRhZGF0YSwgY2FwdGlvbnMsIGFuZCBsZWRnZXJzLgoKLSBgc2NyaXB0cy9gIOKAlCAwMV9mZXRjaCDihpIgMDJfY2FwdGlvbiDihpIgMDNfcHVibGlzaCDihpIgMDRfbGVkZ2VyCi0gYGRhdGEvc3RhdGUuanNvbmAg4oCUIGNhbmRpZGF0ZSBwb29sIGFuZCBwaXBlbGluZSBzdGF0ZQotIGBsZWRnZXIvYCDigJQgZGFpbHkgSlNPTiBsZWRnZXJzIChgbGF0ZXN0Lmpzb25gICsgcGVyLWRhdGUgc25hcHNob3RzKQotIGBzaXRlL2Ag4oCUIHN0YXRpYyBhcmNoaXZlL211c2V1bSBzaXRlIHNvdXJjZSAoR2l0SHViIFBhZ2VzKQo=
+# Sepia Stories — Archive & Publishing Pipeline
+
+Verified historical photos with exact years and real stories — Streets · Everyday Life · Vanishing Trades · Journeys · Family Album.
+
+This repository holds the publishing pipeline (GitHub Actions), the daily ledger, and the public archive site for **Sepia Stories** (@SepiaStoriesHQ). Original full-resolution photos live in a Cloudflare R2 bucket (`sepia-archive`); this repo stores only text: metadata, captions, and ledgers.
+
+- `scripts/` — 01_fetch → 02_caption → 03_publish → 04_ledger
+- `data/state.json` — candidate pool and pipeline state
+- `ledger/` — daily JSON ledgers (`latest.json` + per-date snapshots)
+- `site/` — static archive/museum site source (GitHub Pages)
