@@ -1,0 +1,57 @@
+{
+  "id": "commons-6c6ada7430",
+  "source": "commons",
+  "title": "A Street Scene in Seoul, 1904",
+  "year": 1904,
+  "year_end": null,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_Street_Scene_in_Seoul,_1904.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_Street_Scene_in_Seoul%2C_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_Street_Scene_in_Seoul%2C_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1288,
+  "height": 1856,
+  "r2_key": "1904/a-street-scene-in-seoul-1904.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/a-street-scene-in-seoul-1904.jpg",
+  "status": "published",
+  "caption": "Seoul, 1904: a child leans forward on a dirt street with a little one tied to their back, while a man bends over wooden buckets beside a parked rickshaw and a tiled-roof building.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white newspaper halftone in a decorative border showing a dirt street in Seoul, where a man bends over wooden buckets at left and a child carrying a younger child on their back stands at center. Behind them are a rickshaw, a hanging sign with Korean lettering, and buildings with tiled roofs; the printed caption reads 'A Street Scene in Seoul.'",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1904/a-street-scene-in-seoul-1904.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1904/a-street-scene-in-seoul-1904.webp",
+  "city": "Seoul",
+  "country": "South Korea",
+  "country_code": "KR",
+  "lat": 37.5666791,
+  "lng": 126.9782914,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "published",
+      "post_id": null,
+      "url": "https://x.com/SepiaStoriesHQ/status/2129198033288228898",
+      "at": "2026-12-05T12:55:00+00:00",
+      "via": "manual-web",
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "published"
+}
