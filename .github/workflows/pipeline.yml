@@ -55,12 +55,12 @@ jobs:
           python scripts/01_fetch.py
           python scripts/02_caption.py
 
-                  - name: Publish (Bluesky live; X would-post until Day 3 OAuth)
-                  if: steps.mode.outputs.mode == 'publish' || steps.mode.outputs.mode == 'all'
-                  env:
-                  BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
-                  BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
-              run: python scripts/03_publish.py
+            - name: Publish (Bluesky live; X would-post until Day 3 OAuth)
+            if: steps.mode.outputs.mode == 'publish' || steps.mode.outputs.mode == 'all'
+            env:
+            BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+            BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python scripts/03_publish.py
 
       - name: Ledger
         run: python scripts/04_ledger.py
