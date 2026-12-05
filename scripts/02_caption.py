@@ -13,6 +13,8 @@ from datetime import datetime, timezone
 
 from PIL import Image
 
+from _store import load_all, save_all
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_PATH = os.path.join(ROOT, "data", "state.json")
 GATEWAY = "https://api.199.dpdns.org/v1/chat/completions"
@@ -113,7 +115,7 @@ def main():
     if not key:
         print("No gateway key available (MAGPIE_API_KEY / muse auth store).")
         raise SystemExit(1)
-    state = json.load(open(STATE_PATH))
+    state = load_all()
     done = 0
     for cand in state["candidates"]:
         if cand.get("caption"):
@@ -132,9 +134,7 @@ def main():
             print(f"  captioned [{cand['source']}] {cand['title'][:50]} ({len(cap)} chars)")
         except Exception as e:  # noqa: BLE001
             print(f"  caption failed for {cand['id']}: {e}")
-    state["updated_at"] = datetime.now(timezone.utc).isoformat()
-    with open(STATE_PATH, "w") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
+    save_all(state)
     print(f"Done. Newly captioned: {done}")
 
 
