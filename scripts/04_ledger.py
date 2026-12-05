@@ -1,1 +1,46 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIwNF9sZWRnZXIg4oCUIGJ1aWxkIGxlZGdlci9sYXRlc3QuanNvbiArIGxlZGdlci88ZGF0ZT4uanNvbiBmcm9tIHN0YXRlLAphbmQgbWlycm9yIGxhdGVzdC5qc29uIGludG8gc2l0ZS8gZm9yIHRoZSBzdGF0aWMgYXJjaGl2ZSBwYWdlLiIiIgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCgpST09UID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKU1RBVEVfUEFUSCA9IG9zLnBhdGguam9pbihST09ULCAiZGF0YSIsICJzdGF0ZS5qc29uIikKCgpkZWYgbWFpbigpOgogICAgc3RhdGUgPSBqc29uLmxvYWQob3BlbihTVEFURV9QQVRIKSkKICAgIG5vdyA9IGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpCiAgICBjYW5kcyA9IHN0YXRlLmdldCgiY2FuZGlkYXRlcyIsIFtdKQogICAgcHVicyA9IHN0YXRlLmdldCgicHVibGlzaGVkIiwgW10pCiAgICBpdGVtcyA9IFtdCiAgICBmb3IgYyBpbiBwdWJzICsgY2FuZHM6CiAgICAgICAgaXRlbXMuYXBwZW5kKHsKICAgICAgICAgICAgInRpdGxlIjogYy5nZXQoInRpdGxlIiksICJ5ZWFyIjogYy5nZXQoInllYXIiKSwKICAgICAgICAgICAgInllYXJfZW5kIjogYy5nZXQoInllYXJfZW5kIiksICJsb2NhdGlvbiI6IGMuZ2V0KCJsb2NhdGlvbiIpLAogICAgICAgICAgICAic291cmNlX25hbWUiOiBjLmdldCgic291cmNlX25hbWUiKSwgImxpY2Vuc2UiOiBjLmdldCgibGljZW5zZSIpLAogICAgICAgICAgICAic291cmNlX3VybCI6IGMuZ2V0KCJzb3VyY2VfdXJsIiksICJyMl91cmwiOiBjLmdldCgicjJfdXJsIiksCiAgICAgICAgICAgICJjYXB0aW9uIjogYy5nZXQoImNhcHRpb24iKSwgImFsdF90ZXh0IjogYy5nZXQoImFsdF90ZXh0IiksCiAgICAgICAgICAgICJzdGF0dXMiOiBjLmdldCgic3RhdHVzIiksCiAgICAgICAgfSkKICAgIGxlZGdlciA9IHsKICAgICAgICAiZ2VuZXJhdGVkX2F0Ijogbm93Lmlzb2Zvcm1hdCgpLAogICAgICAgICJjb3VudHMiOiB7CiAgICAgICAgICAgICJjYW5kaWRhdGVzIjogbGVuKGNhbmRzKSwKICAgICAgICAgICAgImNhcHRpb25lZCI6IHN1bSgxIGZvciBjIGluIGNhbmRzIGlmIGMuZ2V0KCJjYXB0aW9uIikpLAogICAgICAgICAgICAicHVibGlzaGVkIjogbGVuKHB1YnMpLAogICAgICAgIH0sCiAgICAgICAgIml0ZW1zIjogaXRlbXMsCiAgICB9CiAgICBvcy5tYWtlZGlycyhvcy5wYXRoLmpvaW4oUk9PVCwgImxlZGdlciIpLCBleGlzdF9vaz1UcnVlKQogICAgZm9yIHBhdGggaW4gKG9zLnBhdGguam9pbihST09ULCAibGVkZ2VyIiwgImxhdGVzdC5qc29uIiksCiAgICAgICAgICAgICAgICAgb3MucGF0aC5qb2luKFJPT1QsICJsZWRnZXIiLCBub3cuc3RyZnRpbWUoIiVZLSVtLSVkIikgKyAiLmpzb24iKSwKICAgICAgICAgICAgICAgICBvcy5wYXRoLmpvaW4oUk9PVCwgInNpdGUiLCAibGVkZ2VyLmpzb24iKSk6CiAgICAgICAgd2l0aCBvcGVuKHBhdGgsICJ3IikgYXMgZjoKICAgICAgICAgICAganNvbi5kdW1wKGxlZGdlciwgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKICAgIHByaW50KGYiTGVkZ2VyIHdyaXR0ZW46IHtsZWRnZXJbJ2NvdW50cyddfSIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""04_ledger — build ledger/latest.json + ledger/<date>.json from state,
+and mirror latest.json into site/ for the static archive page."""
+import json
+import os
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATE_PATH = os.path.join(ROOT, "data", "state.json")
+
+
+def main():
+    state = json.load(open(STATE_PATH))
+    now = datetime.now(timezone.utc)
+    cands = state.get("candidates", [])
+    pubs = state.get("published", [])
+    items = []
+    for c in pubs + cands:
+        items.append({
+            "title": c.get("title"), "year": c.get("year"),
+            "year_end": c.get("year_end"), "location": c.get("location"),
+            "source_name": c.get("source_name"), "license": c.get("license"),
+            "source_url": c.get("source_url"), "r2_url": c.get("r2_url"),
+            "caption": c.get("caption"), "alt_text": c.get("alt_text"),
+            "status": c.get("status"),
+        })
+    ledger = {
+        "generated_at": now.isoformat(),
+        "counts": {
+            "candidates": len(cands),
+            "captioned": sum(1 for c in cands if c.get("caption")),
+            "published": len(pubs),
+        },
+        "items": items,
+    }
+    os.makedirs(os.path.join(ROOT, "ledger"), exist_ok=True)
+    for path in (os.path.join(ROOT, "ledger", "latest.json"),
+                 os.path.join(ROOT, "ledger", now.strftime("%Y-%m-%d") + ".json"),
+                 os.path.join(ROOT, "site", "ledger.json")):
+        with open(path, "w") as f:
+            json.dump(ledger, f, ensure_ascii=False, indent=2)
+    print(f"Ledger written: {ledger['counts']}")
+
+
+if __name__ == "__main__":
+    main()
