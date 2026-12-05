@@ -21,7 +21,11 @@ PROMPT = """You caption photos for "Sepia Stories", an archive of verified histo
 Given the photo and its metadata (title, year, place, source), write:
 1. "caption": an engaging English caption, MAX 240 characters total, that includes the year, the place (if known), and one concrete detail or mini-story visible in the photo. End with a new line: "Source: {source_name}" — keep the whole caption (including that line) within 240 characters.
 2. "alt_text": a factual description of the image for accessibility, one or two sentences.
-Reply with ONLY a JSON object: {"caption": "...", "alt_text": "..."}"""
+3. "city": the city or town where the photo was taken (English name), or "" if not identifiable.
+4. "country": the modern country name in English, or "" if not identifiable.
+5. "country_code": the ISO 3166-1 alpha-2 code for that country (e.g. "KR", "US", "FR"), or "" if not identifiable.
+Base city/country only on the metadata and what is clearly identifiable; never invent a specific city when only a country or region is known. Do NOT output coordinates.
+Reply with ONLY a JSON object: {"caption": "...", "alt_text": "...", "city": "...", "country": "...", "country_code": "..."}"""
 
 
 def load_key():
@@ -34,6 +38,34 @@ def load_key():
         return d["providers"]["meta"]["api_key"]
     except Exception:  # noqa: BLE001
         return None
+
+
+def geocode(city, country):
+    """Resolve a place name to coordinates via OSM Nominatim (free).
+    The model only ever supplies place NAMES; coordinates come from a
+    real gazetteer, never from the model. Returns (lat, lng, precision)
+    with precision 'city' | 'country' | None."""
+    import time
+    import urllib.parse
+    queries = []
+    if city and country:
+        queries.append((f"{city}, {country}", "city"))
+    if country:
+        queries.append((country, "country"))
+    for q, precision in queries:
+        url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
+            {"q": q, "format": "jsonv2", "limit": 1})
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": "SepiaStoriesBot/0.1 (historical photo archive)"})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                hits = json.loads(resp.read().decode("utf-8"))
+            time.sleep(1.1)  # Nominatim courtesy: at most 1 req/s
+            if hits:
+                return float(hits[0]["lat"]), float(hits[0]["lon"]), precision
+        except Exception as e:  # noqa: BLE001
+            print(f"  geocode failed for {q!r}: {e}")
+    return None, None, None
 
 
 def vision_caption(key, img_bytes, cand):
@@ -71,7 +103,9 @@ def vision_caption(key, img_bytes, cand):
     cap = obj["caption"].strip()
     if len(cap) > 280:  # hard guard; model is asked for 240
         cap = cap[:277].rsplit(" ", 1)[0] + "…"
-    return cap, obj.get("alt_text", "").strip()
+    geo = {k: (obj.get(k) or "").strip()
+           for k in ("city", "country", "country_code")}
+    return cap, obj.get("alt_text", "").strip(), geo
 
 
 def main():
@@ -88,8 +122,11 @@ def main():
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "SepiaStoriesBot/0.1"})
             raw = urllib.request.urlopen(req, timeout=45).read()
-            cap, alt = vision_caption(key, raw, cand)
+            cap, alt, geo = vision_caption(key, raw, cand)
             cand["caption"], cand["alt_text"] = cap, alt
+            cand.update(geo)
+            lat, lng, prec = geocode(geo.get("city"), geo.get("country"))
+            cand["lat"], cand["lng"], cand["geo_precision"] = lat, lng, prec
             cand["status"] = "captioned"
             done += 1
             print(f"  captioned [{cand['source']}] {cand['title'][:50]} ({len(cap)} chars)")
