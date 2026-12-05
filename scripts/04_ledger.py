@@ -19,8 +19,14 @@ def main():
         items.append({
             "title": c.get("title"), "year": c.get("year"),
             "year_end": c.get("year_end"), "location": c.get("location"),
+            "city": c.get("city"), "country": c.get("country"),
+            "country_code": c.get("country_code"),
+            "lat": c.get("lat"), "lng": c.get("lng"),
+            "geo_precision": c.get("geo_precision"),
             "source_name": c.get("source_name"), "license": c.get("license"),
             "source_url": c.get("source_url"), "r2_url": c.get("r2_url"),
+            "thumb_url": c.get("thumb_url"),
+            "display_url": c.get("display_url"),
             "caption": c.get("caption"), "alt_text": c.get("alt_text"),
             "status": c.get("status"),
         })
