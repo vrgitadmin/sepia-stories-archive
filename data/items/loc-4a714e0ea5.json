@@ -1,0 +1,55 @@
+{
+  "id": "loc-4a714e0ea5",
+  "source": "loc",
+  "title": "Brackenridge Park, Donkey Barn, 950 East Hildebrand Avenue, San Antonio, Bexar County, TX",
+  "year": null,
+  "year_end": null,
+  "location": "bexar county, san antonio, texas",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/tx1316/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tx/tx1300/tx1316/sheet/00001v.jpg#h=680&w=1024",
+  "width": 1024,
+  "height": 680,
+  "r2_key": "unknown/brackenridge-park-donkey-barn-950-east-hildebran.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/unknown/brackenridge-park-donkey-barn-950-east-hildebran.jpg",
+  "status": "captioned",
+  "caption": "San Antonio, Texas: a 2013 drawing of Brackenridge Park's Donkey Barn shows its southeast tower of rough stone, with canales jutting from the roof to shed rain.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Architectural drawing sheet titled 'The Donkey Barn at Brackenridge Park, San Antonio, Texas,' showing a detailed pen illustration of a square rubble-stone tower with tall barred windows and roof drainage spouts. The sheet also includes a historic park map and several paragraphs of descriptive text.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/unknown/brackenridge-park-donkey-barn-950-east-hildebran.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/unknown/brackenridge-park-donkey-barn-950-east-hildebran.webp",
+  "city": "San Antonio",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 29.4246002,
+  "lng": -98.4951405,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
