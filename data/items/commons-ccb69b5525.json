@@ -1,0 +1,56 @@
+{
+  "id": "commons-ccb69b5525",
+  "source": "commons",
+  "title": "Bryson Block on the corner of Second Street and Spring Street, Los Angeles, 1905 (CHS-5289)",
+  "year": 1905,
+  "year_end": null,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street,_Los_Angeles,_1905_(CHS-5289).jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg/1920px-Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 2417,
+  "r2_key": "1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
+  "status": "captioned",
+  "caption": "Los Angeles, 1905: A banner strung beside the Bryson Block at Second and Spring advertises the Pasadena Floral Parade and Chariot Race, while a streetcar and horse-drawn carriages crowd the corner below.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white photo of the ornate eight-story Bryson Block, with a rounded corner tower of bay windows, a law office sign, and a bank on the ground floor. Below, pedestrians, horse-drawn carriages, and a streetcar fill the street, and a banner advertises the Pasadena Floral Parade and Chariot Race.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
+  "city": "Los Angeles",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 34.0536923,
+  "lng": -118.2427676,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
