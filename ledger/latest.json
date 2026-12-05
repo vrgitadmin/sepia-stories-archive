@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:11:12.402081+00:00",
+  "generated_at": "2026-12-05T14:25:40.789192+00:00",
   "counts": {
     "candidates": 28,
     "captioned": 28,
@@ -28,10 +28,11 @@
       "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2129220483027808325",
+          "url": "https://x.com/SepiaStoriesHQ/status/2129220483027808325",
+          "at": "2026-12-05T14:24:00+00:00",
+          "via": "manual-web",
           "error": null
         },
         "bluesky": {
