@@ -1,0 +1,56 @@
+{
+  "id": "commons-6eebede263",
+  "source": "commons",
+  "title": "Broadway & 33rd Street, NY City A",
+  "year": 1905,
+  "year_end": 1905,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Broadway_%26_33rd_Street,_NY_City_A.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Broadway_%26_33rd_Street%2C_NY_City_A.jpg/1920px-Broadway_%26_33rd_Street%2C_NY_City_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Broadway_%26_33rd_Street%2C_NY_City_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 1232,
+  "r2_key": "1905/broadway-33rd-street-ny-city-a.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/broadway-33rd-street-ny-city-a.jpg",
+  "status": "captioned",
+  "caption": "New York City, 1905: at Broadway and 33rd Street, streetcar No. 114 rolls past the elevated railway's iron stairs while two men in bowler hats stride across the street, dodging horse carts.\nSource: Wikimedia Commons",
+  "alt_text": "Vintage black-and-white postcard of the Broadway and 33rd Street intersection in New York City, showing an elevated railway with a stairway, a streetcar numbered 114, horse-drawn carriages, and pedestrians in hats and suits. A large curved multi-story building stands in the background, and billboards line the buildings on the left.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/broadway-33rd-street-ny-city-a.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/broadway-33rd-street-ny-city-a.webp",
+  "city": "New York City",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 40.7127281,
+  "lng": -74.0060152,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
