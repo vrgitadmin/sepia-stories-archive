@@ -1,0 +1,56 @@
+{
+  "id": "commons-2f1a6b8915",
+  "source": "commons",
+  "title": "Photograph of a street-scene in Ferozepore, Punjab, 1856",
+  "year": 1856,
+  "year_end": null,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_street-scene_in_Ferozepore,_Punjab,_1856.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Photograph_of_a_street-scene_in_Ferozepore%2C_Punjab%2C_1856.jpg/1920px-Photograph_of_a_street-scene_in_Ferozepore%2C_Punjab%2C_1856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Photograph_of_a_street-scene_in_Ferozepore%2C_Punjab%2C_1856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 1526,
+  "r2_key": "1856/photograph-of-a-street-scene-in-ferozepore-punja.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1856/photograph-of-a-street-scene-in-ferozepore-punja.jpg",
+  "status": "captioned",
+  "caption": "Ferozepore, Punjab, 1856: a colonnaded street of brick houses and carved balconies. The people are soft blurs because early cameras needed long exposures, so anyone walking smeared.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white photograph of a dirt street lined on the left by a long row of pillars, with multi-storey brick buildings and arched balconies behind. Several blurred figures in light clothing walk along the street, and a low curved wall runs along the right.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1856/photograph-of-a-street-scene-in-ferozepore-punja.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1856/photograph-of-a-street-scene-in-ferozepore-punja.webp",
+  "city": "Firozpur",
+  "country": "India",
+  "country_code": "IN",
+  "lat": 30.8753832,
+  "lng": 74.6525438,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
