@@ -1,0 +1,56 @@
+{
+  "id": "commons-a8a7afe41f",
+  "source": "commons",
+  "title": "City Square station 1904 postcard",
+  "year": 1904,
+  "year_end": null,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:City_Square_station_1904_postcard.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Square_station_1904_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Square_station_1904_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1656,
+  "height": 1089,
+  "r2_key": "1904/city-square-station-1904-postcard.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/city-square-station-1904-postcard.jpg",
+  "status": "captioned",
+  "caption": "City Square, Charlestown (Boston), 1904. On Nov. 23 a visitor wrote that \"mother and papa and I took the elevated\" to this square, adding: \"The electric cars are all crowded to-day.\"\nSource: Wikimedia Commons",
+  "alt_text": "Colorized postcard titled \"City Square, Charlestown\" showing an elevated railway, streetcars, a grassy traffic island and brick buildings under a pale sky. Handwritten notes dated Nov. 23, 1904 fill the margins around the printed \"Greetings from Boston, Mass.\"",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1904/city-square-station-1904-postcard.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1904/city-square-station-1904-postcard.webp",
+  "city": "Boston",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 42.3588336,
+  "lng": -71.0578303,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
