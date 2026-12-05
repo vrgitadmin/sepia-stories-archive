@@ -28,17 +28,22 @@
   "channels": {
     "x": {
       "status": "published",
-      "post_id": "2129220483027808325",
-      "url": "https://x.com/SepiaStoriesHQ/status/2129220483027808325",
-      "at": "2026-12-05T14:24:00+00:00",
-      "via": "manual-web",
+      "post_id": "2129247567930433571",
+      "url": "https://x.com/SepiaStoriesHQ/status/2129247567930433571",
+      "at": "2026-12-05T16:12:00Z",
+      "via": "manual-web-enhanced-repost",
+      "image": "enhanced",
+      "replaced_url": "https://x.com/SepiaStoriesHQ/status/2129220483027808325",
       "error": null
     },
     "bluesky": {
       "status": "published",
-      "post_id": "3n3wicdm2yf2u",
-      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wicdm2yf2u",
-      "at": "2026-12-05T14:11:12.348194+00:00",
+      "post_id": "3n3woyldaac2s",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3woyldaac2s",
+      "at": "2026-12-05T16:11:00Z",
+      "via": "manual-web-enhanced-repost",
+      "image": "enhanced",
+      "replaced_url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wicdm2yf2u",
       "error": null
     },
     "pinterest": {
