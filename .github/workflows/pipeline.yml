@@ -1,0 +1,71 @@
+name: sepia-pipeline
+
+on:
+  schedule:
+    - cron: '17 2 * * *'   # fetch + caption (mode=collect)
+    - cron: '23 8 * * *'   # publish slot 1 (mode=publish)
+    - cron: '19 14 * * *'  # publish slot 2 (mode=publish)
+    - cron: '27 20 * * *'  # publish slot 3 (mode=publish)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Pipeline mode'
+        type: choice
+        options: [collect, publish, ledger, all]
+        default: collect
+        required: true
+
+concurrency:
+  group: sepia-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install --quiet pillow requests
+
+      - name: Resolve mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "17 2 * * *" ]; then
+            echo "mode=collect" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=publish" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Collect (fetch + caption)
+        if: steps.mode.outputs.mode == 'collect' || steps.mode.outputs.mode == 'all'
+        env:
+          R2_PUBLIC_BASE: ${{ vars.R2_PUBLIC_BASE }}
+          MAGPIE_API_KEY: ${{ secrets.MAGPIE_API_KEY }}
+        run: |
+          python scripts/01_fetch.py
+          python scripts/02_caption.py
+
+      - name: Publish (dry-run until X/Bluesky switches are enabled)
+        if: steps.mode.outputs.mode == 'publish' || steps.mode.outputs.mode == 'all'
+        run: python scripts/03_publish.py --dry-run
+
+      - name: Ledger
+        run: python scripts/04_ledger.py
+
+      - name: Commit state & ledger
+        run: |
+          git config user.name "sepia-pipeline"
+          git config user.email "pipeline@sepia-stories.local"
+          git add data/state.json ledger site/ledger.json
+          git diff --cached --quiet || git commit -m "pipeline: ${{ steps.mode.outputs.mode }} $(date -u +%F-%H%M)"
+          git push
