@@ -1,27 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T10:51:07.811502+00:00",
+  "updated_at": "2026-12-05T13:13:24.831906+00:00",
   "candidates": [
-    {
-      "id": "commons-6c6ada7430",
-      "source": "commons",
-      "title": "A Street Scene in Seoul, 1904",
-      "year": 1904,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Street_Scene_in_Seoul,_1904.jpg",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_Street_Scene_in_Seoul%2C_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_Street_Scene_in_Seoul%2C_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1288,
-      "height": 1856,
-      "r2_key": "1904/a-street-scene-in-seoul-1904.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/a-street-scene-in-seoul-1904.jpg",
-      "status": "captioned",
-      "caption": "Seoul, 1904: a child leans forward on a dirt street with a little one tied to their back, while a man bends over wooden buckets beside a parked rickshaw and a tiled-roof building.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white newspaper halftone in a decorative border showing a dirt street in Seoul, where a man bends over wooden buckets at left and a child carrying a younger child on their back stands at center. Behind them are a rickshaw, a hanging sign with Korean lettering, and buildings with tiled roofs; the printed caption reads 'A Street Scene in Seoul.'"
-    },
     {
       "id": "commons-06a03bf195",
       "source": "commons",
@@ -40,7 +20,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1890/charles-john-watson-watson-98267-street-scene-pr.jpg",
       "status": "captioned",
       "caption": "Market day beside a Gothic church, probably in northern France. Women in white caps and aprons gather with baskets by the stalls in this watercolor by Charles John Watson, catalogued c. 1890 but signed 1905.\nSource: Wikimedia Commons",
-      "alt_text": "Watercolor painting of a sunlit street with a tall Gothic church facade at center, a shop with a blue 'Cafés' sign and posters on the left, and a crowd of townspeople with baskets around market stalls under awnings. Signed lower left 'Charles J. Watson 1905'."
+      "alt_text": "Watercolor painting of a sunlit street with a tall Gothic church facade at center, a shop with a blue 'Cafés' sign and posters on the left, and a crowd of townspeople with baskets around market stalls under awnings. Signed lower left 'Charles J. Watson 1905'.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1890/charles-john-watson-watson-98267-street-scene-pr.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1890/charles-john-watson-watson-98267-street-scene-pr.webp",
+      "city": "",
+      "country": "France",
+      "country_code": "FR",
+      "lat": 46.603354,
+      "lng": 1.8883335,
+      "geo_precision": "country"
     },
     {
       "id": "commons-1ca94124c3",
@@ -60,7 +48,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/men-talk-street-scene-at-high-street-holyoke-mas.jpg",
       "status": "captioned",
       "caption": "High Street, Holyoke, Massachusetts, 1941: a cigarette dangling from his lips, one man leans on a lamppost, ankles crossed, while a friend in a fedora listens with hands clasped behind his back.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of three men in suits talking on a city sidewalk beside a lamppost. One leans against the post smoking, one in a fedora stands by a parked car, and one faces away from the camera, with storefronts and brick buildings behind them."
+      "alt_text": "Black-and-white photo of three men in suits talking on a city sidewalk beside a lamppost. One leans against the post smoking, one in a fedora stands by a parked car, and one faces away from the camera, with storefronts and brick buildings behind them.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
+      "city": "Holyoke",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.2071184,
+      "lng": -72.6075851,
+      "geo_precision": "city"
     },
     {
       "id": "commons-2f1a6b8915",
@@ -80,7 +76,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1856/photograph-of-a-street-scene-in-ferozepore-punja.jpg",
       "status": "captioned",
       "caption": "Ferozepore, Punjab, 1856: a colonnaded street of brick houses and carved balconies. The people are soft blurs because early cameras needed long exposures, so anyone walking smeared.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photograph of a dirt street lined on the left by a long row of pillars, with multi-storey brick buildings and arched balconies behind. Several blurred figures in light clothing walk along the street, and a low curved wall runs along the right."
+      "alt_text": "Black-and-white photograph of a dirt street lined on the left by a long row of pillars, with multi-storey brick buildings and arched balconies behind. Several blurred figures in light clothing walk along the street, and a low curved wall runs along the right.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1856/photograph-of-a-street-scene-in-ferozepore-punja.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1856/photograph-of-a-street-scene-in-ferozepore-punja.webp",
+      "city": "Firozpur",
+      "country": "India",
+      "country_code": "IN",
+      "lat": 30.8753832,
+      "lng": 74.6525438,
+      "geo_precision": "city"
     },
     {
       "id": "commons-52b4fcb40f",
@@ -100,7 +104,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/street-scene-30673a.jpg",
       "status": "captioned",
       "caption": "Circa 1921–1923: a work crew bends over the streetcar tracks, repairing the roadway while a lone motorcar waits at the curb and pedestrians stroll beneath leafless trees.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white elevated view of a wide city street with double streetcar tracks, where a group of workers is repairing the pavement and an early automobile is parked nearby. Leafless trees line the sidewalks, with brick row houses and turreted buildings on the left and a tall apartment building in the distance."
+      "alt_text": "Black-and-white elevated view of a wide city street with double streetcar tracks, where a group of workers is repairing the pavement and an early automobile is parked nearby. Leafless trees line the sidewalks, with brick row houses and turreted buildings on the left and a tall apartment building in the distance.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/street-scene-30673a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/street-scene-30673a.webp",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null
     },
     {
       "id": "commons-cc810d84b2",
@@ -120,7 +132,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/street-scene-willard-hotel-30376a.jpg",
       "status": "captioned",
       "caption": "Sometime between 1915 and 1950, a crowd of men in bowlers and fedoras clusters on the corner outside the Willard Hotel, while a streetcar waits at left and a cyclist pauses to see what the fuss is about.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of a large crowd of men in dark suits and hats gathered on a paved street corner in front of a tall, ornate hotel with a columned entrance and a tree beside it. A streetcar stands at left, a row of cars is parked along the curb at right, and a man stands next to a bicycle near a small pile of dirt."
+      "alt_text": "Black-and-white photo of a large crowd of men in dark suits and hats gathered on a paved street corner in front of a tall, ornate hotel with a columned entrance and a tree beside it. A streetcar stands at left, a row of cars is parked along the curb at right, and a man stands next to a bicycle near a small pile of dirt.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/street-scene-willard-hotel-30376a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1915/street-scene-willard-hotel-30376a.webp",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city"
     },
     {
       "id": "commons-631b4d3431",
@@ -140,7 +160,9 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/tcitp-d085-street-scene-in-tientsin.jpg",
       "status": "captioned",
       "caption": "Tientsin (Tianjin), 1908: winter sun throws long shadows across a wide dirt street. A figure in a dark cloak strides past bare trees in protective frames, beside a brick building with tall arched windows.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street."
+      "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/tcitp-d085-street-scene-in-tientsin.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/tcitp-d085-street-scene-in-tientsin.webp"
     },
     {
       "id": "commons-e0c1fa4784",
@@ -160,7 +182,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-06-26-fifth-avenue-ny-city-a.jpg",
       "status": "captioned",
       "caption": "Fifth Avenue, New York City, 1905: a top-hatted driver steers his horse-drawn cab straight toward the camera as women in ankle-length skirts stroll past and a church spire rises above the traffic.\nSource: Wikimedia Commons",
-      "alt_text": "Sepia postcard of Fifth Avenue in New York City lined with multi-story stone buildings, with a horse-drawn cab and its top-hatted driver in the foreground, more carriages behind, pedestrians in early-1900s dress on the sidewalk, and a church spire in the distance. Printed text in the lower right reads 'Copyright 1905 by the Rotograph Co. A 169a. Fifth Avenue, N.Y. City.' beside handwritten initials and a date."
+      "alt_text": "Sepia postcard of Fifth Avenue in New York City lined with multi-story stone buildings, with a horse-drawn cab and its top-hatted driver in the foreground, more carriages behind, pedestrians in early-1900s dress on the sidewalk, and a church spire in the distance. Printed text in the lower right reads 'Copyright 1905 by the Rotograph Co. A 169a. Fifth Avenue, N.Y. City.' beside handwritten initials and a date.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-06-26-fifth-avenue-ny-city-a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/1905-06-26-fifth-avenue-ny-city-a.webp",
+      "city": "New York City",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city"
     },
     {
       "id": "commons-af5dcc92a1",
@@ -180,7 +210,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
       "status": "captioned",
       "caption": "Broadway, New York, 1905: streetcars line up on the tracks north from Ann Street as pedestrians in hats and long coats crowd the street. A handwritten December note loops across the sky.\nSource: Wikimedia Commons",
-      "alt_text": "Sepia postcard looking north along Broadway in New York, showing several streetcars and horse-drawn wagons on cobblestone tracks, crowds of pedestrians, and tall buildings including an ornate domed building on the right. Cursive handwriting runs across the sky, and the printed caption at the bottom reads 'Broadway – North from Ann Street, New York.'"
+      "alt_text": "Sepia postcard looking north along Broadway in New York, showing several streetcars and horse-drawn wagons on cobblestone tracks, crowds of pedestrians, and tall buildings including an ornate domed building on the right. Cursive handwriting runs across the sky, and the printed caption at the bottom reads 'Broadway – North from Ann Street, New York.'",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
+      "city": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city"
     },
     {
       "id": "commons-9cc08880d3",
@@ -200,7 +238,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/a-streetcar-at-hastings-and-granville-vancouver-.jpg",
       "status": "captioned",
       "caption": "Vancouver, 1905: at Hastings and Granville, a man with a furled umbrella strides along a rain-slicked sidewalk past stone columns, while a streetcar waits at the corner and women in plumed hats walk toward him.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of a wet city sidewalk beside a building with massive fluted stone columns. A man in a dark coat and hat walks away from the camera holding a closed umbrella, a group of men and women in long dark coats and large feathered hats walks toward him, and a streetcar stands on the street at left beneath telegraph poles and a street clock."
+      "alt_text": "Black-and-white photo of a wet city sidewalk beside a building with massive fluted stone columns. A man in a dark coat and hat walks away from the camera holding a closed umbrella, a group of men and women in long dark coats and large feathered hats walks toward him, and a streetcar stands on the street at left beneath telegraph poles and a street clock.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/a-streetcar-at-hastings-and-granville-vancouver-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/a-streetcar-at-hastings-and-granville-vancouver-.webp",
+      "city": "Vancouver",
+      "country": "Canada",
+      "country_code": "CA",
+      "lat": 49.2608724,
+      "lng": -123.113952,
+      "geo_precision": "city"
     },
     {
       "id": "commons-62ee46dfbc",
@@ -220,7 +266,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/aerial-photograph-of-lower-manhattan-in-new-york.jpg",
       "status": "captioned",
       "caption": "May 26, 1926: An Army Air Service camera looks down on Lower Manhattan, New York City. Steam curls from rooftops as skyscrapers rise toward a harbor dotted with ships.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white aerial photograph of Lower Manhattan's dense blocks and skyscrapers, with steam rising from rooftops and a harbor full of boats beyond. Handwritten text along the bottom reads '(046-870N-14) (5-26-26-10A) (12-800) Lower Manhattan, New York City,' and a faint Air Service U.S. Army photo section stamp appears at lower left."
+      "alt_text": "Black-and-white aerial photograph of Lower Manhattan's dense blocks and skyscrapers, with steam rising from rooftops and a harbor full of boats beyond. Handwritten text along the bottom reads '(046-870N-14) (5-26-26-10A) (12-800) Lower Manhattan, New York City,' and a faint Air Service U.S. Army photo section stamp appears at lower left.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
+      "city": "New York City",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city"
     },
     {
       "id": "commons-a1d2485540",
@@ -240,7 +294,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
       "status": "captioned",
       "caption": "December 19, 1905, Boston: a man in a bowler hat waits on a rutted street as a covered footbridge links Atlantic Avenue's elevated station to State Street, gateway to the new East Boston Tunnel.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of a curved stone station building with lattice windows, joined by an enclosed footbridge to a steel elevated railway platform where a few people stand. A man in a bowler hat stands on the unpaved street at right, with a blurred horse-drawn wagon and brick buildings behind; handwritten text at the bottom reads 'State St. Station connection with E. Boston Tunnel, Dec. 19, 05.'"
+      "alt_text": "Black-and-white photo of a curved stone station building with lattice windows, joined by an enclosed footbridge to a steel elevated railway platform where a few people stand. A man in a bowler hat stands on the unpaved street at right, with a blurred horse-drawn wagon and brick buildings behind; handwritten text at the bottom reads 'State St. Station connection with E. Boston Tunnel, Dec. 19, 05.'",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city"
     },
     {
       "id": "commons-6eebede263",
@@ -260,7 +322,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/broadway-33rd-street-ny-city-a.jpg",
       "status": "captioned",
       "caption": "New York City, 1905: at Broadway and 33rd Street, streetcar No. 114 rolls past the elevated railway's iron stairs while two men in bowler hats stride across the street, dodging horse carts.\nSource: Wikimedia Commons",
-      "alt_text": "Vintage black-and-white postcard of the Broadway and 33rd Street intersection in New York City, showing an elevated railway with a stairway, a streetcar numbered 114, horse-drawn carriages, and pedestrians in hats and suits. A large curved multi-story building stands in the background, and billboards line the buildings on the left."
+      "alt_text": "Vintage black-and-white postcard of the Broadway and 33rd Street intersection in New York City, showing an elevated railway with a stairway, a streetcar numbered 114, horse-drawn carriages, and pedestrians in hats and suits. A large curved multi-story building stands in the background, and billboards line the buildings on the left.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/broadway-33rd-street-ny-city-a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/broadway-33rd-street-ny-city-a.webp",
+      "city": "New York City",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city"
     },
     {
       "id": "commons-ccb69b5525",
@@ -280,7 +350,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
       "status": "captioned",
       "caption": "Los Angeles, 1905: A banner strung beside the Bryson Block at Second and Spring advertises the Pasadena Floral Parade and Chariot Race, while a streetcar and horse-drawn carriages crowd the corner below.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of the ornate eight-story Bryson Block, with a rounded corner tower of bay windows, a law office sign, and a bank on the ground floor. Below, pedestrians, horse-drawn carriages, and a streetcar fill the street, and a banner advertises the Pasadena Floral Parade and Chariot Race."
+      "alt_text": "Black-and-white photo of the ornate eight-story Bryson Block, with a rounded corner tower of bay windows, a law office sign, and a bank on the ground floor. Below, pedestrians, horse-drawn carriages, and a streetcar fill the street, and a banner advertises the Pasadena Floral Parade and Chariot Race.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 34.0536923,
+      "lng": -118.2427676,
+      "geo_precision": "city"
     },
     {
       "id": "commons-a8a7afe41f",
@@ -300,7 +378,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/city-square-station-1904-postcard.jpg",
       "status": "captioned",
       "caption": "City Square, Charlestown (Boston), 1904. On Nov. 23 a visitor wrote that \"mother and papa and I took the elevated\" to this square, adding: \"The electric cars are all crowded to-day.\"\nSource: Wikimedia Commons",
-      "alt_text": "Colorized postcard titled \"City Square, Charlestown\" showing an elevated railway, streetcars, a grassy traffic island and brick buildings under a pale sky. Handwritten notes dated Nov. 23, 1904 fill the margins around the printed \"Greetings from Boston, Mass.\""
+      "alt_text": "Colorized postcard titled \"City Square, Charlestown\" showing an elevated railway, streetcars, a grassy traffic island and brick buildings under a pale sky. Handwritten notes dated Nov. 23, 1904 fill the margins around the printed \"Greetings from Boston, Mass.\"",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1904/city-square-station-1904-postcard.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1904/city-square-station-1904-postcard.webp",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city"
     },
     {
       "id": "loc-f8619e3717",
@@ -319,7 +405,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1861/unidentified-soldiers-of-7th-new-york-state-mili.jpg",
       "status": "captioned",
       "caption": "1861, Fort Federal Hill, Baltimore: 7th New York Militia soldiers pose on a pivot-mounted cannon beside a pyramid of cannonballs, the city's rooftops and steeples spread below.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Sepia photograph of Union soldiers standing on and around a large cannon on a circular pivot platform and a second cannon on a wooden carriage, with a stack of cannonballs in the foreground. Behind the fort's wooden parapet, rows of brick buildings with many chimneys and distant church spires stretch across Baltimore."
+      "alt_text": "Sepia photograph of Union soldiers standing on and around a large cannon on a circular pivot platform and a second cannon on a wooden carriage, with a stack of cannonballs in the foreground. Behind the fort's wooden parapet, rows of brick buildings with many chimneys and distant church spires stretch across Baltimore.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1861/unidentified-soldiers-of-7th-new-york-state-mili.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1861/unidentified-soldiers-of-7th-new-york-state-mili.webp",
+      "city": "Baltimore",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.2908816,
+      "lng": -76.610759,
+      "geo_precision": "city"
     },
     {
       "id": "loc-463681700c",
@@ -338,7 +432,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/interior-of-home-of-fsa-farm-security-administra.jpg",
       "status": "captioned",
       "caption": "Lille, Maine, 1940: a toddler sits still on a wooden chair in an FSA potato farmer's home. Behind is a Singer sewing machine, and the family's coats hang on the wall.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a farmhouse room with patterned wallpaper and linoleum floor, where a small child sits on a wooden chair in front of a Singer sewing machine. Around the room are coats on wall hooks, a high chair, a dresser with a mirror and clock, framed pictures, and a table covered in oilcloth."
+      "alt_text": "Black-and-white photo of a farmhouse room with patterned wallpaper and linoleum floor, where a small child sits on a wooden chair in front of a Singer sewing machine. Around the room are coats on wall hooks, a high chair, a dresser with a mirror and clock, framed pictures, and a table covered in oilcloth.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/interior-of-home-of-fsa-farm-security-administra.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/interior-of-home-of-fsa-farm-security-administra.webp",
+      "city": "Lille",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 47.2800412,
+      "lng": -68.1097553,
+      "geo_precision": "city"
     },
     {
       "id": "loc-4a714e0ea5",
@@ -357,7 +459,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/unknown/brackenridge-park-donkey-barn-950-east-hildebran.jpg",
       "status": "captioned",
       "caption": "San Antonio, Texas: a 2013 drawing of Brackenridge Park's Donkey Barn shows its southeast tower of rough stone, with canales jutting from the roof to shed rain.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Architectural drawing sheet titled 'The Donkey Barn at Brackenridge Park, San Antonio, Texas,' showing a detailed pen illustration of a square rubble-stone tower with tall barred windows and roof drainage spouts. The sheet also includes a historic park map and several paragraphs of descriptive text."
+      "alt_text": "Architectural drawing sheet titled 'The Donkey Barn at Brackenridge Park, San Antonio, Texas,' showing a detailed pen illustration of a square rubble-stone tower with tall barred windows and roof drainage spouts. The sheet also includes a historic park map and several paragraphs of descriptive text.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/unknown/brackenridge-park-donkey-barn-950-east-hildebran.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/unknown/brackenridge-park-donkey-barn-950-east-hildebran.webp",
+      "city": "San Antonio",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 29.4246002,
+      "lng": -98.4951405,
+      "geo_precision": "city"
     },
     {
       "id": "loc-c6c72d8c04",
@@ -376,7 +486,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
       "status": "captioned",
       "caption": "Gettysburg, Pennsylvania, 1913: five Civil War veterans stand hats in hand before the reunion tents, two of them clasping hands in the tall grass fifty years after the battle.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of five elderly, mostly bearded men in dark suits standing in tall grass in front of large canvas tents, most holding straw or felt hats. The second and third men from the left are shaking hands."
+      "alt_text": "Black-and-white photograph of five elderly, mostly bearded men in dark suits standing in tall grass in front of large canvas tents, most holding straw or felt hats. The second and third men from the left are shaking hands.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
+      "city": "Gettysburg",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.8308973,
+      "lng": -77.231012,
+      "geo_precision": "city"
     },
     {
       "id": "loc-9c0e27e20e",
@@ -395,7 +513,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1887/dan-casey-philadelphia-quakers-baseball-card-por.jpg",
       "status": "captioned",
       "caption": "1887: Dan Casey of the Philadelphia Quakers twists into his pitching motion in red stockings and a striped cap, his name stamped below: 'Casey, Pitcher, Phila.'\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A worn, color-lithographed 1887 baseball card showing pitcher Dan Casey mid-throw in a green-blue shirt, red belt, gray knickers, red stockings, and striped cap, on a grassy field with trees and a building behind him. The bottom reads 'Casey, Pitcher, Phila.'"
+      "alt_text": "A worn, color-lithographed 1887 baseball card showing pitcher Dan Casey mid-throw in a green-blue shirt, red belt, gray knickers, red stockings, and striped cap, on a grassy field with trees and a building behind him. The bottom reads 'Casey, Pitcher, Phila.'",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1887/dan-casey-philadelphia-quakers-baseball-card-por.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1887/dan-casey-philadelphia-quakers-baseball-card-por.webp",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country"
     },
     {
       "id": "loc-4718319b5f",
@@ -414,7 +540,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/am-humane-conservation-ass-n-1-12-23.jpg",
       "status": "captioned",
       "caption": "January 12, 1923: Members of the Am. Humane Conservation Ass'n pose on stone steps in winter coats. Four women in furs and feathered hats; one holds a muff and a white paper.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of three men and four women standing in a row on stone steps before a building with tall windows and glass double doors. The men wear dark overcoats and hold hats; the women wear long coats, several trimmed with fur, and wide hats decorated with feathers."
+      "alt_text": "Black-and-white photo of three men and four women standing in a row on stone steps before a building with tall windows and glass double doors. The men wear dark overcoats and hold hats; the women wear long coats, several trimmed with fur, and wide hats decorated with feathers.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/am-humane-conservation-ass-n-1-12-23.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/am-humane-conservation-ass-n-1-12-23.webp",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country"
     },
     {
       "id": "loc-fed4c23910",
@@ -433,7 +567,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.jpg",
       "status": "captioned",
       "caption": "Undated view of the El Paso Lode, half a mile east of Cripple Creek, Teller County, Colorado. A headframe rises above pale waste-rock dumps beside a wooden mine building.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a grassy meadow in the foreground and, beyond it, a sloping hillside dotted with pine trees, where a small wooden mine building, a tall headframe, a utility pole, and light-colored piles of mine waste rock sit. The print has a black border with the label HAER No. CO-92-1 along the right edge."
+      "alt_text": "Black-and-white photograph of a grassy meadow in the foreground and, beyond it, a sloping hillside dotted with pine trees, where a small wooden mine building, a tall headframe, a utility pole, and light-colored piles of mine waste rock sit. The print has a black border with the label HAER No. CO-92-1 along the right edge.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.webp",
+      "city": "Cripple Creek",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.7466555,
+      "lng": -105.1783149,
+      "geo_precision": "city"
     },
     {
       "id": "loc-55a6fab0b6",
@@ -452,7 +594,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.jpg",
       "status": "captioned",
       "caption": "Jerash, Jordan, 1900: wind-bent trees frame the grand colonnade of ancient Gerasa, its Roman columns standing in open fields beyond a low stone wall and thick brush.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white stereograph showing two nearly identical views of a row of ancient stone columns across a grassy field at Jerash. Tall, windblown trees and dense brush fill the foreground."
+      "alt_text": "Black-and-white stereograph showing two nearly identical views of a row of ancient stone columns across a grassy field at Jerash. Tall, windblown trees and dense brush fill the foreground.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
+      "city": "Jerash",
+      "country": "Jordan",
+      "country_code": "JO",
+      "lat": 32.278448,
+      "lng": 35.8896803,
+      "geo_precision": "city"
     },
     {
       "id": "loc-85a6bdb459",
@@ -471,7 +621,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/birds-at-water-s-edge.jpg",
       "status": "captioned",
       "caption": "United States, 1915: A swan curls its neck beside a small duck on a muddy shore, while a second swan rests afloat with its head tucked in, under bare trees.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a white swan with its neck curved down, standing on a muddy pond shore next to a small duck. A second swan floats on the water with its head tucked, and more ducks sit on rocks beneath leafless trees."
+      "alt_text": "Black-and-white photograph of a white swan with its neck curved down, standing on a muddy pond shore next to a small duck. A second swan floats on the water with its head tucked, and more ducks sit on rocks beneath leafless trees.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/birds-at-water-s-edge.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1915/birds-at-water-s-edge.webp",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country"
     },
     {
       "id": "loc-380735d732",
@@ -490,7 +648,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/schneider-c.jpg",
       "status": "captioned",
       "caption": "1894: C. Schneider poses for a studio portrait, his long gray beard spilling over a heavy coat, a watch chain at his vest. Flaking emulsion scars the negative.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of a heavyset man with short hair and a long, graying beard, wearing a textured suit jacket and vest with a watch chain. The negative is damaged, with peeling patches and stains across the background and a blank strip along the top."
+      "alt_text": "Black-and-white studio portrait of a heavyset man with short hair and a long, graying beard, wearing a textured suit jacket and vest with a watch chain. The negative is damaged, with peeling patches and stains across the background and a blank strip along the top.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/schneider-c.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/schneider-c.webp",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null
     },
     {
       "id": "loc-4458319a78",
@@ -509,7 +675,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1914/posters-one-of-the-posters-used-by-the-american-.jpg",
       "status": "captioned",
       "caption": "1914: In a snowy wood, children in wooden clogs gather firewood, one boy kneeling to bundle sticks. A poster by A.M. Upjohn for the American Red Cross Child Welfare Department.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of an illustrated poster showing four children in winter clothes and wooden clogs gathering firewood in a snowy forest. Three stand beside a tall stack of bundled sticks while a fourth kneels in the foreground holding a bundle; the artwork is signed \"A.M. Upjohn.\""
+      "alt_text": "Black-and-white photograph of an illustrated poster showing four children in winter clothes and wooden clogs gathering firewood in a snowy forest. Three stand beside a tall stack of bundled sticks while a fourth kneels in the foreground holding a bundle; the artwork is signed \"A.M. Upjohn.\"",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1914/posters-one-of-the-posters-used-by-the-american-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1914/posters-one-of-the-posters-used-by-the-american-.webp",
+      "city": "Paris",
+      "country": "France",
+      "country_code": "FR",
+      "lat": 48.8588897,
+      "lng": 2.320041,
+      "geo_precision": "city"
     },
     {
       "id": "loc-98b4aec2f9",
@@ -528,7 +702,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1919/group-champ-clark-right.jpg",
       "status": "captioned",
       "caption": "Washington, D.C., 1919: Champ Clark, right, in a long overcoat with papers in hand, poses on stone steps beside a young soldier in WWI uniform and a woman holding a fur stole.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of four people standing on the stone steps of a large building with an arched passage: a man in a suit and fedora, a woman in a dark dress holding a fur stole and beaded purse, a young soldier in uniform and cap, and an older man in a long overcoat and hat holding papers."
+      "alt_text": "Black-and-white photo of four people standing on the stone steps of a large building with an arched passage: a man in a suit and fedora, a woman in a dark dress holding a fur stole and beaded purse, a young soldier in uniform and cap, and an older man in a long overcoat and hat holding papers.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1919/group-champ-clark-right.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1919/group-champ-clark-right.webp",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city"
     },
     {
       "id": "loc-5515af5d7e",
@@ -547,7 +729,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
       "status": "captioned",
       "caption": "1935: A woman in a floral dress tips a pail of feed into a trough as dozens of young barred chickens crowd around her feet. The black disc is a hole punched in the negative.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a woman in a floral print dress bending to pour feed from a metal pail into a long wooden trough, surrounded by a dense flock of young barred chickens beside a white clapboard building. A wire fence, a parked truck, and a field are in the background, and a solid black circle from a hole punched in the negative covers part of the lower center."
+      "alt_text": "Black-and-white photo of a woman in a floral print dress bending to pour feed from a metal pail into a long wooden trough, surrounded by a dense flock of young barred chickens beside a white clapboard building. A wire fence, a parked truck, and a field are in the background, and a solid black circle from a hole punched in the negative covers part of the lower center.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country"
     },
     {
       "id": "loc-65b5ea662e",
@@ -566,7 +756,15 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/bath-g-v.jpg",
       "status": "captioned",
       "caption": "1894: G.V. Bath poses for a studio portrait in rimless pince-nez, a stiff high collar and pale tie, hair parted. His name is handwritten across the top of the glass negative.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of a young man with side-parted, slicked hair, rimless pince-nez glasses, a high white collar, a pale tie, a dark vest and a dark jacket, looking off to the left. A handwritten label reading \"G.V. Bath\" runs across the top of the negative, and the upper-left corner shows damage."
+      "alt_text": "Black-and-white studio portrait of a young man with side-parted, slicked hair, rimless pince-nez glasses, a high white collar, a pale tie, a dark vest and a dark jacket, looking off to the left. A handwritten label reading \"G.V. Bath\" runs across the top of the negative, and the upper-left corner shows damage.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/bath-g-v.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/bath-g-v.webp",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null
     },
     {
       "id": "loc-0b1388c398",
@@ -585,8 +783,53 @@
       "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1932/no-caption.jpg",
       "status": "captioned",
       "caption": "1932, United States: A man in a morning coat and striped trousers stands at a CBS microphone before a velvet curtain, ready to speak to a radio audience across the nation.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a heavyset man in a dark morning coat, tie, and pinstriped trousers standing beside a boxy microphone on a tall stand labeled \"CBS.\" Behind him hangs a dark velvet curtain with a decorative fringe, and a paneled door is visible at right."
+      "alt_text": "Black-and-white photo of a heavyset man in a dark morning coat, tie, and pinstriped trousers standing beside a boxy microphone on a tall stand labeled \"CBS.\" Behind him hangs a dark velvet curtain with a decorative fringe, and a paneled door is visible at right.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1932/no-caption.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1932/no-caption.webp",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country"
     }
   ],
-  "published": []
+  "published": [
+    {
+      "id": "commons-6c6ada7430",
+      "source": "commons",
+      "title": "A Street Scene in Seoul, 1904",
+      "year": 1904,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Street_Scene_in_Seoul,_1904.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_Street_Scene_in_Seoul%2C_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_Street_Scene_in_Seoul%2C_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1288,
+      "height": 1856,
+      "r2_key": "1904/a-street-scene-in-seoul-1904.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/a-street-scene-in-seoul-1904.jpg",
+      "status": "published",
+      "caption": "Seoul, 1904: a child leans forward on a dirt street with a little one tied to their back, while a man bends over wooden buckets beside a parked rickshaw and a tiled-roof building.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white newspaper halftone in a decorative border showing a dirt street in Seoul, where a man bends over wooden buckets at left and a child carrying a younger child on their back stands at center. Behind them are a rickshaw, a hanging sign with Korean lettering, and buildings with tiled roofs; the printed caption reads 'A Street Scene in Seoul.'",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1904/a-street-scene-in-seoul-1904.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1904/a-street-scene-in-seoul-1904.webp",
+      "city": "Seoul",
+      "country": "South Korea",
+      "country_code": "KR",
+      "lat": 37.5666791,
+      "lng": 126.9782914,
+      "geo_precision": "city",
+      "publications": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SepiaStoriesHQ/status/2129198033288228898",
+          "at": "2026-12-05T12:55:00+00:00",
+          "via": "manual-web"
+        }
+      ]
+    }
+  ]
 }
