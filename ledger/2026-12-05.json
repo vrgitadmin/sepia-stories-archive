@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:27:31.986662+00:00",
+  "generated_at": "2026-12-05T13:40:56.010772+00:00",
   "counts": {
     "candidates": 29,
     "captioned": 29,
@@ -36,10 +36,11 @@
           "error": null
         },
         "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "3n3wfwacle22k",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wfwacle22k",
+          "at": "2026-12-05T13:28:00+00:00",
+          "via": "manual-web",
           "error": null
         },
         "pinterest": {
