@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T16:13:09.071608+00:00",
+  "updated_at": "2026-12-05T16:20:11.541293+00:00",
   "candidates": [
     {
       "id": "commons-1ca94124c3",
@@ -56,7 +56,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-1ca94124c3.jpg"
     },
     {
       "id": "commons-2f1a6b8915",
@@ -112,7 +113,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-2f1a6b8915.jpg"
     },
     {
       "id": "commons-52b4fcb40f",
@@ -168,7 +170,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-52b4fcb40f.jpg"
     },
     {
       "id": "commons-62ee46dfbc",
