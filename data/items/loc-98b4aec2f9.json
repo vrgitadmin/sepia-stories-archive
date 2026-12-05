@@ -1,0 +1,55 @@
+{
+  "id": "loc-98b4aec2f9",
+  "source": "loc",
+  "title": "[Group; Champ Clark, right]",
+  "year": 1919,
+  "year_end": null,
+  "location": "washington d.c., washington (d.c.), district of columbia, united states",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2016869916/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/12000/12070v.jpg#h=732&w=1024",
+  "width": 1024,
+  "height": 732,
+  "r2_key": "1919/group-champ-clark-right.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1919/group-champ-clark-right.jpg",
+  "status": "captioned",
+  "caption": "Washington, D.C., 1919: Champ Clark, right, in a long overcoat with papers in hand, poses on stone steps beside a young soldier in WWI uniform and a woman holding a fur stole.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white photo of four people standing on the stone steps of a large building with an arched passage: a man in a suit and fedora, a woman in a dark dress holding a fur stole and beaded purse, a young soldier in uniform and cap, and an older man in a long overcoat and hat holding papers.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1919/group-champ-clark-right.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1919/group-champ-clark-right.webp",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 38.8950982,
+  "lng": -77.0363849,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
