@@ -1,0 +1,55 @@
+{
+  "id": "loc-65b5ea662e",
+  "source": "loc",
+  "title": "Bath, G.V.",
+  "year": 1894,
+  "year_end": null,
+  "location": "",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2016697831/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/bellcm/10300/10392v.jpg#h=1024&w=749",
+  "width": 749,
+  "height": 1024,
+  "r2_key": "1894/bath-g-v.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/bath-g-v.jpg",
+  "status": "captioned",
+  "caption": "1894: G.V. Bath poses for a studio portrait in rimless pince-nez, a stiff high collar and pale tie, hair parted. His name is handwritten across the top of the glass negative.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white studio portrait of a young man with side-parted, slicked hair, rimless pince-nez glasses, a high white collar, a pale tie, a dark vest and a dark jacket, looking off to the left. A handwritten label reading \"G.V. Bath\" runs across the top of the negative, and the upper-left corner shows damage.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/bath-g-v.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/bath-g-v.webp",
+  "city": "",
+  "country": "",
+  "country_code": "",
+  "lat": null,
+  "lng": null,
+  "geo_precision": null,
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
