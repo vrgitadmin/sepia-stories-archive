@@ -1,0 +1,56 @@
+{
+  "id": "commons-cc810d84b2",
+  "source": "commons",
+  "title": "Street scene willard hotel 30376a",
+  "year": 1915,
+  "year_end": 1950,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Street_scene_willard_hotel_30376a.tif",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Street_scene_willard_hotel_30376a.tif/lossy-page1-1920px-Street_scene_willard_hotel_30376a.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Street_scene_willard_hotel_30376a.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 1390,
+  "r2_key": "1915/street-scene-willard-hotel-30376a.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/street-scene-willard-hotel-30376a.jpg",
+  "status": "captioned",
+  "caption": "Sometime between 1915 and 1950, a crowd of men in bowlers and fedoras clusters on the corner outside the Willard Hotel, while a streetcar waits at left and a cyclist pauses to see what the fuss is about.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white photo of a large crowd of men in dark suits and hats gathered on a paved street corner in front of a tall, ornate hotel with a columned entrance and a tree beside it. A streetcar stands at left, a row of cars is parked along the curb at right, and a man stands next to a bicycle near a small pile of dirt.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/street-scene-willard-hotel-30376a.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1915/street-scene-willard-hotel-30376a.webp",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 38.8950982,
+  "lng": -77.0363849,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
