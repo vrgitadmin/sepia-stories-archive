@@ -1,0 +1,56 @@
+{
+  "id": "commons-af5dcc92a1",
+  "source": "commons",
+  "title": "1905-12-07 Broadway North from Ann Street, New York A",
+  "year": 1905,
+  "year_end": null,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1905-12-07_Broadway_North_from_Ann_Street,_New_York_A.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg/1920px-1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 2934,
+  "r2_key": "1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
+  "status": "captioned",
+  "caption": "Broadway, New York, 1905: streetcars line up on the tracks north from Ann Street as pedestrians in hats and long coats crowd the street. A handwritten December note loops across the sky.\nSource: Wikimedia Commons",
+  "alt_text": "Sepia postcard looking north along Broadway in New York, showing several streetcars and horse-drawn wagons on cobblestone tracks, crowds of pedestrians, and tall buildings including an ornate domed building on the right. Cursive handwriting runs across the sky, and the printed caption at the bottom reads 'Broadway – North from Ann Street, New York.'",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
+  "city": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 40.7127281,
+  "lng": -74.0060152,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
