@@ -18,7 +18,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageFilter, ImageOps, ImageStat
 
 from _store import load_all, save_all
 
@@ -132,6 +132,30 @@ def make_webp(img, width, quality):
     return buf.getvalue()
 
 
+def enhance_image(img):
+    """Non-generative restoration (user-approved 2026-12-05): descreen +
+    denoise for near-grayscale scans, levels stretch, conservative 2x
+    upscale, unsharp. No content is invented; color images keep their
+    colors (levels are stretched on the luminance channel only)."""
+    img = img.convert("RGB")
+    gray = img.convert("L").convert("RGB")
+    mean_diff = sum(ImageStat.Stat(ImageChops.difference(img, gray)).mean) / 3
+    if mean_diff < 6:  # near-grayscale: full halftone treatment
+        g = img.convert("L")
+        g = g.filter(ImageFilter.MedianFilter(3))
+        g = g.filter(ImageFilter.GaussianBlur(1.1))
+        g = ImageOps.autocontrast(g, cutoff=1)
+        out = g.convert("RGB")
+    else:  # color: stretch luminance only
+        ycbcr = img.convert("YCbCr")
+        y, cb, cr = ycbcr.split()
+        y = ImageOps.autocontrast(y, cutoff=1)
+        out = Image.merge("YCbCr", (y, cb, cr)).convert("RGB")
+    out = out.resize((out.width * 2, out.height * 2), Image.LANCZOS)
+    return out.filter(ImageFilter.UnsharpMask(radius=2.2, percent=68,
+                                              threshold=2))
+
+
 def process_candidate(cand, seen_ids):
     """Download image, verify size with PIL, upload to R2, return state entry."""
     if cand["id"] in seen_ids or not title_is_photo(cand["title"]):
@@ -151,12 +175,28 @@ def process_candidate(cand, seen_ids):
     if max(w, h) < 1000:
         print(f"  skip {cand['id']}: too small {w}x{h}", file=sys.stderr)
         return None
+    # Prefer the full original over the preview thumb when it is a plain
+    # JPEG at least as large (the untouched original stays linked in
+    # image_url_original / source_url for provenance).
+    orig_url = cand.get("image_url_original")
+    if (orig_url and orig_url != cand["image_url"]
+            and orig_url.lower().split("?")[0].endswith((".jpg", ".jpeg"))):
+        try:
+            img_o = Image.open(io.BytesIO(http_get(
+                orig_url, timeout=20, max_bytes=12_000_000, deadline_s=40)))
+            if max(img_o.size) >= max(w, h):
+                img, w, h = img_o, img_o.size[0], img_o.size[1]
+        except Exception:  # noqa: BLE001 - fall back to the preview silently
+            pass
+    if max(img.size) > 3000:  # keep the 2x enhancement bounded
+        img.thumbnail((3000, 3000), Image.LANCZOS)
+    img = enhance_image(img)
+    w, h = img.size
     year = cand.get("year")
     key = f"{year or 'unknown'}/{slugify(cand['title'], cand['id'])}.jpg"
-    if img.format != "JPEG":
-        buf = io.BytesIO()
-        img.convert("RGB").save(buf, "JPEG", quality=90)
-        raw = buf.getvalue()
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=90)
+    raw = buf.getvalue()
     r2_url = r2_upload(key, raw)
     # Foundation for the future map/search site: WebP thumbnail (400px,
     # for grids) + display image (1024px, for detail pages), stored
@@ -173,6 +213,7 @@ def process_candidate(cand, seen_ids):
     entry = dict(cand)
     entry.update({"width": w, "height": h, "r2_key": key, "r2_url": r2_url,
                   "thumb_url": thumb_url, "display_url": display_url,
+                  "enhanced": True,
                   "status": "candidate", "caption": None, "alt_text": None})
     return entry
 
