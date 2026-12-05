@@ -1,0 +1,55 @@
+{
+  "id": "loc-9c0e27e20e",
+  "source": "loc",
+  "title": "[Dan Casey, Philadelphia Quakers, baseball card portrait]",
+  "year": 1887,
+  "year_end": null,
+  "location": "",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2007680776/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/bbc/0000/0030/0036fv.jpg#h=1024&w=609",
+  "width": 609,
+  "height": 1024,
+  "r2_key": "1887/dan-casey-philadelphia-quakers-baseball-card-por.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1887/dan-casey-philadelphia-quakers-baseball-card-por.jpg",
+  "status": "captioned",
+  "caption": "1887: Dan Casey of the Philadelphia Quakers twists into his pitching motion in red stockings and a striped cap, his name stamped below: 'Casey, Pitcher, Phila.'\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "A worn, color-lithographed 1887 baseball card showing pitcher Dan Casey mid-throw in a green-blue shirt, red belt, gray knickers, red stockings, and striped cap, on a grassy field with trees and a building behind him. The bottom reads 'Casey, Pitcher, Phila.'",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1887/dan-casey-philadelphia-quakers-baseball-card-por.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1887/dan-casey-philadelphia-quakers-baseball-card-por.webp",
+  "city": "",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 39.7837304,
+  "lng": -100.445882,
+  "geo_precision": "country",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
