@@ -1,0 +1,55 @@
+{
+  "id": "loc-4718319b5f",
+  "source": "loc",
+  "title": "Am. Humane Conservation Ass'n., 1/12/23",
+  "year": 1923,
+  "year_end": null,
+  "location": "",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2016833989/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/07600/07648v.jpg#h=817&w=1024",
+  "width": 1024,
+  "height": 817,
+  "r2_key": "1923/am-humane-conservation-ass-n-1-12-23.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/am-humane-conservation-ass-n-1-12-23.jpg",
+  "status": "captioned",
+  "caption": "January 12, 1923: Members of the Am. Humane Conservation Ass'n pose on stone steps in winter coats. Four women in furs and feathered hats; one holds a muff and a white paper.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white photo of three men and four women standing in a row on stone steps before a building with tall windows and glass double doors. The men wear dark overcoats and hold hats; the women wear long coats, several trimmed with fur, and wide hats decorated with feathers.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/am-humane-conservation-ass-n-1-12-23.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/am-humane-conservation-ass-n-1-12-23.webp",
+  "city": "",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 39.7837304,
+  "lng": -100.445882,
+  "geo_precision": "country",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
