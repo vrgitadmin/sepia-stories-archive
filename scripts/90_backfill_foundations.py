@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """90_backfill_foundations — one-off backfill for the two Day-2 foundations:
+DEPRECATED after the 2026-12-05 store migration (91): this script reads
+and writes data/state.json directly. Do not re-run; use _store instead.
 (1) WebP thumbnail (400px) + display (1024px) variants in R2 for every
     existing candidate, (2) structured geo fields (city / country /
     country_code from the gateway model over title+caption text only,
