@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T16:20:11.586272+00:00",
+  "generated_at": "2026-12-05T21:53:56.804791+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 2
+    "candidates": 27,
+    "captioned": 27,
+    "published": 3
   },
   "items": [
     {
@@ -61,6 +61,54 @@
       }
     },
     {
+      "title": "Men talk, street scene at (High Street,) Holyoke, Massachusetts (1941)",
+      "year": 1941,
+      "year_end": null,
+      "location": "",
+      "city": "Holyoke",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.2071184,
+      "lng": -72.6075851,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Men_talk,_street_scene_at_(High_Street,)_Holyoke,_Massachusetts_(1941).jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/men-talk-street-scene-at-high-street-holyoke-mas.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
+      "caption": "High Street, Holyoke, Massachusetts, 1941: a cigarette dangling from his lips, one man leans on a lamppost, ankles crossed, while a friend in a fedora listens with hands clasped behind his back.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photo of three men in suits talking on a city sidewalk beside a lamppost. One leans against the post smoking, one in a fedora stands by a parked car, and one faces away from the camera, with storefronts and brick buildings behind them.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n3xc5rixrz2l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3xc5rixrz2l",
+          "at": "2026-12-05T21:53:56.598212+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "title": "A Street Scene in Seoul, 1904",
       "year": 1904,
       "year_end": null,
@@ -99,54 +147,6 @@
           "via": "manual-web-enhanced-repost",
           "image": "enhanced",
           "replaced_url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wfwacle22k",
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
-    },
-    {
-      "title": "Men talk, street scene at (High Street,) Holyoke, Massachusetts (1941)",
-      "year": 1941,
-      "year_end": null,
-      "location": "",
-      "city": "Holyoke",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 42.2071184,
-      "lng": -72.6075851,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Men_talk,_street_scene_at_(High_Street,)_Holyoke,_Massachusetts_(1941).jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/men-talk-street-scene-at-high-street-holyoke-mas.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
-      "caption": "High Street, Holyoke, Massachusetts, 1941: a cigarette dangling from his lips, one man leans on a lamppost, ankles crossed, while a friend in a fedora listens with hands clasped behind his back.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of three men in suits talking on a city sidewalk beside a lamppost. One leans against the post smoking, one in a fedora stands by a parked car, and one faces away from the camera, with storefronts and brick buildings behind them.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
           "error": null
         },
         "pinterest": {

@@ -1,64 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T16:26:39.115831+00:00",
+  "updated_at": "2026-12-05T21:53:56.739592+00:00",
   "candidates": [
-    {
-      "id": "commons-1ca94124c3",
-      "source": "commons",
-      "title": "Men talk, street scene at (High Street,) Holyoke, Massachusetts (1941)",
-      "year": 1941,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Men_talk,_street_scene_at_(High_Street,)_Holyoke,_Massachusetts_(1941).jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Men_talk%2C_street_scene_at_%28High_Street%2C%29_Holyoke%2C_Massachusetts_%281941%29.jpg/1920px-Men_talk%2C_street_scene_at_%28High_Street%2C%29_Holyoke%2C_Massachusetts_%281941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Men_talk%2C_street_scene_at_%28High_Street%2C%29_Holyoke%2C_Massachusetts_%281941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 1890,
-      "r2_key": "1941/men-talk-street-scene-at-high-street-holyoke-mas.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/men-talk-street-scene-at-high-street-holyoke-mas.jpg",
-      "status": "captioned",
-      "caption": "High Street, Holyoke, Massachusetts, 1941: a cigarette dangling from his lips, one man leans on a lamppost, ankles crossed, while a friend in a fedora listens with hands clasped behind his back.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of three men in suits talking on a city sidewalk beside a lamppost. One leans against the post smoking, one in a fedora stands by a parked car, and one faces away from the camera, with storefronts and brick buildings behind them.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
-      "city": "Holyoke",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 42.2071184,
-      "lng": -72.6075851,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-1ca94124c3.jpg"
-    },
     {
       "id": "commons-2f1a6b8915",
       "source": "commons",
@@ -1685,6 +1628,63 @@
           "at": "2026-12-05T16:23:00Z"
         }
       ]
+    },
+    {
+      "id": "commons-1ca94124c3",
+      "source": "commons",
+      "title": "Men talk, street scene at (High Street,) Holyoke, Massachusetts (1941)",
+      "year": 1941,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Men_talk,_street_scene_at_(High_Street,)_Holyoke,_Massachusetts_(1941).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Men_talk%2C_street_scene_at_%28High_Street%2C%29_Holyoke%2C_Massachusetts_%281941%29.jpg/1920px-Men_talk%2C_street_scene_at_%28High_Street%2C%29_Holyoke%2C_Massachusetts_%281941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Men_talk%2C_street_scene_at_%28High_Street%2C%29_Holyoke%2C_Massachusetts_%281941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1890,
+      "r2_key": "1941/men-talk-street-scene-at-high-street-holyoke-mas.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/men-talk-street-scene-at-high-street-holyoke-mas.jpg",
+      "status": "published",
+      "caption": "High Street, Holyoke, Massachusetts, 1941: a cigarette dangling from his lips, one man leans on a lamppost, ankles crossed, while a friend in a fedora listens with hands clasped behind his back.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photo of three men in suits talking on a city sidewalk beside a lamppost. One leans against the post smoking, one in a fedora stands by a parked car, and one faces away from the camera, with storefronts and brick buildings behind them.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/men-talk-street-scene-at-high-street-holyoke-mas.webp",
+      "city": "Holyoke",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.2071184,
+      "lng": -72.6075851,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n3xc5rixrz2l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3xc5rixrz2l",
+          "at": "2026-12-05T21:53:56.598212+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-1ca94124c3.jpg"
     }
   ]
 }
