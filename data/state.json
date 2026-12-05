@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T14:11:12.353250+00:00",
+  "updated_at": "2026-12-05T14:25:40.732526+00:00",
   "candidates": [
     {
       "id": "commons-1ca94124c3",
@@ -1552,6 +1552,63 @@
   ],
   "published": [
     {
+      "id": "commons-06a03bf195",
+      "source": "commons",
+      "title": "Charles John Watson - Watson-98267 - Street scene (probably Northern France) - circa 1890",
+      "year": 1890,
+      "year_end": 1890,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charles_John_Watson_-_Watson-98267_-_Street_scene_(probably_Northern_France)_-_circa_1890.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Charles_John_Watson_-_Watson-98267_-_Street_scene_%28probably_Northern_France%29_-_circa_1890.jpg/1920px-Charles_John_Watson_-_Watson-98267_-_Street_scene_%28probably_Northern_France%29_-_circa_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Charles_John_Watson_-_Watson-98267_-_Street_scene_%28probably_Northern_France%29_-_circa_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1644,
+      "r2_key": "1890/charles-john-watson-watson-98267-street-scene-pr.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1890/charles-john-watson-watson-98267-street-scene-pr.jpg",
+      "status": "published",
+      "caption": "Market day beside a Gothic church, probably in northern France. Women in white caps and aprons gather with baskets by the stalls in this watercolor by Charles John Watson, catalogued c. 1890 but signed 1905.\nSource: Wikimedia Commons",
+      "alt_text": "Watercolor painting of a sunlit street with a tall Gothic church facade at center, a shop with a blue 'Cafés' sign and posters on the left, and a crowd of townspeople with baskets around market stalls under awnings. Signed lower left 'Charles J. Watson 1905'.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1890/charles-john-watson-watson-98267-street-scene-pr.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1890/charles-john-watson-watson-98267-street-scene-pr.webp",
+      "city": "",
+      "country": "France",
+      "country_code": "FR",
+      "lat": 46.603354,
+      "lng": 1.8883335,
+      "geo_precision": "country",
+      "channels": {
+        "x": {
+          "status": "published",
+          "post_id": "2129220483027808325",
+          "url": "https://x.com/SepiaStoriesHQ/status/2129220483027808325",
+          "at": "2026-12-05T14:24:00+00:00",
+          "via": "manual-web",
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n3wicdm2yf2u",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wicdm2yf2u",
+          "at": "2026-12-05T14:11:12.348194+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published"
+    },
+    {
       "id": "commons-6c6ada7430",
       "source": "commons",
       "title": "A Street Scene in Seoul, 1904",
@@ -1593,62 +1650,6 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wfwacle22k",
           "at": "2026-12-05T13:28:00+00:00",
           "via": "manual-web",
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "published"
-    },
-    {
-      "id": "commons-06a03bf195",
-      "source": "commons",
-      "title": "Charles John Watson - Watson-98267 - Street scene (probably Northern France) - circa 1890",
-      "year": 1890,
-      "year_end": 1890,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Charles_John_Watson_-_Watson-98267_-_Street_scene_(probably_Northern_France)_-_circa_1890.jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Charles_John_Watson_-_Watson-98267_-_Street_scene_%28probably_Northern_France%29_-_circa_1890.jpg/1920px-Charles_John_Watson_-_Watson-98267_-_Street_scene_%28probably_Northern_France%29_-_circa_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Charles_John_Watson_-_Watson-98267_-_Street_scene_%28probably_Northern_France%29_-_circa_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 1644,
-      "r2_key": "1890/charles-john-watson-watson-98267-street-scene-pr.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1890/charles-john-watson-watson-98267-street-scene-pr.jpg",
-      "status": "published",
-      "caption": "Market day beside a Gothic church, probably in northern France. Women in white caps and aprons gather with baskets by the stalls in this watercolor by Charles John Watson, catalogued c. 1890 but signed 1905.\nSource: Wikimedia Commons",
-      "alt_text": "Watercolor painting of a sunlit street with a tall Gothic church facade at center, a shop with a blue 'Cafés' sign and posters on the left, and a crowd of townspeople with baskets around market stalls under awnings. Signed lower left 'Charles J. Watson 1905'.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1890/charles-john-watson-watson-98267-street-scene-pr.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1890/charles-john-watson-watson-98267-street-scene-pr.webp",
-      "city": "",
-      "country": "France",
-      "country_code": "FR",
-      "lat": 46.603354,
-      "lng": 1.8883335,
-      "geo_precision": "country",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n3wicdm2yf2u",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wicdm2yf2u",
-          "at": "2026-12-05T14:11:12.348194+00:00",
           "error": null
         },
         "pinterest": {
