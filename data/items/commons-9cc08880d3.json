@@ -1,0 +1,56 @@
+{
+  "id": "commons-9cc08880d3",
+  "source": "commons",
+  "title": "A streetcar at Hastings and Granville, Vancouver, in 1905",
+  "year": 1905,
+  "year_end": 1905,
+  "location": "",
+  "source_name": "Wikimedia Commons",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_streetcar_at_Hastings_and_Granville,_Vancouver,_in_1905.jpg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/A_streetcar_at_Hastings_and_Granville%2C_Vancouver%2C_in_1905.jpg/1920px-A_streetcar_at_Hastings_and_Granville%2C_Vancouver%2C_in_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/7/78/A_streetcar_at_Hastings_and_Granville%2C_Vancouver%2C_in_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 1920,
+  "height": 2535,
+  "r2_key": "1905/a-streetcar-at-hastings-and-granville-vancouver-.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/a-streetcar-at-hastings-and-granville-vancouver-.jpg",
+  "status": "captioned",
+  "caption": "Vancouver, 1905: at Hastings and Granville, a man with a furled umbrella strides along a rain-slicked sidewalk past stone columns, while a streetcar waits at the corner and women in plumed hats walk toward him.\nSource: Wikimedia Commons",
+  "alt_text": "Black-and-white photo of a wet city sidewalk beside a building with massive fluted stone columns. A man in a dark coat and hat walks away from the camera holding a closed umbrella, a group of men and women in long dark coats and large feathered hats walks toward him, and a streetcar stands on the street at left beneath telegraph poles and a street clock.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/a-streetcar-at-hastings-and-granville-vancouver-.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/a-streetcar-at-hastings-and-granville-vancouver-.webp",
+  "city": "Vancouver",
+  "country": "Canada",
+  "country_code": "CA",
+  "lat": 49.2608724,
+  "lng": -123.113952,
+  "geo_precision": "city",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
