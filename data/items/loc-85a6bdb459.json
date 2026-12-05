@@ -1,0 +1,55 @@
+{
+  "id": "loc-85a6bdb459",
+  "source": "loc",
+  "title": "[Birds at water's edge]",
+  "year": 1915,
+  "year_end": null,
+  "location": "united states",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2016884684/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/29700/29735v.jpg#h=734&w=1024",
+  "width": 1024,
+  "height": 734,
+  "r2_key": "1915/birds-at-water-s-edge.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/birds-at-water-s-edge.jpg",
+  "status": "captioned",
+  "caption": "United States, 1915: A swan curls its neck beside a small duck on a muddy shore, while a second swan rests afloat with its head tucked in, under bare trees.\nSource: Library of Congress, Prints & Photographs Division",
+  "alt_text": "Black-and-white photograph of a white swan with its neck curved down, standing on a muddy pond shore next to a small duck. A second swan floats on the water with its head tucked, and more ducks sit on rocks beneath leafless trees.",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/birds-at-water-s-edge.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1915/birds-at-water-s-edge.webp",
+  "city": "",
+  "country": "United States",
+  "country_code": "US",
+  "lat": 39.7837304,
+  "lng": -100.445882,
+  "geo_precision": "country",
+  "channels": {
+    "x": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "pinterest": {
+      "status": "pending",
+      "post_id": null,
+      "url": null,
+      "at": null,
+      "error": null
+    },
+    "site": {
+      "status": "listed",
+      "url": null
+    }
+  },
+  "list": "candidates"
+}
