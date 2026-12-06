@@ -14,7 +14,7 @@
   "height": 1448,
   "r2_key": "1926/aerial-photograph-of-lower-manhattan-in-new-york.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/aerial-photograph-of-lower-manhattan-in-new-york.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "May 26, 1926: An Army Air Service camera looks down on Lower Manhattan, New York City. Steam curls from rooftops as skyscrapers rise toward a harbor dotted with ships.\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white aerial photograph of Lower Manhattan's dense blocks and skyscrapers, with steam rising from rooftops and a harbor full of boats beyond. Handwritten text along the bottom reads '(046-870N-14) (5-26-26-10A) (12-800) Lower Manhattan, New York City,' and a faint Air Service U.S. Army photo section stamp appears at lower left.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
@@ -34,10 +34,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n3zskz2bri2o",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3zskz2bri2o",
+      "at": "2026-12-06T21:52:59.807066+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,5 +52,5 @@
       "url": null
     }
   },
-  "list": "candidates"
+  "list": "published"
 }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T17:16:53.565522+00:00",
+  "generated_at": "2026-12-06T21:52:59.874441+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 5
+    "candidates": 28,
+    "captioned": 28,
+    "published": 6
   },
   "items": [
     {
@@ -205,6 +205,54 @@
       }
     },
     {
+      "title": "Aerial Photograph of Lower Manhattan in New York City - NARA - 7455641",
+      "year": 1926,
+      "year_end": 1926,
+      "location": "",
+      "city": "New York City",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_Photograph_of_Lower_Manhattan_in_New_York_City_-_NARA_-_7455641.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/aerial-photograph-of-lower-manhattan-in-new-york.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
+      "caption": "May 26, 1926: An Army Air Service camera looks down on Lower Manhattan, New York City. Steam curls from rooftops as skyscrapers rise toward a harbor dotted with ships.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white aerial photograph of Lower Manhattan's dense blocks and skyscrapers, with steam rising from rooftops and a harbor full of boats beyond. Handwritten text along the bottom reads '(046-870N-14) (5-26-26-10A) (12-800) Lower Manhattan, New York City,' and a faint Air Service U.S. Army photo section stamp appears at lower left.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n3zskz2bri2o",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3zskz2bri2o",
+          "at": "2026-12-06T21:52:59.807066+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "title": "A Street Scene in Seoul, 1904",
       "year": 1904,
       "year_end": null,
@@ -243,54 +291,6 @@
           "via": "manual-web-enhanced-repost",
           "image": "enhanced",
           "replaced_url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wfwacle22k",
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
-    },
-    {
-      "title": "Aerial Photograph of Lower Manhattan in New York City - NARA - 7455641",
-      "year": 1926,
-      "year_end": 1926,
-      "location": "",
-      "city": "New York City",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.7127281,
-      "lng": -74.0060152,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_Photograph_of_Lower_Manhattan_in_New_York_City_-_NARA_-_7455641.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/aerial-photograph-of-lower-manhattan-in-new-york.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1926/aerial-photograph-of-lower-manhattan-in-new-york.webp",
-      "caption": "May 26, 1926: An Army Air Service camera looks down on Lower Manhattan, New York City. Steam curls from rooftops as skyscrapers rise toward a harbor dotted with ships.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white aerial photograph of Lower Manhattan's dense blocks and skyscrapers, with steam rising from rooftops and a harbor full of boats beyond. Handwritten text along the bottom reads '(046-870N-14) (5-26-26-10A) (12-800) Lower Manhattan, New York City,' and a faint Air Service U.S. Army photo section stamp appears at lower left.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
           "error": null
         },
         "pinterest": {
