@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T10:33:25.562186+00:00",
+  "generated_at": "2026-12-06T17:16:53.565522+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 4
+    "candidates": 29,
+    "captioned": 29,
+    "published": 5
   },
   "items": [
     {
@@ -157,6 +157,54 @@
       }
     },
     {
+      "title": "Street scene 30673a",
+      "year": 1921,
+      "year_end": 1923,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Street_scene_30673a.tif",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/street-scene-30673a.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/street-scene-30673a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/street-scene-30673a.webp",
+      "caption": "Circa 1921–1923: a work crew bends over the streetcar tracks, repairing the roadway while a lone motorcar waits at the curb and pedestrians stroll beneath leafless trees.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white elevated view of a wide city street with double streetcar tracks, where a group of workers is repairing the pavement and an early automobile is parked nearby. Leafless trees line the sidewalks, with brick row houses and turreted buildings on the left and a tall apartment building in the distance.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n3zd5bmmqz26",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3zd5bmmqz26",
+          "at": "2026-12-06T17:16:53.504032+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "title": "A Street Scene in Seoul, 1904",
       "year": 1904,
       "year_end": null,
@@ -195,54 +243,6 @@
           "via": "manual-web-enhanced-repost",
           "image": "enhanced",
           "replaced_url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wfwacle22k",
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
-    },
-    {
-      "title": "Street scene 30673a",
-      "year": 1921,
-      "year_end": 1923,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Street_scene_30673a.tif",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/street-scene-30673a.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/street-scene-30673a.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/street-scene-30673a.webp",
-      "caption": "Circa 1921–1923: a work crew bends over the streetcar tracks, repairing the roadway while a lone motorcar waits at the curb and pedestrians stroll beneath leafless trees.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white elevated view of a wide city street with double streetcar tracks, where a group of workers is repairing the pavement and an early automobile is parked nearby. Leafless trees line the sidewalks, with brick row houses and turreted buildings on the left and a tall apartment building in the distance.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
           "error": null
         },
         "pinterest": {

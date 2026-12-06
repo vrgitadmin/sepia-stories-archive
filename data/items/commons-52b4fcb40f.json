@@ -14,7 +14,7 @@
   "height": 1384,
   "r2_key": "1921/street-scene-30673a.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/street-scene-30673a.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Circa 1921–1923: a work crew bends over the streetcar tracks, repairing the roadway while a lone motorcar waits at the curb and pedestrians stroll beneath leafless trees.\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white elevated view of a wide city street with double streetcar tracks, where a group of workers is repairing the pavement and an early automobile is parked nearby. Leafless trees line the sidewalks, with brick row houses and turreted buildings on the left and a tall apartment building in the distance.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/street-scene-30673a.webp",
@@ -34,10 +34,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n3zd5bmmqz26",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3zd5bmmqz26",
+      "at": "2026-12-06T17:16:53.504032+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-52b4fcb40f.jpg"
 }

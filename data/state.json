@@ -1,64 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T10:33:25.514392+00:00",
+  "updated_at": "2026-12-06T17:16:53.509999+00:00",
   "candidates": [
-    {
-      "id": "commons-52b4fcb40f",
-      "source": "commons",
-      "title": "Street scene 30673a",
-      "year": 1921,
-      "year_end": 1923,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Street_scene_30673a.tif",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Street_scene_30673a.tif/lossy-page1-1920px-Street_scene_30673a.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Street_scene_30673a.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 1384,
-      "r2_key": "1921/street-scene-30673a.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/street-scene-30673a.jpg",
-      "status": "captioned",
-      "caption": "Circa 1921–1923: a work crew bends over the streetcar tracks, repairing the roadway while a lone motorcar waits at the curb and pedestrians stroll beneath leafless trees.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white elevated view of a wide city street with double streetcar tracks, where a group of workers is repairing the pavement and an early automobile is parked nearby. Leafless trees line the sidewalks, with brick row houses and turreted buildings on the left and a tall apartment building in the distance.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/street-scene-30673a.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/street-scene-30673a.webp",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-52b4fcb40f.jpg"
-    },
     {
       "id": "commons-62ee46dfbc",
       "source": "commons",
@@ -1797,6 +1740,63 @@
           "at": "2026-12-05T16:23:00Z"
         }
       ]
+    },
+    {
+      "id": "commons-52b4fcb40f",
+      "source": "commons",
+      "title": "Street scene 30673a",
+      "year": 1921,
+      "year_end": 1923,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Street_scene_30673a.tif",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Street_scene_30673a.tif/lossy-page1-1920px-Street_scene_30673a.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Street_scene_30673a.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1384,
+      "r2_key": "1921/street-scene-30673a.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/street-scene-30673a.jpg",
+      "status": "published",
+      "caption": "Circa 1921–1923: a work crew bends over the streetcar tracks, repairing the roadway while a lone motorcar waits at the curb and pedestrians stroll beneath leafless trees.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white elevated view of a wide city street with double streetcar tracks, where a group of workers is repairing the pavement and an early automobile is parked nearby. Leafless trees line the sidewalks, with brick row houses and turreted buildings on the left and a tall apartment building in the distance.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/street-scene-30673a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/street-scene-30673a.webp",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n3zd5bmmqz26",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3zd5bmmqz26",
+          "at": "2026-12-06T17:16:53.504032+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-52b4fcb40f.jpg"
     }
   ]
 }
