@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T01:48:14.515152+00:00",
+  "generated_at": "2026-12-06T10:33:25.562186+00:00",
   "counts": {
-    "candidates": 26,
-    "captioned": 26,
+    "candidates": 30,
+    "captioned": 30,
     "published": 4
   },
   "items": [
@@ -739,6 +739,28 @@
       }
     },
     {
+      "title": "[Twenty-fourth Lincoln dinner of the Republican Club of the City of New York, Waldorf-Astoria Hotel, Feb. 12, 1910]",
+      "year": 1910,
+      "year_end": null,
+      "location": "new york, united states, new york (state)",
+      "city": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2007663500/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "New York, Feb. 12, 1910: Men in white tie fill the Waldorf-Astoria for the Republican Club's Lincoln dinner, under a banner: \"With malice toward none, with charity for all.\"\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A black-and-white photograph of a large ornate banquet hall filled with round tables of men in formal evening dress. American flags and bunting drape the balconies and walls, and a banner reads \"With malice toward none, with charity for all.\"",
+      "status": "captioned",
+      "channels": null
+    },
+    {
       "title": "NO CAPTION",
       "year": 1932,
       "year_end": null,
@@ -833,6 +855,28 @@
           "url": null
         }
       }
+    },
+    {
+      "title": "Rep. John C. Schafer (office)",
+      "year": 1926,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016850887/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "1926: In Rep. John C. Schafer's office, one woman types at a small desk, another stands by the files, and four more staffers work at desks across the room.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a crowded office with bookshelves and filing cabinets. A woman types at a small desk in the foreground while another woman stands nearby, and several staff members, mostly women, work at desks with typewriters and papers in front of a tall window.",
+      "status": "captioned",
+      "channels": null
     },
     {
       "title": "Posters. One of the posters used by the American Red Cross Child Welfare Department in it's work. The artist, Miss A.M. Upjohn, is a member of the American Red Cross personnel in Paris",
@@ -1171,6 +1215,28 @@
       }
     },
     {
+      "title": "Tobacco wrapped in bundles after stripping operations. Near Windsorville Connecticut",
+      "year": 1940,
+      "year_end": null,
+      "location": "united states, connecticut, windsorville, hartford county",
+      "city": "Windsorville",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 41.8907451,
+      "lng": -72.5356793,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017792548/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "Near Windsorville, Connecticut, 1940: after stripping, cured tobacco leaves were wrapped in paper bundles and lined up on a shed's dirt floor, dark leaf ends spilling out.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of long rows of tobacco bundles wrapped in heavy paper, with dark cured leaves protruding from the ends, resting on a dirt floor inside a wooden shed. White crop lines are drawn across the left side of the negative.",
+      "status": "captioned",
+      "channels": null
+    },
+    {
       "title": "[Birds at water's edge]",
       "year": 1915,
       "year_end": null,
@@ -1217,6 +1283,28 @@
           "url": null
         }
       }
+    },
+    {
+      "title": "Church of St. James. Ancient tiles from 1719 A.D. of N.T. [i.e., New Testament] scenes",
+      "year": 1934,
+      "year_end": null,
+      "location": "jerusalem",
+      "city": "Jerusalem",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2019696512/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "Jerusalem, 1934: In the Armenian Church of St. James, a 1719 tile shows the risen Christ holding a banner above the tomb as halberd-wielding guards stare, one cowering below.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a painted ceramic tile showing the Resurrection: Christ stands holding a banner above a domed building while soldiers with halberds watch and one crouches, framed by Armenian inscriptions. Tiles with large floral and scroll patterns surround the scene.",
+      "status": "captioned",
+      "channels": null
     },
     {
       "title": "[Group; Champ Clark, right]",
