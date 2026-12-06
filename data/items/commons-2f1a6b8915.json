@@ -14,7 +14,7 @@
   "height": 1526,
   "r2_key": "1856/photograph-of-a-street-scene-in-ferozepore-punja.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1856/photograph-of-a-street-scene-in-ferozepore-punja.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Ferozepore, Punjab, 1856: a colonnaded street of brick houses and carved balconies. The people are soft blurs because early cameras needed long exposures, so anyone walking smeared.\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white photograph of a dirt street lined on the left by a long row of pillars, with multi-storey brick buildings and arched balconies behind. Several blurred figures in light clothing walk along the street, and a low curved wall runs along the right.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1856/photograph-of-a-street-scene-in-ferozepore-punja.webp",
@@ -34,10 +34,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n3xpaqclsv25",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3xpaqclsv25",
+      "at": "2026-12-06T01:48:14.463897+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-2f1a6b8915.jpg"
 }
