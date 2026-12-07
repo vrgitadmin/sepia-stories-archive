@@ -14,7 +14,7 @@
   "height": 1232,
   "r2_key": "1905/broadway-33rd-street-ny-city-a.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/broadway-33rd-street-ny-city-a.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "New York City, 1905: at Broadway and 33rd Street, streetcar No. 114 rolls past the elevated railway's iron stairs while two men in bowler hats stride across the street, dodging horse carts.\nSource: Wikimedia Commons",
   "alt_text": "Vintage black-and-white postcard of the Broadway and 33rd Street intersection in New York City, showing an elevated railway with a stairway, a streetcar numbered 114, horse-drawn carriages, and pedestrians in hats and suits. A large curved multi-story building stands in the background, and billboards line the buildings on the left.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/broadway-33rd-street-ny-city-a.webp",
@@ -34,10 +34,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n44denh2q52v",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n44denh2q52v",
+      "at": "2026-12-07T21:59:00.820671+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,5 +52,5 @@
       "url": null
     }
   },
-  "list": "candidates"
+  "list": "published"
 }
