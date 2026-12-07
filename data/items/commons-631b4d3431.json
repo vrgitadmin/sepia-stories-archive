@@ -14,7 +14,7 @@
   "height": 970,
   "r2_key": "1908/tcitp-d085-street-scene-in-tientsin.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/tcitp-d085-street-scene-in-tientsin.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Tientsin (Tianjin), 1908: winter sun throws long shadows across a wide dirt street. A figure in a dark cloak strides past bare trees in protective frames, beside a brick building with tall arched windows.\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/tcitp-d085-street-scene-in-tientsin.webp",
@@ -28,10 +28,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n42a6nwtut24",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n42a6nwtut24",
+      "at": "2026-12-07T01:56:37.882474+00:00",
       "error": null
     },
     "pinterest": {
@@ -46,5 +46,5 @@
       "url": null
     }
   },
-  "list": "candidates"
+  "list": "published"
 }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T21:52:59.874441+00:00",
+  "generated_at": "2026-12-07T01:56:38.221056+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 6
+    "candidates": 27,
+    "captioned": 27,
+    "published": 7
   },
   "items": [
     {
@@ -253,6 +253,54 @@
       }
     },
     {
+      "title": "Tcitp d085 street scene in tientsin",
+      "year": 1908,
+      "year_end": null,
+      "location": "",
+      "city": null,
+      "country": null,
+      "country_code": null,
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tcitp_d085_street_scene_in_tientsin.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/tcitp-d085-street-scene-in-tientsin.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/tcitp-d085-street-scene-in-tientsin.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/tcitp-d085-street-scene-in-tientsin.webp",
+      "caption": "Tientsin (Tianjin), 1908: winter sun throws long shadows across a wide dirt street. A figure in a dark cloak strides past bare trees in protective frames, beside a brick building with tall arched windows.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n42a6nwtut24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n42a6nwtut24",
+          "at": "2026-12-07T01:56:37.882474+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "title": "A Street Scene in Seoul, 1904",
       "year": 1904,
       "year_end": null,
@@ -291,54 +339,6 @@
           "via": "manual-web-enhanced-repost",
           "image": "enhanced",
           "replaced_url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n3wfwacle22k",
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
-    },
-    {
-      "title": "Tcitp d085 street scene in tientsin",
-      "year": 1908,
-      "year_end": null,
-      "location": "",
-      "city": null,
-      "country": null,
-      "country_code": null,
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tcitp_d085_street_scene_in_tientsin.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/tcitp-d085-street-scene-in-tientsin.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/tcitp-d085-street-scene-in-tientsin.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/tcitp-d085-street-scene-in-tientsin.webp",
-      "caption": "Tientsin (Tianjin), 1908: winter sun throws long shadows across a wide dirt street. A figure in a dark cloak strides past bare trees in protective frames, beside a brick building with tall arched windows.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
           "error": null
         },
         "pinterest": {
