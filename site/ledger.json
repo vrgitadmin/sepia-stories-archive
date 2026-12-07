@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T01:56:38.221056+00:00",
+  "generated_at": "2026-12-07T11:44:40.280259+00:00",
   "counts": {
-    "candidates": 27,
-    "captioned": 27,
+    "candidates": 30,
+    "captioned": 30,
     "published": 7
   },
   "items": [
@@ -809,6 +809,28 @@
       }
     },
     {
+      "title": "Mr. Constantino Da Nora, Italian truck farmer. Colchester Connecticut",
+      "year": 1940,
+      "year_end": null,
+      "location": "connecticut, united states, new london county, colchester",
+      "city": "Colchester",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 44.534084,
+      "lng": -73.1846098,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017792679/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "Colchester, Connecticut, 1940: Italian truck farmer Constantino Da Nora grins under a framed photo of children, a local calendar hanging behind him.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white portrait of a smiling man with tousled light hair and a mustache, wearing a rumpled work shirt with two chest pockets. He stands against a painted wooden wall beneath a framed photograph of children and a hanging calendar, with a patterned curtain to the right.",
+      "status": "captioned",
+      "channels": null
+    },
+    {
       "title": "Schneider, C.",
       "year": 1894,
       "year_end": null,
@@ -855,6 +877,28 @@
           "url": null
         }
       }
+    },
+    {
+      "title": "[Five unidentified men], 11/24/22",
+      "year": 1922,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016833737/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "November 24, 1922: five unidentified men in three-piece suits pose in an office, three seated, two standing, beneath a wall-mounted electric fan.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of five middle-aged men in dark suits and ties in a wood-paneled office, three seated on bentwood chairs and two standing behind them, several wearing round spectacles. An electric fan is mounted on the wall and a hat hangs on a rack in the background.",
+      "status": "captioned",
+      "channels": null
     },
     {
       "title": "Rep. John C. Schafer (office)",
@@ -1165,6 +1209,28 @@
           "url": null
         }
       }
+    },
+    {
+      "title": "Murphy & Ames",
+      "year": 1926,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016850873/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "1926: Boxy cars line a muddy, rutted street outside Murphy & Ames, a clapboard lumber and millwork office, its name painted again on the warehouse behind.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a two-story shingled building with a sign reading \"Lumber, Murphy & Ames Inc., Millwork\" on a corner of a muddy, unpaved street. Several 1920s automobiles and a truck are parked along a row of warehouses under utility poles and wires.",
+      "status": "captioned",
+      "channels": null
     },
     {
       "title": "Bath, G.V.",

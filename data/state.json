@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T01:56:38.072900+00:00",
+  "updated_at": "2026-12-07T11:44:40.235675+00:00",
   "candidates": [
     {
       "id": "commons-6eebede263",
@@ -534,6 +534,34 @@
       "list": "candidates"
     },
     {
+      "id": "loc-191039fab2",
+      "source": "loc",
+      "title": "Mr. Constantino Da Nora, Italian truck farmer. Colchester Connecticut",
+      "year": 1940,
+      "year_end": null,
+      "location": "connecticut, united states, new london county, colchester",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017792679/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c03000/8c03800/8c03804v.jpg#h=1024&w=786",
+      "width": 786,
+      "height": 1024,
+      "r2_key": "1940/mr-constantino-da-nora-italian-truck-farmer-colc.jpg",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "status": "captioned",
+      "caption": "Colchester, Connecticut, 1940: Italian truck farmer Constantino Da Nora grins under a framed photo of children, a local calendar hanging behind him.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white portrait of a smiling man with tousled light hair and a mustache, wearing a rumpled work shirt with two chest pockets. He stands against a painted wooden wall beneath a framed photograph of children and a hanging calendar, with a patterned curtain to the right.",
+      "list": "candidates",
+      "city": "Colchester",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 44.534084,
+      "lng": -73.1846098,
+      "geo_precision": "city"
+    },
+    {
       "id": "loc-380735d732",
       "source": "loc",
       "title": "Schneider, C.",
@@ -587,6 +615,34 @@
         }
       },
       "list": "candidates"
+    },
+    {
+      "id": "loc-3c94cd6c35",
+      "source": "loc",
+      "title": "[Five unidentified men], 11/24/22",
+      "year": 1922,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016833737/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/07300/07396v.jpg#h=830&w=1024",
+      "width": 1024,
+      "height": 830,
+      "r2_key": "1922/five-unidentified-men-11-24-22.jpg",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "status": "captioned",
+      "caption": "November 24, 1922: five unidentified men in three-piece suits pose in an office, three seated, two standing, beneath a wall-mounted electric fan.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of five middle-aged men in dark suits and ties in a wood-paneled office, three seated on bentwood chairs and two standing behind them, several wearing round spectacles. An electric fan is mounted on the wall and a hat hangs on a rack in the background.",
+      "list": "candidates",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null
     },
     {
       "id": "loc-3de4679a5d",
@@ -945,6 +1001,34 @@
         }
       },
       "list": "candidates"
+    },
+    {
+      "id": "loc-5805a84695",
+      "source": "loc",
+      "title": "Murphy & Ames",
+      "year": 1926,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016850873/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/27500/27541v.jpg#h=744&w=1024",
+      "width": 1024,
+      "height": 744,
+      "r2_key": "1926/murphy-ames.jpg",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "status": "captioned",
+      "caption": "1926: Boxy cars line a muddy, rutted street outside Murphy & Ames, a clapboard lumber and millwork office, its name painted again on the warehouse behind.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a two-story shingled building with a sign reading \"Lumber, Murphy & Ames Inc., Millwork\" on a corner of a muddy, unpaved street. Several 1920s automobiles and a truck are parked along a row of warehouses under utility poles and wires.",
+      "list": "candidates",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country"
     },
     {
       "id": "loc-65b5ea662e",
@@ -1679,6 +1763,56 @@
       "list": "published"
     },
     {
+      "id": "commons-631b4d3431",
+      "source": "commons",
+      "title": "Tcitp d085 street scene in tientsin",
+      "year": 1908,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tcitp_d085_street_scene_in_tientsin.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tcitp_d085_street_scene_in_tientsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tcitp_d085_street_scene_in_tientsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1365,
+      "height": 970,
+      "r2_key": "1908/tcitp-d085-street-scene-in-tientsin.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/tcitp-d085-street-scene-in-tientsin.jpg",
+      "status": "published",
+      "caption": "Tientsin (Tianjin), 1908: winter sun throws long shadows across a wide dirt street. A figure in a dark cloak strides past bare trees in protective frames, beside a brick building with tall arched windows.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/tcitp-d085-street-scene-in-tientsin.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/tcitp-d085-street-scene-in-tientsin.webp",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n42a6nwtut24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n42a6nwtut24",
+          "at": "2026-12-07T01:56:37.882474+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published"
+    },
+    {
       "id": "commons-6c6ada7430",
       "source": "commons",
       "title": "A Street Scene in Seoul, 1904",
@@ -1747,56 +1881,6 @@
           "at": "2026-12-05T16:23:00Z"
         }
       ]
-    },
-    {
-      "id": "commons-631b4d3431",
-      "source": "commons",
-      "title": "Tcitp d085 street scene in tientsin",
-      "year": 1908,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tcitp_d085_street_scene_in_tientsin.jpg",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tcitp_d085_street_scene_in_tientsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tcitp_d085_street_scene_in_tientsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1365,
-      "height": 970,
-      "r2_key": "1908/tcitp-d085-street-scene-in-tientsin.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/tcitp-d085-street-scene-in-tientsin.jpg",
-      "status": "published",
-      "caption": "Tientsin (Tianjin), 1908: winter sun throws long shadows across a wide dirt street. A figure in a dark cloak strides past bare trees in protective frames, beside a brick building with tall arched windows.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of a wide unpaved street lined with bare trees in wooden guards and a street lamp, with a two-story brick building with arched windows and a balcony on the right. People in long winter robes walk along the street.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/tcitp-d085-street-scene-in-tientsin.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/tcitp-d085-street-scene-in-tientsin.webp",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n42a6nwtut24",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n42a6nwtut24",
-          "at": "2026-12-07T01:56:37.882474+00:00",
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "published"
     }
   ]
 }
