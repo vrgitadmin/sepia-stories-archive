@@ -88,36 +88,72 @@ def title_is_photo(title):
     return not any(re.search(rf"\b{w}\b", t) for w in NON_PHOTO_WORDS)
 
 
-# ---------- Cloudflare R2 upload (optional; needs surrogate helper locally
-# or R2 S3 creds in Actions). Returns public URL or None. ----------
-CF_HELPER_DIRS = ["/opt/muse/skills/custom-connector-setup/bin"]
+# ---------- Cloudflare R2 upload via the S3-compatible API (SigV4 PUT).
+# Needs R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY in the environment.
+# Returns public URL or None. ----------
 CF_ACCOUNT = os.environ.get("CF_ACCOUNT_ID", "304dd7f23ee97b5dc12a83dfcbba9776")
 R2_BUCKET = "sepia-archive"
 R2_PUBLIC_BASE = os.environ.get(
     "R2_PUBLIC_BASE", "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev")
+R2_ENDPOINT_HOST = f"{CF_ACCOUNT}.r2.cloudflarestorage.com"
+
+
+def _sigv4_authorization(method, path, headers, payload_hash, access_key,
+                         secret_key, amz_date, region="auto", service="s3"):
+    """AWS Signature V4 Authorization value for a request without a query
+    string. `headers` holds every header to sign (including host and
+    x-amz-date); `path` must already be URI-encoded."""
+    import hmac
+    canon = {k.lower(): " ".join(str(v).split()) for k, v in headers.items()}
+    names = sorted(canon)
+    signed = ";".join(names)
+    creq = "\n".join([method, path, "",
+                      "".join(f"{n}:{canon[n]}\n" for n in names),
+                      signed, payload_hash])
+    day = amz_date[:8]
+    scope = f"{day}/{region}/{service}/aws4_request"
+    sts = "\n".join(["AWS4-HMAC-SHA256", amz_date, scope,
+                     hashlib.sha256(creq.encode("utf-8")).hexdigest()])
+    k = ("AWS4" + secret_key).encode("utf-8")
+    for part in (day, region, service, "aws4_request"):
+        k = hmac.new(k, part.encode("utf-8"), hashlib.sha256).digest()
+    sig = hmac.new(k, sts.encode("utf-8"), hashlib.sha256).hexdigest()
+    return (f"AWS4-HMAC-SHA256 Credential={access_key}/{scope}, "
+            f"SignedHeaders={signed}, Signature={sig}")
 
 
 def r2_upload(key, data, content_type="image/jpeg"):
-    for d in CF_HELPER_DIRS:
-        if os.path.exists(os.path.join(d, "dynamic_credentials.py")):
-            sys.path.insert(0, d)
-            break
-    else:
+    access_key = os.environ.get("R2_ACCESS_KEY_ID")
+    secret_key = os.environ.get("R2_SECRET_ACCESS_KEY")
+    if not access_key or not secret_key:
+        print(f"  R2 upload failed for {key}: R2_ACCESS_KEY_ID / "
+              "R2_SECRET_ACCESS_KEY not set", file=sys.stderr)
         return None
     try:
-        from dynamic_credentials import add_surrogate_to_request
-        url = (f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}"
-               f"/r2/buckets/{R2_BUCKET}/objects/{urllib.parse.quote(key, safe='/')}")
-        req = urllib.request.Request(url, method="PUT", data=data)
-        req.add_header("Content-Type", content_type)
-        add_surrogate_to_request(req, "custom.cloudflare",
-                                 allowed_hosts=["api.cloudflare.com"])
+        path = f"/{R2_BUCKET}/{urllib.parse.quote(key, safe='/~')}"
+        payload_hash = hashlib.sha256(data).hexdigest()
+        amz_date = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        headers = {"Host": R2_ENDPOINT_HOST, "Content-Type": content_type,
+                   "x-amz-content-sha256": payload_hash,
+                   "x-amz-date": amz_date}
+        headers["Authorization"] = _sigv4_authorization(
+            "PUT", path, headers, payload_hash, access_key, secret_key,
+            amz_date)
+        req = urllib.request.Request(f"https://{R2_ENDPOINT_HOST}{path}",
+                                     method="PUT", data=data, headers=headers)
         with urllib.request.urlopen(req, timeout=60) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-        if body.get("success"):
+            status = resp.status
+        if 200 <= status < 300:
             return f"{R2_PUBLIC_BASE}/{key}"
+        print(f"  R2 upload failed for {key}: HTTP {status}", file=sys.stderr)
     except Exception as e:  # noqa: BLE001
-        print(f"  R2 upload failed for {key}: {e}", file=sys.stderr)
+        detail = ""
+        if hasattr(e, "read"):  # HTTPError: include R2's XML error body
+            try:
+                detail = " " + e.read()[:300].decode("utf-8", "replace")
+            except Exception:  # noqa: BLE001
+                pass
+        print(f"  R2 upload failed for {key}: {e}{detail}", file=sys.stderr)
     return None
 
 
