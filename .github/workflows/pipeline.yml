@@ -50,6 +50,8 @@ jobs:
         if: steps.mode.outputs.mode == 'collect' || steps.mode.outputs.mode == 'all'
         env:
           R2_PUBLIC_BASE: ${{ vars.R2_PUBLIC_BASE }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           MAGPIE_API_KEY: ${{ secrets.MAGPIE_API_KEY }}
         run: |
           python scripts/01_fetch.py
