@@ -1,64 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T05:12:59.825211+00:00",
+  "updated_at": "2026-12-08T06:01:52.280683+00:00",
   "candidates": [
-    {
-      "id": "commons-e0c1fa4784",
-      "source": "commons",
-      "title": "1905-06-26 Fifth Avenue, NY City A",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:1905-06-26_Fifth_Avenue,_NY_City_A.jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/1905-06-26_Fifth_Avenue%2C_NY_City_A.jpg/1920px-1905-06-26_Fifth_Avenue%2C_NY_City_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/0/05/1905-06-26_Fifth_Avenue%2C_NY_City_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 1280,
-      "r2_key": "1905/1905-06-26-fifth-avenue-ny-city-a.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-06-26-fifth-avenue-ny-city-a.jpg",
-      "status": "captioned",
-      "caption": "Fifth Avenue, New York City, 1905: a top-hatted driver steers his horse-drawn cab straight toward the camera as women in ankle-length skirts stroll past and a church spire rises above the traffic.\nSource: Wikimedia Commons",
-      "alt_text": "Sepia postcard of Fifth Avenue in New York City lined with multi-story stone buildings, with a horse-drawn cab and its top-hatted driver in the foreground, more carriages behind, pedestrians in early-1900s dress on the sidewalk, and a church spire in the distance. Printed text in the lower right reads 'Copyright 1905 by the Rotograph Co. A 169a. Fifth Avenue, N.Y. City.' beside handwritten initials and a date.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-06-26-fifth-avenue-ny-city-a.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/1905-06-26-fifth-avenue-ny-city-a.webp",
-      "city": "New York City",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.7127281,
-      "lng": -74.0060152,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "error",
-          "post_id": null,
-          "url": null,
-          "at": "2026-12-08T05:12:59.815623+00:00",
-          "error": "KV token/current write verification failed"
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-e0c1fa4784.jpg"
-    },
     {
       "id": "loc-0823bbc2b0",
       "source": "loc",
@@ -86,7 +29,16 @@
       "lat": 40.7127281,
       "lng": -74.0060152,
       "geo_precision": "city",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0823bbc2b0.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0823bbc2b0.jpg",
+      "channels": {
+        "x": {
+          "status": "error",
+          "post_id": null,
+          "url": null,
+          "at": "2026-12-08T06:01:52.271220+00:00",
+          "error": "name 'time' is not defined"
+        }
+      }
     },
     {
       "id": "loc-0b1388c398",
@@ -1937,6 +1889,63 @@
       },
       "list": "published",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg"
+    },
+    {
+      "id": "commons-e0c1fa4784",
+      "source": "commons",
+      "title": "1905-06-26 Fifth Avenue, NY City A",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1905-06-26_Fifth_Avenue,_NY_City_A.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/1905-06-26_Fifth_Avenue%2C_NY_City_A.jpg/1920px-1905-06-26_Fifth_Avenue%2C_NY_City_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/0/05/1905-06-26_Fifth_Avenue%2C_NY_City_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1280,
+      "r2_key": "1905/1905-06-26-fifth-avenue-ny-city-a.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-06-26-fifth-avenue-ny-city-a.jpg",
+      "status": "published",
+      "caption": "Fifth Avenue, New York City, 1905: a top-hatted driver steers his horse-drawn cab straight toward the camera as women in ankle-length skirts stroll past and a church spire rises above the traffic.\nSource: Wikimedia Commons",
+      "alt_text": "Sepia postcard of Fifth Avenue in New York City lined with multi-story stone buildings, with a horse-drawn cab and its top-hatted driver in the foreground, more carriages behind, pedestrians in early-1900s dress on the sidewalk, and a church spire in the distance. Printed text in the lower right reads 'Copyright 1905 by the Rotograph Co. A 169a. Fifth Avenue, N.Y. City.' beside handwritten initials and a date.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-06-26-fifth-avenue-ny-city-a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/1905-06-26-fifth-avenue-ny-city-a.webp",
+      "city": "New York City",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "error",
+          "post_id": null,
+          "url": null,
+          "at": "2026-12-08T05:12:59.815623+00:00",
+          "error": "KV token/current write verification failed"
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n456dzzofi2z",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n456dzzofi2z",
+          "at": "2026-12-08T06:01:51.217070+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-e0c1fa4784.jpg"
     }
   ]
 }

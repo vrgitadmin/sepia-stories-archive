@@ -25,5 +25,14 @@
   "lat": 40.7127281,
   "lng": -74.0060152,
   "geo_precision": "city",
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0823bbc2b0.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0823bbc2b0.jpg",
+  "channels": {
+    "x": {
+      "status": "error",
+      "post_id": null,
+      "url": null,
+      "at": "2026-12-08T06:01:52.271220+00:00",
+      "error": "name 'time' is not defined"
+    }
+  }
 }

@@ -14,7 +14,7 @@
   "height": 1280,
   "r2_key": "1905/1905-06-26-fifth-avenue-ny-city-a.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-06-26-fifth-avenue-ny-city-a.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Fifth Avenue, New York City, 1905: a top-hatted driver steers his horse-drawn cab straight toward the camera as women in ankle-length skirts stroll past and a church spire rises above the traffic.\nSource: Wikimedia Commons",
   "alt_text": "Sepia postcard of Fifth Avenue in New York City lined with multi-story stone buildings, with a horse-drawn cab and its top-hatted driver in the foreground, more carriages behind, pedestrians in early-1900s dress on the sidewalk, and a church spire in the distance. Printed text in the lower right reads 'Copyright 1905 by the Rotograph Co. A 169a. Fifth Avenue, N.Y. City.' beside handwritten initials and a date.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-06-26-fifth-avenue-ny-city-a.webp",
@@ -34,10 +34,10 @@
       "error": "KV token/current write verification failed"
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n456dzzofi2z",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n456dzzofi2z",
+      "at": "2026-12-08T06:01:51.217070+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-e0c1fa4784.jpg"
 }
