@@ -13,7 +13,7 @@
   "height": 766,
   "r2_key": "1935/untitled.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "1935: A woman in a floral dress tips a pail of feed into a trough as dozens of young barred chickens crowd around her feet. The black disc is a hole punched in the negative.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of a woman in a floral print dress bending to pour feed from a metal pail into a long wooden trough, surrounded by a dense flock of young barred chickens beside a white clapboard building. A wire fence, a parked truck, and a field are in the background, and a solid black circle from a hole punched in the negative covers part of the lower center.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
@@ -33,10 +33,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n45cf7b3jo2o",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45cf7b3jo2o",
+      "at": "2026-12-08T07:14:05.336994+00:00",
       "error": null
     },
     "pinterest": {
@@ -51,7 +51,7 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5515af5d7e.jpg",
   "is_photo": true
 }
