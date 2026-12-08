@@ -1,11 +1,6 @@
 name: sepia-pipeline
 
 on:
-  schedule:
-    - cron: '17 2 * * *'   # fetch + caption (mode=collect)
-    - cron: '23 8 * * *'   # publish slot 1 (mode=publish)
-    - cron: '19 14 * * *'  # publish slot 2 (mode=publish)
-    - cron: '27 20 * * *'  # publish slot 3 (mode=publish)
   workflow_dispatch:
     inputs:
       mode:
