@@ -76,4 +76,5 @@ jobs:
           git config user.email "pipeline@sepia-stories.local"
           git add data ledger site/ledger.json
           git diff --cached --quiet || git commit -m "pipeline: ${{ steps.mode.outputs.mode }} $(date -u +%F-%H%M)"
+          git pull --rebase
           git push
