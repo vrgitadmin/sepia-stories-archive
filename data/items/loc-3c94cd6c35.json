@@ -15,15 +15,24 @@
   "r2_url": null,
   "thumb_url": null,
   "display_url": null,
-  "status": "captioned",
+  "status": "published",
   "caption": "November 24, 1922: five unidentified men in three-piece suits pose in an office, three seated, two standing, beneath a wall-mounted electric fan.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of five middle-aged men in dark suits and ties in a wood-paneled office, three seated on bentwood chairs and two standing behind them, several wearing round spectacles. An electric fan is mounted on the wall and a hat hangs on a rack in the background.",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3c94cd6c35.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3c94cd6c35.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n457nzvyj32o",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n457nzvyj32o",
+      "at": "2026-12-08T06:25:20.398688+00:00",
+      "error": null
+    }
+  }
 }
