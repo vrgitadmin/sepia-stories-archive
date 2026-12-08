@@ -15,15 +15,24 @@
   "r2_url": null,
   "thumb_url": null,
   "display_url": null,
-  "status": "captioned",
+  "status": "published",
   "caption": "1926: In Rep. John C. Schafer's office, one woman types at a small desk, another stands by the files, and four more staffers work at desks across the room.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of a crowded office with bookshelves and filing cabinets. A woman types at a small desk in the foreground while another woman stands nearby, and several staff members, mostly women, work at desks with typewriters and papers in front of a tall window.",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "United States",
   "country_code": "US",
   "lat": 39.7837304,
   "lng": -100.445882,
   "geo_precision": "country",
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3de4679a5d.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3de4679a5d.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n457sm3zlb2l",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n457sm3zlb2l",
+      "at": "2026-12-08T06:27:53.822971+00:00",
+      "error": null
+    }
+  }
 }

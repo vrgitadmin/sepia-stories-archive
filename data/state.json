@@ -1,92 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T06:25:21.629697+00:00",
+  "updated_at": "2026-12-08T06:27:56.466864+00:00",
   "candidates": [
-    {
-      "id": "loc-3de4679a5d",
-      "source": "loc",
-      "title": "Rep. John C. Schafer (office)",
-      "year": 1926,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016850887/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/27500/27555v.jpg#h=738&w=1024",
-      "width": 1024,
-      "height": 738,
-      "r2_key": "1926/rep-john-c-schafer-office.jpg",
-      "r2_url": null,
-      "thumb_url": null,
-      "display_url": null,
-      "status": "captioned",
-      "caption": "1926: In Rep. John C. Schafer's office, one woman types at a small desk, another stands by the files, and four more staffers work at desks across the room.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a crowded office with bookshelves and filing cabinets. A woman types at a small desk in the foreground while another woman stands nearby, and several staff members, mostly women, work at desks with typewriters and papers in front of a tall window.",
-      "list": "candidates",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3de4679a5d.jpg"
-    },
-    {
-      "id": "loc-4458319a78",
-      "source": "loc",
-      "title": "Posters. One of the posters used by the American Red Cross Child Welfare Department in it's work. The artist, Miss A.M. Upjohn, is a member of the American Red Cross personnel in Paris",
-      "year": 1914,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017684953/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/anrc/19900/19982v.jpg#h=1024&w=746",
-      "width": 746,
-      "height": 1024,
-      "r2_key": "1914/posters-one-of-the-posters-used-by-the-american-.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1914/posters-one-of-the-posters-used-by-the-american-.jpg",
-      "status": "captioned",
-      "caption": "1914: In a snowy wood, children in wooden clogs gather firewood, one boy kneeling to bundle sticks. A poster by A.M. Upjohn for the American Red Cross Child Welfare Department.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of an illustrated poster showing four children in winter clothes and wooden clogs gathering firewood in a snowy forest. Three stand beside a tall stack of bundled sticks while a fourth kneels in the foreground holding a bundle; the artwork is signed \"A.M. Upjohn.\"",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1914/posters-one-of-the-posters-used-by-the-american-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1914/posters-one-of-the-posters-used-by-the-american-.webp",
-      "city": "Paris",
-      "country": "France",
-      "country_code": "FR",
-      "lat": 48.8588897,
-      "lng": 2.320041,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4458319a78.jpg"
-    },
     {
       "id": "loc-463681700c",
       "source": "loc",
@@ -1987,6 +1902,100 @@
           "error": null
         }
       }
+    },
+    {
+      "id": "loc-3de4679a5d",
+      "source": "loc",
+      "title": "Rep. John C. Schafer (office)",
+      "year": 1926,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016850887/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/27500/27555v.jpg#h=738&w=1024",
+      "width": 1024,
+      "height": 738,
+      "r2_key": "1926/rep-john-c-schafer-office.jpg",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "status": "published",
+      "caption": "1926: In Rep. John C. Schafer's office, one woman types at a small desk, another stands by the files, and four more staffers work at desks across the room.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a crowded office with bookshelves and filing cabinets. A woman types at a small desk in the foreground while another woman stands nearby, and several staff members, mostly women, work at desks with typewriters and papers in front of a tall window.",
+      "list": "published",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3de4679a5d.jpg",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n457sm3zlb2l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n457sm3zlb2l",
+          "at": "2026-12-08T06:27:53.822971+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-4458319a78",
+      "source": "loc",
+      "title": "Posters. One of the posters used by the American Red Cross Child Welfare Department in it's work. The artist, Miss A.M. Upjohn, is a member of the American Red Cross personnel in Paris",
+      "year": 1914,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017684953/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/anrc/19900/19982v.jpg#h=1024&w=746",
+      "width": 746,
+      "height": 1024,
+      "r2_key": "1914/posters-one-of-the-posters-used-by-the-american-.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1914/posters-one-of-the-posters-used-by-the-american-.jpg",
+      "status": "published",
+      "caption": "1914: In a snowy wood, children in wooden clogs gather firewood, one boy kneeling to bundle sticks. A poster by A.M. Upjohn for the American Red Cross Child Welfare Department.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of an illustrated poster showing four children in winter clothes and wooden clogs gathering firewood in a snowy forest. Three stand beside a tall stack of bundled sticks while a fourth kneels in the foreground holding a bundle; the artwork is signed \"A.M. Upjohn.\"",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1914/posters-one-of-the-posters-used-by-the-american-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1914/posters-one-of-the-posters-used-by-the-american-.webp",
+      "city": "Paris",
+      "country": "France",
+      "country_code": "FR",
+      "lat": 48.8588897,
+      "lng": 2.320041,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "published",
+          "post_id": "2130187602737221810",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130187602737221810",
+          "at": "2026-12-08T06:27:56.457555+00:00",
+          "error": null
+        },
+        "bluesky": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4458319a78.jpg"
     }
   ]
 }

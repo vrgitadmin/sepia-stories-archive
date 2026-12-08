@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T06:25:21.691703+00:00",
+  "generated_at": "2026-12-08T06:27:56.524017+00:00",
   "counts": {
-    "candidates": 17,
-    "captioned": 17,
-    "published": 21
+    "candidates": 15,
+    "captioned": 15,
+    "published": 23
   },
   "items": [
     {
@@ -987,8 +987,16 @@
       "display_url": null,
       "caption": "1926: In Rep. John C. Schafer's office, one woman types at a small desk, another stands by the files, and four more staffers work at desks across the room.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photo of a crowded office with bookshelves and filing cabinets. A woman types at a small desk in the foreground while another woman stands nearby, and several staff members, mostly women, work at desks with typewriters and papers in front of a tall window.",
-      "status": "captioned",
-      "channels": null
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n457sm3zlb2l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n457sm3zlb2l",
+          "at": "2026-12-08T06:27:53.822971+00:00",
+          "error": null
+        }
+      }
     },
     {
       "title": "Posters. One of the posters used by the American Red Cross Child Welfare Department in it's work. The artist, Miss A.M. Upjohn, is a member of the American Red Cross personnel in Paris",
@@ -1009,13 +1017,13 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1914/posters-one-of-the-posters-used-by-the-american-.webp",
       "caption": "1914: In a snowy wood, children in wooden clogs gather firewood, one boy kneeling to bundle sticks. A poster by A.M. Upjohn for the American Red Cross Child Welfare Department.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photograph of an illustrated poster showing four children in winter clothes and wooden clogs gathering firewood in a snowy forest. Three stand beside a tall stack of bundled sticks while a fourth kneels in the foreground holding a bundle; the artwork is signed \"A.M. Upjohn.\"",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2130187602737221810",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130187602737221810",
+          "at": "2026-12-08T06:27:56.457555+00:00",
           "error": null
         },
         "bluesky": {

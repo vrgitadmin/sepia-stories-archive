@@ -13,7 +13,7 @@
   "height": 1024,
   "r2_key": "1914/posters-one-of-the-posters-used-by-the-american-.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1914/posters-one-of-the-posters-used-by-the-american-.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "1914: In a snowy wood, children in wooden clogs gather firewood, one boy kneeling to bundle sticks. A poster by A.M. Upjohn for the American Red Cross Child Welfare Department.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of an illustrated poster showing four children in winter clothes and wooden clogs gathering firewood in a snowy forest. Three stand beside a tall stack of bundled sticks while a fourth kneels in the foreground holding a bundle; the artwork is signed \"A.M. Upjohn.\"",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1914/posters-one-of-the-posters-used-by-the-american-.webp",
@@ -26,10 +26,10 @@
   "geo_precision": "city",
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2130187602737221810",
+      "url": "https://x.com/SepiaStoriesHQ/status/2130187602737221810",
+      "at": "2026-12-08T06:27:56.457555+00:00",
       "error": null
     },
     "bluesky": {
@@ -51,6 +51,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4458319a78.jpg"
 }
