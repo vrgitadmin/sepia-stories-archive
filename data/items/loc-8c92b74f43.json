@@ -15,10 +15,10 @@
   "r2_url": null,
   "thumb_url": null,
   "display_url": null,
-  "status": "captioned",
+  "status": "published",
   "caption": "Jerusalem, 1934: In the Armenian Church of St. James, a 1719 tile shows the risen Christ holding a banner above the tomb as halberd-wielding guards stare, one cowering below.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a painted ceramic tile showing the Resurrection: Christ stands holding a banner above a domed building while soldiers with halberds watch and one crouches, framed by Armenian inscriptions. Tiles with large floral and scroll patterns surround the scene.",
-  "list": "candidates",
+  "list": "published",
   "city": "Jerusalem",
   "country": "",
   "country_code": "",
@@ -26,5 +26,14 @@
   "lng": null,
   "geo_precision": null,
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-8c92b74f43.jpg",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n46oqgemia25",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n46oqgemia25",
+      "at": "2026-12-08T20:27:45.163125+00:00",
+      "error": null
+    }
+  }
 }

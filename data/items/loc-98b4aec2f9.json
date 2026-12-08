@@ -13,7 +13,7 @@
   "height": 732,
   "r2_key": "1919/group-champ-clark-right.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1919/group-champ-clark-right.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Washington, D.C., 1919: Champ Clark, right, in a long overcoat with papers in hand, poses on stone steps beside a young soldier in WWI uniform and a woman holding a fur stole.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of four people standing on the stone steps of a large building with an arched passage: a man in a suit and fedora, a woman in a dark dress holding a fur stole and beaded purse, a young soldier in uniform and cap, and an older man in a long overcoat and hat holding papers.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1919/group-champ-clark-right.webp",
@@ -26,10 +26,10 @@
   "geo_precision": "city",
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2130398958392312190",
+      "url": "https://x.com/SepiaStoriesHQ/status/2130398958392312190",
+      "at": "2026-12-08T20:27:47.551060+00:00",
       "error": null
     },
     "bluesky": {
@@ -51,7 +51,7 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-98b4aec2f9.jpg",
   "is_photo": true
 }
