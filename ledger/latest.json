@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T06:01:52.330382+00:00",
+  "generated_at": "2026-12-08T06:07:35.165060+00:00",
   "counts": {
-    "candidates": 23,
-    "captioned": 23,
-    "published": 15
+    "candidates": 22,
+    "captioned": 22,
+    "published": 16
   },
   "items": [
     {
@@ -757,7 +757,7 @@
       "display_url": null,
       "caption": "New York, Feb. 12, 1910: Men in white tie fill the Waldorf-Astoria for the Republican Club's Lincoln dinner, under a banner: \"With malice toward none, with charity for all.\"\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A black-and-white photograph of a large ornate banquet hall filled with round tables of men in formal evening dress. American flags and bunting drape the balconies and walls, and a banner reads \"With malice toward none, with charity for all.\"",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
           "status": "error",
@@ -765,6 +765,13 @@
           "url": null,
           "at": "2026-12-08T06:01:52.271220+00:00",
           "error": "name 'time' is not defined"
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n456nwwx4d25",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n456nwwx4d25",
+          "at": "2026-12-08T06:07:23.486402+00:00",
+          "error": null
         }
       }
     },
@@ -790,11 +797,11 @@
       "status": "captioned",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T06:07:35.096505+00:00",
+          "error": "KV token/current write verification failed"
         },
         "bluesky": {
           "status": "pending",

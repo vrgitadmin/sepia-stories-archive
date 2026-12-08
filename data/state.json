@@ -1,45 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T06:01:52.280683+00:00",
+  "updated_at": "2026-12-08T06:07:35.106941+00:00",
   "candidates": [
-    {
-      "id": "loc-0823bbc2b0",
-      "source": "loc",
-      "title": "[Twenty-fourth Lincoln dinner of the Republican Club of the City of New York, Waldorf-Astoria Hotel, Feb. 12, 1910]",
-      "year": 1910,
-      "year_end": null,
-      "location": "new york, united states, new york (state)",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2007663500/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/pan/6a28000/6a28200/6a28277v.jpg#h=691&w=1024",
-      "width": 1024,
-      "height": 691,
-      "r2_key": "1910/twenty-fourth-lincoln-dinner-of-the-republican-c.jpg",
-      "r2_url": null,
-      "thumb_url": null,
-      "display_url": null,
-      "status": "captioned",
-      "caption": "New York, Feb. 12, 1910: Men in white tie fill the Waldorf-Astoria for the Republican Club's Lincoln dinner, under a banner: \"With malice toward none, with charity for all.\"\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A black-and-white photograph of a large ornate banquet hall filled with round tables of men in formal evening dress. American flags and bunting drape the balconies and walls, and a banner reads \"With malice toward none, with charity for all.\"",
-      "list": "candidates",
-      "city": "New York",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.7127281,
-      "lng": -74.0060152,
-      "geo_precision": "city",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0823bbc2b0.jpg",
-      "channels": {
-        "x": {
-          "status": "error",
-          "post_id": null,
-          "url": null,
-          "at": "2026-12-08T06:01:52.271220+00:00",
-          "error": "name 'time' is not defined"
-        }
-      }
-    },
     {
       "id": "loc-0b1388c398",
       "source": "loc",
@@ -68,11 +30,11 @@
       "geo_precision": "country",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T06:07:35.096505+00:00",
+          "error": "KV token/current write verification failed"
         },
         "bluesky": {
           "status": "pending",
@@ -1946,6 +1908,51 @@
       },
       "list": "published",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-e0c1fa4784.jpg"
+    },
+    {
+      "id": "loc-0823bbc2b0",
+      "source": "loc",
+      "title": "[Twenty-fourth Lincoln dinner of the Republican Club of the City of New York, Waldorf-Astoria Hotel, Feb. 12, 1910]",
+      "year": 1910,
+      "year_end": null,
+      "location": "new york, united states, new york (state)",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2007663500/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/pan/6a28000/6a28200/6a28277v.jpg#h=691&w=1024",
+      "width": 1024,
+      "height": 691,
+      "r2_key": "1910/twenty-fourth-lincoln-dinner-of-the-republican-c.jpg",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "status": "published",
+      "caption": "New York, Feb. 12, 1910: Men in white tie fill the Waldorf-Astoria for the Republican Club's Lincoln dinner, under a banner: \"With malice toward none, with charity for all.\"\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A black-and-white photograph of a large ornate banquet hall filled with round tables of men in formal evening dress. American flags and bunting drape the balconies and walls, and a banner reads \"With malice toward none, with charity for all.\"",
+      "list": "published",
+      "city": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0823bbc2b0.jpg",
+      "channels": {
+        "x": {
+          "status": "error",
+          "post_id": null,
+          "url": null,
+          "at": "2026-12-08T06:01:52.271220+00:00",
+          "error": "name 'time' is not defined"
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n456nwwx4d25",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n456nwwx4d25",
+          "at": "2026-12-08T06:07:23.486402+00:00",
+          "error": null
+        }
+      }
     }
   ]
 }
