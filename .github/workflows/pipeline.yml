@@ -67,7 +67,7 @@ jobs:
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
         run: python scripts/03_publish.py
 
-            - name: Ledger
+      - name: Ledger
         if: always()
         run: python scripts/04_ledger.py
 
