@@ -199,12 +199,12 @@ def x_refresh_token():
         headers={"Authorization": f"Basic {basic}",
                  "Content-Type": "application/x-www-form-urlencoded"},
         data={"grant_type": "refresh_token",
-              "refresh_token": old_refresh,
-              "client_id": client_id},
+              "refresh_token": old_refresh},
+               
         timeout=30)
-    r.raise_for_status()
+    if r.status_code != 200:
+        raise RuntimeError(f"token refresh {r.status_code}: {r.text[:300]})
     data = r.json()
-    access_token = data["access_token"]
     new_refresh = data["refresh_token"]
     # Rotate immediately: the old refresh_token is now invalid, and the
     # new one is the only way back in. Verify the write by reading back.
@@ -222,7 +222,8 @@ def x_upload_media(access_token, img_bytes, mime):
     r = requests.post(X_UPLOAD_API,
                       headers={"Authorization": f"Bearer {access_token}"},
                       files=files, timeout=60)
-    r.raise_for_status()
+    if r.status_code not in (200, 201):
+        raise RuntimeError(f"media upload {r.status_code}: {r.text[:300]})
     return r.json()["media_id_string"]
 
 
@@ -234,7 +235,8 @@ def x_post_tweet(access_token, text, media_id):
                       headers={"Authorization": f"Bearer {access_token}",
                                "Content-Type": "application/json"},
                       json=payload, timeout=30)
-    r.raise_for_status()
+    if r.status_code not in (200, 201):
+        raise RuntimeError(f"tweet post {r.status_code}: {r.text[:300]})
     return r.json()["data"]["id"]
 
 
