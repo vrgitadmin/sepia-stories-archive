@@ -57,11 +57,14 @@ jobs:
           python scripts/01_fetch.py
           python scripts/02_caption.py
 
-      - name: Publish (Bluesky live; X would-post until Day 3 OAuth)
+      - name: Publish (Bluesky + X live)
         if: steps.mode.outputs.mode == 'publish' || steps.mode.outputs.mode == 'all'
         env:
           BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
         run: python scripts/03_publish.py
 
       - name: Ledger
