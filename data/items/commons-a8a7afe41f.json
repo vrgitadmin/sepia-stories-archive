@@ -14,7 +14,7 @@
   "height": 1089,
   "r2_key": "1904/city-square-station-1904-postcard.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/city-square-station-1904-postcard.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "City Square, Charlestown (Boston), 1904. On Nov. 23 a visitor wrote that \"mother and papa and I took the elevated\" to this square, adding: \"The electric cars are all crowded to-day.\"\nSource: Wikimedia Commons",
   "alt_text": "Colorized postcard titled \"City Square, Charlestown\" showing an elevated railway, streetcars, a grassy traffic island and brick buildings under a pale sky. Handwritten notes dated Nov. 23, 1904 fill the margins around the printed \"Greetings from Boston, Mass.\"",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1904/city-square-station-1904-postcard.webp",
@@ -27,17 +27,17 @@
   "geo_precision": "city",
   "channels": {
     "x": {
-      "status": "error",
-      "post_id": null,
-      "url": null,
-      "at": "2026-12-08T04:35:53.327805+00:00",
-      "error": "401 Client Error: Unauthorized for url: https://api.cloudflare.com/client/v4/accounts/304dd7f23ee97b5dc12a83dfcbba9776/storage/kv/namespaces/82842a2ac6724108a5dad05a8d78a957/values/token%2Fcurrent"
-    },
-    "bluesky": {
       "status": "pending",
       "post_id": null,
       "url": null,
       "at": null,
+      "error": null
+    },
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n44zvak46k26",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n44zvak46k26",
+      "at": "2026-12-08T04:42:00Z",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a8a7afe41f.jpg"
 }
