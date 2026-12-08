@@ -1,121 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T04:35:53.777535+00:00",
+  "updated_at": "2026-12-08T05:00:50.199831+00:00",
   "candidates": [
-    {
-      "id": "commons-a8a7afe41f",
-      "source": "commons",
-      "title": "City Square station 1904 postcard",
-      "year": 1904,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:City_Square_station_1904_postcard.jpg",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Square_station_1904_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Square_station_1904_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1656,
-      "height": 1089,
-      "r2_key": "1904/city-square-station-1904-postcard.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/city-square-station-1904-postcard.jpg",
-      "status": "captioned",
-      "caption": "City Square, Charlestown (Boston), 1904. On Nov. 23 a visitor wrote that \"mother and papa and I took the elevated\" to this square, adding: \"The electric cars are all crowded to-day.\"\nSource: Wikimedia Commons",
-      "alt_text": "Colorized postcard titled \"City Square, Charlestown\" showing an elevated railway, streetcars, a grassy traffic island and brick buildings under a pale sky. Handwritten notes dated Nov. 23, 1904 fill the margins around the printed \"Greetings from Boston, Mass.\"",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1904/city-square-station-1904-postcard.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1904/city-square-station-1904-postcard.webp",
-      "city": "Boston",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 42.3588336,
-      "lng": -71.0578303,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "error",
-          "post_id": null,
-          "url": null,
-          "at": "2026-12-08T04:35:53.327805+00:00",
-          "error": "401 Client Error: Unauthorized for url: https://api.cloudflare.com/client/v4/accounts/304dd7f23ee97b5dc12a83dfcbba9776/storage/kv/namespaces/82842a2ac6724108a5dad05a8d78a957/values/token%2Fcurrent"
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a8a7afe41f.jpg"
-    },
-    {
-      "id": "commons-af5dcc92a1",
-      "source": "commons",
-      "title": "1905-12-07 Broadway North from Ann Street, New York A",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:1905-12-07_Broadway_North_from_Ann_Street,_New_York_A.jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg/1920px-1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 2934,
-      "r2_key": "1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
-      "status": "captioned",
-      "caption": "Broadway, New York, 1905: streetcars line up on the tracks north from Ann Street as pedestrians in hats and long coats crowd the street. A handwritten December note loops across the sky.\nSource: Wikimedia Commons",
-      "alt_text": "Sepia postcard looking north along Broadway in New York, showing several streetcars and horse-drawn wagons on cobblestone tracks, crowds of pedestrians, and tall buildings including an ornate domed building on the right. Cursive handwriting runs across the sky, and the printed caption at the bottom reads 'Broadway – North from Ann Street, New York.'",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
-      "city": "New York",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.7127281,
-      "lng": -74.0060152,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-af5dcc92a1.jpg"
-    },
     {
       "id": "commons-cc810d84b2",
       "source": "commons",
@@ -145,11 +31,11 @@
       "geo_precision": "city",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T05:00:50.181547+00:00",
+          "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
         },
         "bluesky": {
           "status": "pending",
@@ -1046,7 +932,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-85a6bdb459.jpg"
     },
     {
       "id": "loc-8c92b74f43",
@@ -1074,7 +961,8 @@
       "country_code": "",
       "lat": null,
       "lng": null,
-      "geo_precision": null
+      "geo_precision": null,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-8c92b74f43.jpg"
     },
     {
       "id": "loc-98b4aec2f9",
@@ -1129,7 +1017,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-98b4aec2f9.jpg"
     },
     {
       "id": "loc-9c0e27e20e",
@@ -1184,7 +1073,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9c0e27e20e.jpg"
     },
     {
       "id": "loc-c6c72d8c04",
@@ -1239,7 +1129,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c6c72d8c04.jpg"
     },
     {
       "id": "loc-f8619e3717",
@@ -1932,6 +1823,120 @@
       },
       "list": "published",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a1d2485540.jpg"
+    },
+    {
+      "id": "commons-a8a7afe41f",
+      "source": "commons",
+      "title": "City Square station 1904 postcard",
+      "year": 1904,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:City_Square_station_1904_postcard.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Square_station_1904_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Square_station_1904_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1656,
+      "height": 1089,
+      "r2_key": "1904/city-square-station-1904-postcard.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1904/city-square-station-1904-postcard.jpg",
+      "status": "published",
+      "caption": "City Square, Charlestown (Boston), 1904. On Nov. 23 a visitor wrote that \"mother and papa and I took the elevated\" to this square, adding: \"The electric cars are all crowded to-day.\"\nSource: Wikimedia Commons",
+      "alt_text": "Colorized postcard titled \"City Square, Charlestown\" showing an elevated railway, streetcars, a grassy traffic island and brick buildings under a pale sky. Handwritten notes dated Nov. 23, 1904 fill the margins around the printed \"Greetings from Boston, Mass.\"",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1904/city-square-station-1904-postcard.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1904/city-square-station-1904-postcard.webp",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n44zvak46k26",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n44zvak46k26",
+          "at": "2026-12-08T04:42:00Z",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a8a7afe41f.jpg"
+    },
+    {
+      "id": "commons-af5dcc92a1",
+      "source": "commons",
+      "title": "1905-12-07 Broadway North from Ann Street, New York A",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1905-12-07_Broadway_North_from_Ann_Street,_New_York_A.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg/1920px-1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/1905-12-07_Broadway_North_from_Ann_Street%2C_New_York_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 2934,
+      "r2_key": "1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
+      "status": "published",
+      "caption": "Broadway, New York, 1905: streetcars line up on the tracks north from Ann Street as pedestrians in hats and long coats crowd the street. A handwritten December note loops across the sky.\nSource: Wikimedia Commons",
+      "alt_text": "Sepia postcard looking north along Broadway in New York, showing several streetcars and horse-drawn wagons on cobblestone tracks, crowds of pedestrians, and tall buildings including an ornate domed building on the right. Cursive handwriting runs across the sky, and the printed caption at the bottom reads 'Broadway – North from Ann Street, New York.'",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
+      "city": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n452wvx3vr2l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n452wvx3vr2l",
+          "at": "2026-12-08T05:00:49.644614+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-af5dcc92a1.jpg"
     }
   ]
 }

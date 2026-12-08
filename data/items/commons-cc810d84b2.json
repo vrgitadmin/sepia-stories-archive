@@ -27,11 +27,11 @@
   "geo_precision": "city",
   "channels": {
     "x": {
-      "status": "pending",
+      "status": "error",
       "post_id": null,
       "url": null,
-      "at": null,
-      "error": null
+      "at": "2026-12-08T05:00:50.181547+00:00",
+      "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
     },
     "bluesky": {
       "status": "pending",

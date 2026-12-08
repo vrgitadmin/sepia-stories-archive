@@ -14,7 +14,7 @@
   "height": 2934,
   "r2_key": "1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/1905-12-07-broadway-north-from-ann-street-new-yo.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Broadway, New York, 1905: streetcars line up on the tracks north from Ann Street as pedestrians in hats and long coats crowd the street. A handwritten December note loops across the sky.\nSource: Wikimedia Commons",
   "alt_text": "Sepia postcard looking north along Broadway in New York, showing several streetcars and horse-drawn wagons on cobblestone tracks, crowds of pedestrians, and tall buildings including an ornate domed building on the right. Cursive handwriting runs across the sky, and the printed caption at the bottom reads 'Broadway – North from Ann Street, New York.'",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/1905-12-07-broadway-north-from-ann-street-new-yo.webp",
@@ -34,10 +34,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n452wvx3vr2l",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n452wvx3vr2l",
+      "at": "2026-12-08T05:00:49.644614+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-af5dcc92a1.jpg"
 }
