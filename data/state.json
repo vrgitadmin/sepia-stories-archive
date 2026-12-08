@@ -1,63 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T06:07:35.106941+00:00",
+  "updated_at": "2026-12-08T06:11:00.212070+00:00",
   "candidates": [
-    {
-      "id": "loc-0b1388c398",
-      "source": "loc",
-      "title": "NO CAPTION",
-      "year": 1932,
-      "year_end": null,
-      "location": "united states",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016890044/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/37000/37085v.jpg#h=1024&w=793",
-      "width": 793,
-      "height": 1024,
-      "r2_key": "1932/no-caption.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1932/no-caption.jpg",
-      "status": "captioned",
-      "caption": "1932, United States: A man in a morning coat and striped trousers stands at a CBS microphone before a velvet curtain, ready to speak to a radio audience across the nation.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a heavyset man in a dark morning coat, tie, and pinstriped trousers standing beside a boxy microphone on a tall stand labeled \"CBS.\" Behind him hangs a dark velvet curtain with a decorative fringe, and a paneled door is visible at right.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1932/no-caption.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1932/no-caption.webp",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "channels": {
-        "x": {
-          "status": "error",
-          "post_id": null,
-          "url": null,
-          "at": "2026-12-08T06:07:35.096505+00:00",
-          "error": "KV token/current write verification failed"
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0b1388c398.jpg"
-    },
     {
       "id": "loc-191039fab2",
       "source": "loc",
@@ -85,7 +29,16 @@
       "lat": 44.534084,
       "lng": -73.1846098,
       "geo_precision": "city",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-191039fab2.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-191039fab2.jpg",
+      "channels": {
+        "x": {
+          "status": "error",
+          "post_id": null,
+          "url": null,
+          "at": "2026-12-08T06:11:00.201847+00:00",
+          "error": "media upload 403: "
+        }
+      }
     },
     {
       "id": "loc-380735d732",
@@ -1953,6 +1906,62 @@
           "error": null
         }
       }
+    },
+    {
+      "id": "loc-0b1388c398",
+      "source": "loc",
+      "title": "NO CAPTION",
+      "year": 1932,
+      "year_end": null,
+      "location": "united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016890044/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/37000/37085v.jpg#h=1024&w=793",
+      "width": 793,
+      "height": 1024,
+      "r2_key": "1932/no-caption.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1932/no-caption.jpg",
+      "status": "published",
+      "caption": "1932, United States: A man in a morning coat and striped trousers stands at a CBS microphone before a velvet curtain, ready to speak to a radio audience across the nation.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a heavyset man in a dark morning coat, tie, and pinstriped trousers standing beside a boxy microphone on a tall stand labeled \"CBS.\" Behind him hangs a dark velvet curtain with a decorative fringe, and a paneled door is visible at right.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1932/no-caption.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1932/no-caption.webp",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "channels": {
+        "x": {
+          "status": "error",
+          "post_id": null,
+          "url": null,
+          "at": "2026-12-08T06:07:35.096505+00:00",
+          "error": "KV token/current write verification failed"
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n456uen3y22o",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n456uen3y22o",
+          "at": "2026-12-08T06:10:59.270735+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0b1388c398.jpg"
     }
   ]
 }

@@ -25,5 +25,14 @@
   "lat": 44.534084,
   "lng": -73.1846098,
   "geo_precision": "city",
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-191039fab2.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-191039fab2.jpg",
+  "channels": {
+    "x": {
+      "status": "error",
+      "post_id": null,
+      "url": null,
+      "at": "2026-12-08T06:11:00.201847+00:00",
+      "error": "media upload 403: "
+    }
+  }
 }
