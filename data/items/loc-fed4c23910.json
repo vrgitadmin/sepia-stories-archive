@@ -51,5 +51,6 @@
       "url": null
     }
   },
-  "list": "candidates"
+  "list": "candidates",
+  "is_photo": true
 }
