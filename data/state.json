@@ -1,64 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T05:04:34.587046+00:00",
+  "updated_at": "2026-12-08T05:12:59.825211+00:00",
   "candidates": [
-    {
-      "id": "commons-ccb69b5525",
-      "source": "commons",
-      "title": "Bryson Block on the corner of Second Street and Spring Street, Los Angeles, 1905 (CHS-5289)",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street,_Los_Angeles,_1905_(CHS-5289).jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg/1920px-Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 2417,
-      "r2_key": "1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
-      "status": "captioned",
-      "caption": "Los Angeles, 1905: A banner strung beside the Bryson Block at Second and Spring advertises the Pasadena Floral Parade and Chariot Race, while a streetcar and horse-drawn carriages crowd the corner below.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of the ornate eight-story Bryson Block, with a rounded corner tower of bay windows, a law office sign, and a bank on the ground floor. Below, pedestrians, horse-drawn carriages, and a streetcar fill the street, and a banner advertises the Pasadena Floral Parade and Chariot Race.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
-      "city": "Los Angeles",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 34.0536923,
-      "lng": -118.2427676,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "error",
-          "post_id": null,
-          "url": null,
-          "at": "2026-12-08T05:04:34.582838+00:00",
-          "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg"
-    },
     {
       "id": "commons-e0c1fa4784",
       "source": "commons",
@@ -88,11 +31,11 @@
       "geo_precision": "city",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T05:12:59.815623+00:00",
+          "error": "KV token/current write verification failed"
         },
         "bluesky": {
           "status": "pending",
@@ -1937,6 +1880,63 @@
       },
       "list": "published",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-cc810d84b2.jpg"
+    },
+    {
+      "id": "commons-ccb69b5525",
+      "source": "commons",
+      "title": "Bryson Block on the corner of Second Street and Spring Street, Los Angeles, 1905 (CHS-5289)",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street,_Los_Angeles,_1905_(CHS-5289).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg/1920px-Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bryson_Block_on_the_corner_of_Second_Street_and_Spring_Street%2C_Los_Angeles%2C_1905_%28CHS-5289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 2417,
+      "r2_key": "1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
+      "status": "published",
+      "caption": "Los Angeles, 1905: A banner strung beside the Bryson Block at Second and Spring advertises the Pasadena Floral Parade and Chariot Race, while a streetcar and horse-drawn carriages crowd the corner below.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photo of the ornate eight-story Bryson Block, with a rounded corner tower of bay windows, a law office sign, and a bank on the ground floor. Below, pedestrians, horse-drawn carriages, and a streetcar fill the street, and a banner advertises the Pasadena Floral Parade and Chariot Race.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 34.0536923,
+      "lng": -118.2427676,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "error",
+          "post_id": null,
+          "url": null,
+          "at": "2026-12-08T05:04:34.582838+00:00",
+          "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n453mnequl2t",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n453mnequl2t",
+          "at": "2026-12-08T05:12:58.760900+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg"
     }
   ]
 }

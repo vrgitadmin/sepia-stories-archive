@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T05:04:34.633780+00:00",
+  "generated_at": "2026-12-08T05:12:59.875969+00:00",
   "counts": {
-    "candidates": 25,
-    "captioned": 25,
-    "published": 13
+    "candidates": 24,
+    "captioned": 24,
+    "published": 14
   },
   "items": [
     {
@@ -661,7 +661,7 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
       "caption": "Los Angeles, 1905: A banner strung beside the Bryson Block at Second and Spring advertises the Pasadena Floral Parade and Chariot Race, while a streetcar and horse-drawn carriages crowd the corner below.\nSource: Wikimedia Commons",
       "alt_text": "Black-and-white photo of the ornate eight-story Bryson Block, with a rounded corner tower of bay windows, a law office sign, and a bank on the ground floor. Below, pedestrians, horse-drawn carriages, and a streetcar fill the street, and a banner advertises the Pasadena Floral Parade and Chariot Race.",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
           "status": "error",
@@ -671,10 +671,10 @@
           "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
         },
         "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "3n453mnequl2t",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n453mnequl2t",
+          "at": "2026-12-08T05:12:58.760900+00:00",
           "error": null
         },
         "pinterest": {
@@ -712,11 +712,11 @@
       "status": "captioned",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T05:12:59.815623+00:00",
+          "error": "KV token/current write verification failed"
         },
         "bluesky": {
           "status": "pending",

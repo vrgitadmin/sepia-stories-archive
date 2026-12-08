@@ -14,7 +14,7 @@
   "height": 2417,
   "r2_key": "1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/bryson-block-on-the-corner-of-second-street-and-.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Los Angeles, 1905: A banner strung beside the Bryson Block at Second and Spring advertises the Pasadena Floral Parade and Chariot Race, while a streetcar and horse-drawn carriages crowd the corner below.\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white photo of the ornate eight-story Bryson Block, with a rounded corner tower of bay windows, a law office sign, and a bank on the ground floor. Below, pedestrians, horse-drawn carriages, and a streetcar fill the street, and a banner advertises the Pasadena Floral Parade and Chariot Race.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/bryson-block-on-the-corner-of-second-street-and-.webp",
@@ -34,10 +34,10 @@
       "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n453mnequl2t",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n453mnequl2t",
+      "at": "2026-12-08T05:12:58.760900+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg"
 }
