@@ -125,7 +125,11 @@ def main():
     state = load_all()
     done = 0
     judged = 0
-    for cand in state["candidates"]:
+    # Judge is_photo for candidates AND published: a published item can
+    # still be pending on the other channel, and an unjudged non-photo
+    # there (e.g. a watercolor) would be picked later. Only candidates
+    # get new captions / geocoding; published items only get the verdict.
+    for cand in state["candidates"] + state["published"]:
         # Fully processed: has a caption AND an is_photo verdict.
         if cand.get("caption") and cand.get("is_photo") is not None:
             continue
