@@ -13,7 +13,7 @@
   "height": 789,
   "r2_key": "1940/interior-of-home-of-fsa-farm-security-administra.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/interior-of-home-of-fsa-farm-security-administra.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Lille, Maine, 1940: a toddler sits still on a wooden chair in an FSA potato farmer's home. Behind is a Singer sewing machine, and the family's coats hang on the wall.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of a farmhouse room with patterned wallpaper and linoleum floor, where a small child sits on a wooden chair in front of a Singer sewing machine. Around the room are coats on wall hooks, a high chair, a dresser with a mirror and clock, framed pictures, and a table covered in oilcloth.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/interior-of-home-of-fsa-farm-security-administra.webp",
@@ -33,10 +33,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n45awv5joi25",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45awv5joi25",
+      "at": "2026-12-08T06:48:11.345595+00:00",
       "error": null
     },
     "pinterest": {
@@ -51,6 +51,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-463681700c.jpg"
 }

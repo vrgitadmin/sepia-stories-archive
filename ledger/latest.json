@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T06:27:56.524017+00:00",
+  "generated_at": "2026-12-08T06:48:13.313329+00:00",
   "counts": {
-    "candidates": 15,
-    "captioned": 15,
-    "published": 23
+    "candidates": 13,
+    "captioned": 13,
+    "published": 25
   },
   "items": [
     {
@@ -1065,7 +1065,7 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/interior-of-home-of-fsa-farm-security-administra.webp",
       "caption": "Lille, Maine, 1940: a toddler sits still on a wooden chair in an FSA potato farmer's home. Behind is a Singer sewing machine, and the family's coats hang on the wall.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photo of a farmhouse room with patterned wallpaper and linoleum floor, where a small child sits on a wooden chair in front of a Singer sewing machine. Around the room are coats on wall hooks, a high chair, a dresser with a mirror and clock, framed pictures, and a table covered in oilcloth.",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
           "status": "pending",
@@ -1075,10 +1075,10 @@
           "error": null
         },
         "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "3n45awv5joi25",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45awv5joi25",
+          "at": "2026-12-08T06:48:11.345595+00:00",
           "error": null
         },
         "pinterest": {
@@ -1113,13 +1113,13 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/am-humane-conservation-ass-n-1-12-23.webp",
       "caption": "January 12, 1923: Members of the Am. Humane Conservation Ass'n pose on stone steps in winter coats. Four women in furs and feathered hats; one holds a muff and a white paper.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photo of three men and four women standing in a row on stone steps before a building with tall windows and glass double doors. The men wear dark overcoats and hold hats; the women wear long coats, several trimmed with fur, and wide hats decorated with feathers.",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2130192706706243863",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130192706706243863",
+          "at": "2026-12-08T06:48:13.261877+00:00",
           "error": null
         },
         "bluesky": {
