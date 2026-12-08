@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T07:10:06.176046+00:00",
+  "generated_at": "2026-12-08T07:14:23.011929+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 25
+    "candidates": 28,
+    "captioned": 28,
+    "published": 27
   },
   "items": [
     {
@@ -1218,6 +1218,108 @@
       }
     },
     {
+      "id": "loc-5515af5d7e",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5515af5d7e.jpg",
+      "is_photo": true,
+      "title": "[Untitled]",
+      "year": 1935,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017723459/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
+      "caption": "1935: A woman in a floral dress tips a pail of feed into a trough as dozens of young barred chickens crowd around her feet. The black disc is a hole punched in the negative.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a woman in a floral print dress bending to pour feed from a metal pail into a long wooden trough, surrounded by a dense flock of young barred chickens beside a white clapboard building. A wire fence, a parked truck, and a field are in the background, and a solid black circle from a hole punched in the negative covers part of the lower center.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n45cf7b3jo2o",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45cf7b3jo2o",
+          "at": "2026-12-08T07:14:05.336994+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "loc-55a6fab0b6",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-55a6fab0b6.jpg",
+      "is_photo": true,
+      "title": "East of the Jordan and Dead Sea. The grand colonnade [Jerash]",
+      "year": 1900,
+      "year_end": null,
+      "location": "extinct city, gerasa (extinct city), jordan, gerasa",
+      "city": "Jerash",
+      "country": "Jordan",
+      "country_code": "JO",
+      "lat": 32.278448,
+      "lng": 35.8896803,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2019695332/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
+      "caption": "Jerash, Jordan, 1900: wind-bent trees frame the grand colonnade of ancient Gerasa, its Roman columns standing in open fields beyond a low stone wall and thick brush.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white stereograph showing two nearly identical views of a row of ancient stone columns across a grassy field at Jerash. Tall, windblown trees and dense brush fill the foreground.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "published",
+          "post_id": "2130199226940588170",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130199226940588170",
+          "at": "2026-12-08T07:14:07.839442+00:00",
+          "error": null
+        },
+        "bluesky": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "id": "loc-0324e0eade",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0324e0eade.jpg",
       "is_photo": true,
@@ -1492,108 +1594,6 @@
       "alt_text": "Black-and-white photograph of a large group of men and women in overcoats and hats standing on a ship's deck beneath an American flag, with open water and a distant shoreline behind them and a ship's wheel in the foreground. The image has visible spotting and damage.",
       "status": "captioned",
       "channels": null
-    },
-    {
-      "id": "loc-5515af5d7e",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5515af5d7e.jpg",
-      "is_photo": true,
-      "title": "[Untitled]",
-      "year": 1935,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017723459/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
-      "caption": "1935: A woman in a floral dress tips a pail of feed into a trough as dozens of young barred chickens crowd around her feet. The black disc is a hole punched in the negative.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a woman in a floral print dress bending to pour feed from a metal pail into a long wooden trough, surrounded by a dense flock of young barred chickens beside a white clapboard building. A wire fence, a parked truck, and a field are in the background, and a solid black circle from a hole punched in the negative covers part of the lower center.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
-    },
-    {
-      "id": "loc-55a6fab0b6",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-55a6fab0b6.jpg",
-      "is_photo": true,
-      "title": "East of the Jordan and Dead Sea. The grand colonnade [Jerash]",
-      "year": 1900,
-      "year_end": null,
-      "location": "extinct city, gerasa (extinct city), jordan, gerasa",
-      "city": "Jerash",
-      "country": "Jordan",
-      "country_code": "JO",
-      "lat": 32.278448,
-      "lng": 35.8896803,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2019695332/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/east-of-the-jordan-and-dead-sea-the-grand-colonn.webp",
-      "caption": "Jerash, Jordan, 1900: wind-bent trees frame the grand colonnade of ancient Gerasa, its Roman columns standing in open fields beyond a low stone wall and thick brush.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white stereograph showing two nearly identical views of a row of ancient stone columns across a grassy field at Jerash. Tall, windblown trees and dense brush fill the foreground.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
     },
     {
       "id": "loc-5805a84695",
