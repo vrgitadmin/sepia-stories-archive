@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T07:14:23.011929+00:00",
+  "generated_at": "2026-12-08T09:30:58.166978+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 27
+    "candidates": 26,
+    "captioned": 26,
+    "published": 29
   },
   "items": [
     {
@@ -1320,6 +1320,90 @@
       }
     },
     {
+      "id": "loc-5805a84695",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5805a84695.jpg",
+      "is_photo": true,
+      "title": "Murphy & Ames",
+      "year": 1926,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016850873/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/murphy-ames.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/murphy-ames.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1926/murphy-ames.webp",
+      "caption": "1926: Boxy cars line a muddy, rutted street outside Murphy & Ames, a clapboard lumber and millwork office, its name painted again on the warehouse behind.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a two-story shingled building with a sign reading \"Lumber, Murphy & Ames Inc., Millwork\" on a corner of a muddy, unpaved street. Several 1920s automobiles and a truck are parked along a row of warehouses under utility poles and wires.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n45jzhoqfs26",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45jzhoqfs26",
+          "at": "2026-12-08T09:30:41.059079+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-65b5ea662e",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-65b5ea662e.jpg",
+      "is_photo": true,
+      "title": "Bath, G.V.",
+      "year": 1894,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016697831/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/bath-g-v.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/bath-g-v.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/bath-g-v.webp",
+      "caption": "1894: G.V. Bath poses for a studio portrait in rimless pince-nez, a stiff high collar and pale tie, hair parted. His name is handwritten across the top of the glass negative.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white studio portrait of a young man with side-parted, slicked hair, rimless pince-nez glasses, a high white collar, a pale tie, a dark vest and a dark jacket, looking off to the left. A handwritten label reading \"G.V. Bath\" runs across the top of the negative, and the upper-left corner shows damage.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "published",
+          "post_id": "2130233600327172457",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130233600327172457",
+          "at": "2026-12-08T09:30:43.045638+00:00",
+          "error": null
+        },
+        "bluesky": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "id": "loc-0324e0eade",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0324e0eade.jpg",
       "is_photo": true,
@@ -1596,31 +1680,6 @@
       "channels": null
     },
     {
-      "id": "loc-5805a84695",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5805a84695.jpg",
-      "is_photo": true,
-      "title": "Murphy & Ames",
-      "year": 1926,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016850873/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/murphy-ames.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/murphy-ames.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1926/murphy-ames.webp",
-      "caption": "1926: Boxy cars line a muddy, rutted street outside Murphy & Ames, a clapboard lumber and millwork office, its name painted again on the warehouse behind.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a two-story shingled building with a sign reading \"Lumber, Murphy & Ames Inc., Millwork\" on a corner of a muddy, unpaved street. Several 1920s automobiles and a truck are parked along a row of warehouses under utility poles and wires.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
       "id": "loc-5c5be6b5ce",
       "restored_url": null,
       "is_photo": false,
@@ -1669,57 +1728,6 @@
       "alt_text": "Black-and-white studio portrait of two women in dark jackets and elaborate hats in front of a painted backdrop. One woman stands with her hand on the shoulder of the other, who sits in a wicker chair holding a rose.",
       "status": "captioned",
       "channels": null
-    },
-    {
-      "id": "loc-65b5ea662e",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-65b5ea662e.jpg",
-      "is_photo": true,
-      "title": "Bath, G.V.",
-      "year": 1894,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016697831/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/bath-g-v.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/bath-g-v.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/bath-g-v.webp",
-      "caption": "1894: G.V. Bath poses for a studio portrait in rimless pince-nez, a stiff high collar and pale tie, hair parted. His name is handwritten across the top of the glass negative.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of a young man with side-parted, slicked hair, rimless pince-nez glasses, a high white collar, a pale tie, a dark vest and a dark jacket, looking off to the left. A handwritten label reading \"G.V. Bath\" runs across the top of the negative, and the upper-left corner shows damage.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
     },
     {
       "id": "loc-6d18309dff",
