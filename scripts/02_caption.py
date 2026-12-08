@@ -124,26 +124,34 @@ def main():
         raise SystemExit(1)
     state = load_all()
     done = 0
+    judged = 0
     for cand in state["candidates"]:
-        if cand.get("caption"):
+        # Fully processed: has a caption AND an is_photo verdict.
+        if cand.get("caption") and cand.get("is_photo") is not None:
             continue
         url = cand.get("r2_url") or cand.get("image_url")
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "SepiaStoriesBot/0.1"})
             raw = urllib.request.urlopen(req, timeout=45).read()
             cap, alt, geo, is_photo = vision_caption(key, raw, cand)
-            cand["caption"], cand["alt_text"] = cap, alt
+            # Backfill: a captioned item only needs the is_photo verdict;
+            # never overwrite its existing caption or geocoding.
+            if not cand.get("caption"):
+                cand["caption"], cand["alt_text"] = cap, alt
+                cand.update(geo)
+                lat, lng, prec = geocode(geo.get("city"), geo.get("country"))
+                cand["lat"], cand["lng"], cand["geo_precision"] = lat, lng, prec
+                cand["status"] = "captioned"
+                done += 1
+                print(f"  captioned [{cand['source']}] {cand['title'][:50]} ({len(cap)} chars)")
             cand["is_photo"] = is_photo
-            cand.update(geo)
-            lat, lng, prec = geocode(geo.get("city"), geo.get("country"))
-            cand["lat"], cand["lng"], cand["geo_precision"] = lat, lng, prec
-            cand["status"] = "captioned"
-            done += 1
-            print(f"  captioned [{cand['source']}] {cand['title'][:50]} ({len(cap)} chars)")
+            judged += 1
+            if not is_photo:
+                print(f"  not a photo: {cand['id']} ({cand['title'][:50]})")
         except Exception as e:  # noqa: BLE001
             print(f"  caption failed for {cand['id']}: {e}")
     save_all(state)
-    print(f"Done. Newly captioned: {done}")
+    print(f"Done. Newly captioned: {done}; is_photo judged: {judged}")
 
 
 if __name__ == "__main__":
