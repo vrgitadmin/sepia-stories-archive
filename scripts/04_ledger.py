@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """04_ledger — build ledger/latest.json + ledger/<date>.json from state,
+
+Hardening 2026-12-08: exports id, restored_url and is_photo so the
+ledger page can link items and show which have restored images.
 and mirror latest.json into site/ for the static archive page."""
 import json
 import os
@@ -19,6 +22,8 @@ def main():
     items = []
     for c in pubs + cands:
         items.append({
+            "id": c.get("id"), "restored_url": c.get("restored_url"),
+            "is_photo": c.get("is_photo"),
             "title": c.get("title"), "year": c.get("year"),
             "year_end": c.get("year_end"), "location": c.get("location"),
             "city": c.get("city"), "country": c.get("country"),
