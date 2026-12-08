@@ -13,7 +13,7 @@
   "height": 734,
   "r2_key": "1915/birds-at-water-s-edge.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/birds-at-water-s-edge.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "United States, 1915: A swan curls its neck beside a small duck on a muddy shore, while a second swan rests afloat with its head tucked in, under bare trees.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a white swan with its neck curved down, standing on a muddy pond shore next to a small duck. A second swan floats on the water with its head tucked, and more ducks sit on rocks beneath leafless trees.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/birds-at-water-s-edge.webp",
@@ -26,10 +26,10 @@
   "geo_precision": "country",
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2130306417382813946",
+      "url": "https://x.com/SepiaStoriesHQ/status/2130306417382813946",
+      "at": "2026-12-08T14:20:04.086650+00:00",
       "error": null
     },
     "bluesky": {
@@ -51,7 +51,7 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-85a6bdb459.jpg",
   "is_photo": true
 }

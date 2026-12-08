@@ -15,10 +15,10 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/tobacco-wrapped-in-bundles-after-stripping-opera.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/tobacco-wrapped-in-bundles-after-stripping-opera.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/tobacco-wrapped-in-bundles-after-stripping-opera.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Near Windsorville, Connecticut, 1940: after stripping, cured tobacco leaves were wrapped in paper bundles and lined up on a shed's dirt floor, dark leaf ends spilling out.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of long rows of tobacco bundles wrapped in heavy paper, with dark cured leaves protruding from the ends, resting on a dirt floor inside a wooden shed. White crop lines are drawn across the left side of the negative.",
-  "list": "candidates",
+  "list": "published",
   "city": "Windsorville",
   "country": "United States",
   "country_code": "US",
@@ -26,5 +26,14 @@
   "lng": -72.5356793,
   "geo_precision": "city",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-740e9eea63.jpg",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4626uivnh2z",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4626uivnh2z",
+      "at": "2026-12-08T14:20:01.207149+00:00",
+      "error": null
+    }
+  }
 }
