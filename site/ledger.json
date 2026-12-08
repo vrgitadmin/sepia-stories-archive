@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T09:30:58.166978+00:00",
+  "generated_at": "2026-12-08T14:20:19.237946+00:00",
   "counts": {
-    "candidates": 26,
-    "captioned": 26,
-    "published": 29
+    "candidates": 24,
+    "captioned": 24,
+    "published": 31
   },
   "items": [
     {
@@ -1404,6 +1404,90 @@
       }
     },
     {
+      "id": "loc-740e9eea63",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-740e9eea63.jpg",
+      "is_photo": true,
+      "title": "Tobacco wrapped in bundles after stripping operations. Near Windsorville Connecticut",
+      "year": 1940,
+      "year_end": null,
+      "location": "united states, connecticut, windsorville, hartford county",
+      "city": "Windsorville",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 41.8907451,
+      "lng": -72.5356793,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017792548/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/tobacco-wrapped-in-bundles-after-stripping-opera.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/tobacco-wrapped-in-bundles-after-stripping-opera.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/tobacco-wrapped-in-bundles-after-stripping-opera.webp",
+      "caption": "Near Windsorville, Connecticut, 1940: after stripping, cured tobacco leaves were wrapped in paper bundles and lined up on a shed's dirt floor, dark leaf ends spilling out.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of long rows of tobacco bundles wrapped in heavy paper, with dark cured leaves protruding from the ends, resting on a dirt floor inside a wooden shed. White crop lines are drawn across the left side of the negative.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4626uivnh2z",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4626uivnh2z",
+          "at": "2026-12-08T14:20:01.207149+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-85a6bdb459",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-85a6bdb459.jpg",
+      "is_photo": true,
+      "title": "[Birds at water's edge]",
+      "year": 1915,
+      "year_end": null,
+      "location": "united states",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016884684/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/birds-at-water-s-edge.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/birds-at-water-s-edge.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1915/birds-at-water-s-edge.webp",
+      "caption": "United States, 1915: A swan curls its neck beside a small duck on a muddy shore, while a second swan rests afloat with its head tucked in, under bare trees.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a white swan with its neck curved down, standing on a muddy pond shore next to a small duck. A second swan floats on the water with its head tucked, and more ducks sit on rocks beneath leafless trees.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "published",
+          "post_id": "2130306417382813946",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130306417382813946",
+          "at": "2026-12-08T14:20:04.086650+00:00",
+          "error": null
+        },
+        "bluesky": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "id": "loc-0324e0eade",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0324e0eade.jpg",
       "is_photo": true,
@@ -1753,82 +1837,6 @@
       "alt_text": "Black-and-white, low-angle portrait of a Black man in a dark cap and wool jacket gazing upward against a pale sky, with a pencil tucked into the side of his cap and a small badge on his collar. A utility pole and bare trees appear in the background.",
       "status": "captioned",
       "channels": null
-    },
-    {
-      "id": "loc-740e9eea63",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-740e9eea63.jpg",
-      "is_photo": true,
-      "title": "Tobacco wrapped in bundles after stripping operations. Near Windsorville Connecticut",
-      "year": 1940,
-      "year_end": null,
-      "location": "united states, connecticut, windsorville, hartford county",
-      "city": "Windsorville",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 41.8907451,
-      "lng": -72.5356793,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017792548/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/tobacco-wrapped-in-bundles-after-stripping-opera.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/tobacco-wrapped-in-bundles-after-stripping-opera.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/tobacco-wrapped-in-bundles-after-stripping-opera.webp",
-      "caption": "Near Windsorville, Connecticut, 1940: after stripping, cured tobacco leaves were wrapped in paper bundles and lined up on a shed's dirt floor, dark leaf ends spilling out.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of long rows of tobacco bundles wrapped in heavy paper, with dark cured leaves protruding from the ends, resting on a dirt floor inside a wooden shed. White crop lines are drawn across the left side of the negative.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-85a6bdb459",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-85a6bdb459.jpg",
-      "is_photo": true,
-      "title": "[Birds at water's edge]",
-      "year": 1915,
-      "year_end": null,
-      "location": "united states",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016884684/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/birds-at-water-s-edge.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/birds-at-water-s-edge.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1915/birds-at-water-s-edge.webp",
-      "caption": "United States, 1915: A swan curls its neck beside a small duck on a muddy shore, while a second swan rests afloat with its head tucked in, under bare trees.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a white swan with its neck curved down, standing on a muddy pond shore next to a small duck. A second swan floats on the water with its head tucked, and more ducks sit on rocks beneath leafless trees.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
     },
     {
       "id": "loc-8c92b74f43",
