@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """02_caption — generate English captions + alt text via the Magpie gateway
+
+Hardening 2026-12-08: model also returns is_photo (real photo vs poster/
+painting/graphic); 03_publish skips is_photo=false items.
 vision model (group/analysis). Caption <= 240 chars incl. the plain-text
 source line. Key from MAGPIE_API_KEY env, else the local muse auth store.
 The key is never printed or written anywhere.
@@ -26,8 +29,9 @@ Given the photo and its metadata (title, year, place, source), write:
 3. "city": the city or town where the photo was taken (English name), or "" if not identifiable.
 4. "country": the modern country name in English, or "" if not identifiable.
 5. "country_code": the ISO 3166-1 alpha-2 code for that country (e.g. "KR", "US", "FR"), or "" if not identifiable.
+6. "is_photo": true if the image is a real photograph, false if it is a poster, painting, drawing, watercolor, map, diagram, or any other non-photographic graphic. Judge by what the image actually shows, not by its title.
 Base city/country only on the metadata and what is clearly identifiable; never invent a specific city when only a country or region is known. Do NOT output coordinates.
-Reply with ONLY a JSON object: {"caption": "...", "alt_text": "...", "city": "...", "country": "...", "country_code": "..."}"""
+Reply with ONLY a JSON object: {"caption": "...", "alt_text": "...", "city": "...", "country": "...", "country_code": "...", "is_photo": true}"""
 
 
 def load_key():
@@ -107,7 +111,10 @@ def vision_caption(key, img_bytes, cand):
         cap = cap[:277].rsplit(" ", 1)[0] + "…"
     geo = {k: (obj.get(k) or "").strip()
            for k in ("city", "country", "country_code")}
-    return cap, obj.get("alt_text", "").strip(), geo
+    # is_photo defaults to True when the model omits it, so legacy items
+    # and older model outputs are never blocked by a missing field.
+    is_photo = obj.get("is_photo", True)
+    return cap, obj.get("alt_text", "").strip(), geo, bool(is_photo)
 
 
 def main():
@@ -124,8 +131,9 @@ def main():
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "SepiaStoriesBot/0.1"})
             raw = urllib.request.urlopen(req, timeout=45).read()
-            cap, alt, geo = vision_caption(key, raw, cand)
+            cap, alt, geo, is_photo = vision_caption(key, raw, cand)
             cand["caption"], cand["alt_text"] = cap, alt
+            cand["is_photo"] = is_photo
             cand.update(geo)
             lat, lng, prec = geocode(geo.get("city"), geo.get("country"))
             cand["lat"], cand["lng"], cand["geo_precision"] = lat, lng, prec
