@@ -231,9 +231,10 @@ def x_upload_media(access_token, img_bytes, mime):
 
 
 def x_post_tweet(access_token, text, media_id):
-    """Post a tweet with one attached image. Returns the tweet id."""
-    payload = {"text": text,
-               "media": {"media_ids": [media_id]}}
+    """Post a tweet with one attached image (or text-only if media_id is None). Returns the tweet id."""
+    payload = {"text": text}
+    if media_id:
+        payload["media"] = {"media_ids": [media_id]}
     r = requests.post(f"{X_API}/tweets",
                       headers={"Authorization": f"Bearer {access_token}",
                                "Content-Type": "application/json"},
@@ -254,8 +255,15 @@ def publish_x(item, dry_run):
                 "at": now_iso(), "error": "missing CF_API_TOKEN"}
     try:
         access_token, _ = x_refresh_token()
-        img_bytes, mime, _, _ = prepare_image(item)
-        media_id = x_upload_media(access_token, img_bytes, mime)
+        media_id = None
+        try:
+            img_bytes, mime, _, _ = prepare_image(item)
+            media_id = x_upload_media(access_token, img_bytes, mime)
+        except Exception as me:
+            # v1.1 media upload may reject OAuth 2.0 Bearer tokens (403).
+            # Fall back to a text-only tweet so X posting still works;
+            # the media failure is recorded in the log for later fixing.
+            print(f"[x] media upload failed, posting text-only: {me}")
         tweet_id = x_post_tweet(access_token, text, media_id)
         url = f"https://x.com/{X_HANDLE}/status/{tweet_id}"
         print(f"[x] POSTED {item['id']} -> {url}")
