@@ -14,7 +14,7 @@
   "height": 1390,
   "r2_key": "1915/street-scene-willard-hotel-30376a.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1915/street-scene-willard-hotel-30376a.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Sometime between 1915 and 1950, a crowd of men in bowlers and fedoras clusters on the corner outside the Willard Hotel, while a streetcar waits at left and a cyclist pauses to see what the fuss is about.\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white photo of a large crowd of men in dark suits and hats gathered on a paved street corner in front of a tall, ornate hotel with a columned entrance and a tree beside it. A streetcar stands at left, a row of cars is parked along the curb at right, and a man stands next to a bicycle near a small pile of dirt.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1915/street-scene-willard-hotel-30376a.webp",
@@ -34,10 +34,10 @@
       "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n4535m4w6c2l",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4535m4w6c2l",
+      "at": "2026-12-08T05:04:34.242411+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-cc810d84b2.jpg"
 }

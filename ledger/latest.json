@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T05:00:50.244021+00:00",
+  "generated_at": "2026-12-08T05:04:34.633780+00:00",
   "counts": {
-    "candidates": 26,
-    "captioned": 26,
-    "published": 12
+    "candidates": 25,
+    "captioned": 25,
+    "published": 13
   },
   "items": [
     {
@@ -613,7 +613,7 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1915/street-scene-willard-hotel-30376a.webp",
       "caption": "Sometime between 1915 and 1950, a crowd of men in bowlers and fedoras clusters on the corner outside the Willard Hotel, while a streetcar waits at left and a cyclist pauses to see what the fuss is about.\nSource: Wikimedia Commons",
       "alt_text": "Black-and-white photo of a large crowd of men in dark suits and hats gathered on a paved street corner in front of a tall, ornate hotel with a columned entrance and a tree beside it. A streetcar stands at left, a row of cars is parked along the curb at right, and a man stands next to a bicycle near a small pile of dirt.",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
           "status": "error",
@@ -623,10 +623,10 @@
           "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
         },
         "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "3n4535m4w6c2l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4535m4w6c2l",
+          "at": "2026-12-08T05:04:34.242411+00:00",
           "error": null
         },
         "pinterest": {
@@ -664,11 +664,11 @@
       "status": "captioned",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T05:04:34.582838+00:00",
+          "error": "token refresh 400: {\"error\":\"invalid_client\",\"error_description\":\"Value passed for the client id was invalid.\"}"
         },
         "bluesky": {
           "status": "pending",
