@@ -3,8 +3,7 @@
 
 One shared inventory; each channel is a small formatter/publisher:
   bluesky — AT Protocol, app password auth (LIVE)
-  x       — OAuth 2.0, refresh token in Cloudflare KV (Day 3; until the
-            token exists this channel stays in would-post mode)
+  x       — OAuth 2.0, refresh token in Cloudflare KV (LIVE since 2026-12-08)
 
 Selection: per channel, the oldest captioned item whose
 channels[<name>].status is "pending" (scans candidates and published).
@@ -13,9 +12,12 @@ Every outcome (published / error) is written back through _store.
 --dry-run: print what would happen, change nothing.
 """
 import argparse
+import base64
 import io
+import json
 import os
 import sys
+import urllib.parse
 from datetime import datetime, timezone
 
 import requests
@@ -138,13 +140,126 @@ def publish_bluesky(item, dry_run):
 
 
 # ---------------------------------------------------------------- x
+# X OAuth 2.0 (LIVE since 2026-12-08). Refresh token lives in Cloudflare
+# KV sepia-tokens key token/current; client id/secret in GitHub Secrets.
+# Flow: read refresh_token from KV -> refresh for a new access_token ->
+# immediately rotate the new refresh_token back to KV (old -> token/previous,
+# new -> token/current) -> upload media (v1.1) -> post tweet (v2).
+# The refresh_token is single-use: if the KV write fails after a refresh,
+# the new token is lost and the account must be re-authorized manually.
+CF_ACCOUNT_ID = os.environ.get("CF_ACCOUNT_ID", "304dd7f23ee97b5dc12a83dfcbba9776")
+CF_KV_NAMESPACE = "82842a2ac6724108a5dad05a8d78a957"
+CF_API = "https://api.cloudflare.com/client/v4"
+X_API = "https://api.x.com/2"
+X_UPLOAD_API = "https://upload.twitter.com/1.1/media/upload.json"
+X_HANDLE = "SepiaStoriesHQ"
+
+
+def _kv_headers():
+    token = os.environ.get("CF_API_TOKEN", "")
+    return {"Authorization": f"Bearer {token}"}
+
+
+def kv_read(key):
+    """Read a value from Cloudflare KV. Returns the raw string or None."""
+    url = (f"{CF_API}/accounts/{CF_ACCOUNT_ID}/storage/kv/namespaces/"
+           f"{CF_KV_NAMESPACE}/values/{urllib.parse.quote(key, safe='')}")
+    r = requests.get(url, headers=_kv_headers(), timeout=30)
+    if r.status_code == 404:
+        return None
+    r.raise_for_status()
+    return r.text
+
+
+def kv_write(key, value):
+    """Write a value to Cloudflare KV. Raises on failure."""
+    url = (f"{CF_API}/accounts/{CF_ACCOUNT_ID}/storage/kv/namespaces/"
+           f"{CF_KV_NAMESPACE}/values/{urllib.parse.quote(key, safe='')}")
+    r = requests.put(url, headers=_kv_headers(), data=value.encode("utf-8"),
+                     timeout=30)
+    r.raise_for_status()
+
+
+def x_refresh_token():
+    """Exchange the stored refresh_token for a fresh access_token pair.
+    Returns (access_token, new_refresh_token). Rotates the KV entry
+    before returning: old -> token/previous, new -> token/current.
+    Raises on any failure; the caller records the error."""
+    client_id = os.environ.get("X_CLIENT_ID", "")
+    client_secret = os.environ.get("X_CLIENT_SECRET", "")
+    if not client_id or not client_secret:
+        raise RuntimeError("missing X_CLIENT_ID / X_CLIENT_SECRET")
+    old_refresh = kv_read("token/current")
+    if not old_refresh:
+        raise RuntimeError("no refresh_token in KV token/current")
+    basic = base64.b64encode(
+        f"{client_id}:{client_secret}".encode("utf-8")).decode("ascii")
+    r = requests.post(
+        f"{X_API}/oauth2/token",
+        headers={"Authorization": f"Basic {basic}",
+                 "Content-Type": "application/x-www-form-urlencoded"},
+        data={"grant_type": "refresh_token",
+              "refresh_token": old_refresh,
+              "client_id": client_id},
+        timeout=30)
+    r.raise_for_status()
+    data = r.json()
+    access_token = data["access_token"]
+    new_refresh = data["refresh_token"]
+    # Rotate immediately: the old refresh_token is now invalid, and the
+    # new one is the only way back in. Verify the write by reading back.
+    kv_write("token/previous", old_refresh)
+    kv_write("token/current", new_refresh)
+    check = kv_read("token/current")
+    if check != new_refresh:
+        raise RuntimeError("KV token/current write verification failed")
+    return access_token, new_refresh
+
+
+def x_upload_media(access_token, img_bytes, mime):
+    """Upload image bytes to X (v1.1 media upload). Returns media_id string."""
+    files = {"media": ("image.jpg", img_bytes, mime)}
+    r = requests.post(X_UPLOAD_API,
+                      headers={"Authorization": f"Bearer {access_token}"},
+                      files=files, timeout=60)
+    r.raise_for_status()
+    return r.json()["media_id_string"]
+
+
+def x_post_tweet(access_token, text, media_id):
+    """Post a tweet with one attached image. Returns the tweet id."""
+    payload = {"text": text,
+               "media": {"media_ids": [media_id]}}
+    r = requests.post(f"{X_API}/tweets",
+                      headers={"Authorization": f"Bearer {access_token}",
+                               "Content-Type": "application/json"},
+                      json=payload, timeout=30)
+    r.raise_for_status()
+    return r.json()["data"]["id"]
+
+
 def publish_x(item, dry_run):
-    # OAuth 2.0 lands on Day 3 (refresh token in Cloudflare KV). Until
-    # then this channel only reports what it would post.
-    print(f"[x] WOULD POST (awaiting Day 3 OAuth) {item['id']}: "
-          f"{post_text(item)[:80]}... [image: "
-          f"{'restored' if item.get('restored_url') else 'original'}]")
-    return None
+    text = post_text(item)
+    if dry_run:
+        print(f"[x] WOULD POST {item['id']}: {text[:80]}... [image: "
+              f"{'restored' if item.get('restored_url') else 'original'}]")
+        return None
+    if not os.environ.get("CF_API_TOKEN"):
+        return {"status": "error", "post_id": None, "url": None,
+                "at": now_iso(), "error": "missing CF_API_TOKEN"}
+    try:
+        access_token, _ = x_refresh_token()
+        img_bytes, mime, _, _ = prepare_image(item)
+        media_id = x_upload_media(access_token, img_bytes, mime)
+        tweet_id = x_post_tweet(access_token, text, media_id)
+        url = f"https://x.com/{X_HANDLE}/status/{tweet_id}"
+        print(f"[x] POSTED {item['id']} -> {url}")
+        return {"status": "published", "post_id": tweet_id, "url": url,
+                "at": now_iso(), "error": None}
+    except Exception as e:  # recorded, not raised: ledger step must still run
+        print(f"[x] ERROR {item['id']}: {e}")
+        return {"status": "error", "post_id": None, "url": None,
+                "at": now_iso(), "error": str(e)[:300]}
 
 
 CHANNELS = (("bluesky", publish_bluesky), ("x", publish_x))
