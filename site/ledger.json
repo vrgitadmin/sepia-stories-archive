@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T06:11:00.270272+00:00",
+  "generated_at": "2026-12-08T06:15:38.818651+00:00",
   "counts": {
-    "candidates": 21,
-    "captioned": 21,
-    "published": 17
+    "candidates": 19,
+    "captioned": 19,
+    "published": 19
   },
   "items": [
     {
@@ -842,7 +842,7 @@
       "display_url": null,
       "caption": "Colchester, Connecticut, 1940: Italian truck farmer Constantino Da Nora grins under a framed photo of children, a local calendar hanging behind him.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white portrait of a smiling man with tousled light hair and a mustache, wearing a rumpled work shirt with two chest pockets. He stands against a painted wooden wall beneath a framed photograph of children and a hanging calendar, with a patterned curtain to the right.",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
           "status": "error",
@@ -850,6 +850,13 @@
           "url": null,
           "at": "2026-12-08T06:11:00.201847+00:00",
           "error": "media upload 403: "
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4574ntmry2v",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4574ntmry2v",
+          "at": "2026-12-08T06:15:37.527577+00:00",
+          "error": null
         }
       }
     },
@@ -872,13 +879,13 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/schneider-c.webp",
       "caption": "1894: C. Schneider poses for a studio portrait, his long gray beard spilling over a heavy coat, a watch chain at his vest. Flaking emulsion scars the negative.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white studio portrait of a heavyset man with short hair and a long, graying beard, wearing a textured suit jacket and vest with a watch chain. The negative is damaged, with peeling patches and stains across the background and a blank strip along the top.",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2130184509232693430",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130184509232693430",
+          "at": "2026-12-08T06:15:38.731291+00:00",
           "error": null
         },
         "bluesky": {

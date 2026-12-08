@@ -15,10 +15,10 @@
   "r2_url": null,
   "thumb_url": null,
   "display_url": null,
-  "status": "captioned",
+  "status": "published",
   "caption": "Colchester, Connecticut, 1940: Italian truck farmer Constantino Da Nora grins under a framed photo of children, a local calendar hanging behind him.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white portrait of a smiling man with tousled light hair and a mustache, wearing a rumpled work shirt with two chest pockets. He stands against a painted wooden wall beneath a framed photograph of children and a hanging calendar, with a patterned curtain to the right.",
-  "list": "candidates",
+  "list": "published",
   "city": "Colchester",
   "country": "United States",
   "country_code": "US",
@@ -33,6 +33,13 @@
       "url": null,
       "at": "2026-12-08T06:11:00.201847+00:00",
       "error": "media upload 403: "
+    },
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4574ntmry2v",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4574ntmry2v",
+      "at": "2026-12-08T06:15:37.527577+00:00",
+      "error": null
     }
   }
 }

@@ -13,7 +13,7 @@
   "height": 1024,
   "r2_key": "1894/schneider-c.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/schneider-c.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "1894: C. Schneider poses for a studio portrait, his long gray beard spilling over a heavy coat, a watch chain at his vest. Flaking emulsion scars the negative.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white studio portrait of a heavyset man with short hair and a long, graying beard, wearing a textured suit jacket and vest with a watch chain. The negative is damaged, with peeling patches and stains across the background and a blank strip along the top.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/schneider-c.webp",
@@ -26,10 +26,10 @@
   "geo_precision": null,
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2130184509232693430",
+      "url": "https://x.com/SepiaStoriesHQ/status/2130184509232693430",
+      "at": "2026-12-08T06:15:38.731291+00:00",
       "error": null
     },
     "bluesky": {
@@ -51,6 +51,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-380735d732.jpg"
 }
