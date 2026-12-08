@@ -210,8 +210,14 @@ def x_refresh_token():
     # new one is the only way back in. Verify the write by reading back.
     kv_write("token/previous", old_refresh)
     kv_write("token/current", new_refresh)
-    check = kv_read("token/current")
-    if check != new_refresh:
+    # KV is eventually consistent: a read immediately after a write may
+    # still return the old value. Retry the verification a few times.
+    for _ in range(5):
+        check = kv_read("token/current")
+        if check == new_refresh:
+            break
+        time.sleep(2)
+    else:
         raise RuntimeError("KV token/current write verification failed")
     return access_token, new_refresh
 
