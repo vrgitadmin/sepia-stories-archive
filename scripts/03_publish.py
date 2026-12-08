@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""03_publish — multi-channel publisher (v3.3: channels architecture).
+"""03_publish — multi-channel publisher (v3.4: X hardening).
+
+Changes 2026-12-08: X text-only fallback removed (media failure = error,
+never a text-only post); X weighted-length truncation + domain breaking;
+transient-error retry on media upload and tweet post; images shrunk
+under the 5MB X limit; pick() skips is_photo=False items.
 
 One shared inventory; each channel is a small formatter/publisher:
   bluesky — AT Protocol, app password auth (LIVE)
@@ -14,6 +19,7 @@ Every outcome (published / error) is written back through _store.
 import time
 import argparse
 import base64
+import re
 import io
 import json
 import os
@@ -40,6 +46,8 @@ def pick(state, channel):
     for item in pool:
         if not item.get("caption"):
             continue
+        if item.get("is_photo") is False:
+            continue  # 02_caption judged it a poster / painting / graphic
         ch = (item.get("channels") or {}).get(channel) or {}
         if ch.get("status", "pending") == "pending":
             return item
@@ -70,6 +78,68 @@ def post_text(item):
         lines = [l for l in text.split("\n") if not l.startswith("Source:")]
         text = "\n".join(lines) + "\n" + RESTORED_LABEL
     return text
+
+
+# ------------------------------------------------------- X text safety
+# X counts 280 by weighted length (emoji count as 2) and treats any
+# domain-like string (e.g. "loc.gov") as a link, which would jump the
+# price from $0.015 to $0.20 per post. Both guards run AFTER the
+# RESTORED_LABEL swap, because that swap adds ~41 chars.
+X_MAX_WEIGHTED = 278  # 280 minus a safety margin
+_DOMAIN_RE = re.compile(r"(?<![A-Za-z0-9])"
+                        r"[A-Za-z0-9-]+\.[A-Za-z]{2,}"
+                        r"(?:\.[A-Za-z]{2,})*")
+_URL_RE = re.compile(r"https?://\S+|www\.\S+")
+
+
+def _x_char_weight(ch):
+    """Weight of one char under X's counting: emoji and CJK count as 2,
+    everything else (including punctuation, dashes, zero-width space) 1."""
+    o = ord(ch)
+    if (o >= 0x1F000 or 0x2600 <= o <= 0x27BF
+            or 0xFE00 <= o <= 0xFE0F or o == 0x200D
+            or 0x2E80 <= o <= 0x9FFF or 0xAC00 <= o <= 0xD7A3
+            or 0xF900 <= o <= 0xFAFF or 0xFF00 <= o <= 0xFF60):
+        return 2
+    return 1
+
+
+def _x_weighted_len(text):
+    """X weighted length: emoji and wide chars count as 2, others 1."""
+    return sum(_x_char_weight(ch) for ch in text)
+
+
+def _x_break_domains(text):
+    """Break domain-like strings so X does not see a link.
+    Inserts a zero-width space after the first dot (invisible in the
+    rendered post). Also strips any full http(s) URL outright."""
+    text = _URL_RE.sub("", text)
+    return _DOMAIN_RE.sub(lambda m: m.group(0).replace(".", ".\u200b", 1),
+                          text)
+
+
+def x_format_text(item):
+    """X-safe post text: base caption -> domain breaking -> weighted
+    truncation to <= X_MAX_WEIGHTED. Truncation keeps the RESTORED_LABEL
+    (it is the last line) and cuts from the body instead."""
+    text = _x_break_domains(post_text(item))
+    if _x_weighted_len(text) <= X_MAX_WEIGHTED:
+        return text
+    lines = text.split("\n")
+    label = lines[-1] if lines and lines[-1].startswith("\U0001f3a8") else ""
+    body = "\n".join(lines[:-1]) if label else text
+    # Cut the body to fit, keeping the label intact.
+    budget = X_MAX_WEIGHTED - _x_weighted_len(label) - 2  # label line + ellipsis
+    out = []
+    used = 0
+    for ch in body:
+        w = _x_char_weight(ch)
+        if used + w > budget:
+            break
+        out.append(ch)
+        used += w
+    body = "".join(out).rstrip() + "\u2026"
+    return body + ("\n" + label if label else "")
 
 
 def prepare_image(item):
@@ -145,7 +215,7 @@ def publish_bluesky(item, dry_run):
 # KV sepia-tokens key token/current; client id/secret in GitHub Secrets.
 # Flow: read refresh_token from KV -> refresh for a new access_token ->
 # immediately rotate the new refresh_token back to KV (old -> token/previous,
-# new -> token/current) -> upload media (v1.1) -> post tweet (v2).
+# new -> token/current) -> upload media (v2 per-step) -> post tweet (v2).
 # The refresh_token is single-use: if the KV write fails after a refresh,
 # the new token is lost and the account must be re-authorized manually.
 CF_ACCOUNT_ID = os.environ.get("CF_ACCOUNT_ID", "304dd7f23ee97b5dc12a83dfcbba9776")
@@ -236,21 +306,70 @@ def _v2_media_id(payload):
     return None
 
 
+X_MEDIA_MAX_BYTES = 5 * 1024 * 1024  # X image limit; append chunk cap too
+
+
+def _is_retryable(status):
+    """429 (rate limit) and 5xx are transient; 400/401/403 are not."""
+    return status == 429 or (500 <= status < 600)
+
+
+def _http_call(fn, what, attempts=3):
+    """Call fn() (returns a requests Response); retry transient failures
+    with a short backoff. Returns the response on 2xx, else raises."""
+    last = None
+    for i in range(attempts):
+        r = fn()
+        last = r
+        if r.status_code in (200, 201, 202, 204):
+            return r
+        if not _is_retryable(r.status_code) or i == attempts - 1:
+            raise RuntimeError(f"{what} {r.status_code}: {r.text[:300]}")
+        time.sleep(2 * (i + 1))
+    raise RuntimeError(f"{what} {last.status_code}: {last.text[:300]}")
+
+
+def _fit_image(img_bytes, mime):
+    """Shrink an image under X_MEDIA_MAX_BYTES (re-encode JPEG q85,
+    then downscale by 0.8 steps). Returns (bytes, mime). No-op when
+    already small enough."""
+    if len(img_bytes) <= X_MEDIA_MAX_BYTES:
+        return img_bytes, mime
+    try:
+        im = Image.open(io.BytesIO(img_bytes)).convert("RGB")
+    except Exception:
+        return img_bytes, mime
+    for _ in range(6):
+        buf = io.BytesIO()
+        im.save(buf, format="JPEG", quality=85)
+        data = buf.getvalue()
+        if len(data) <= X_MEDIA_MAX_BYTES:
+            return data, "image/jpeg"
+        w, h = im.size
+        im = im.resize((max(1, int(w * 0.8)), max(1, int(h * 0.8))),
+                       Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, format="JPEG", quality=80)
+    return buf.getvalue(), "image/jpeg"
+
+
 def x_upload_media(access_token, img_bytes, mime):
     """Upload image bytes to X via the v2 chunked media endpoint.
 
     initialize -> append (single chunk, images are < 5MB) -> finalize.
-    Returns the media_id string. Raises RuntimeError with the API's
-    response body on failure so the cause is visible in the log.
+    Transient failures (429/5xx) are retried; permanent ones raise.
+    Returns the media_id string.
     """
+    img_bytes, mime = _fit_image(img_bytes, mime)
     headers = {"Authorization": f"Bearer {access_token}"}
     total = len(img_bytes)
     # 1. initialize
-    r = requests.post(f"{X_UPLOAD_API_V2}/initialize", headers=headers,
-                      json={"media_type": mime, "total_bytes": total,
-                            "media_category": "tweet_image"}, timeout=30)
-    if r.status_code not in (200, 201, 202):
-        raise RuntimeError(f"media INIT {r.status_code}: {r.text[:300]}")
+    r = _http_call(
+        lambda: requests.post(f"{X_UPLOAD_API_V2}/initialize", headers=headers,
+                              json={"media_type": mime, "total_bytes": total,
+                                    "media_category": "tweet_image"},
+                              timeout=30),
+        "media INIT")
     media_id = _v2_media_id(r.json())
     if not media_id:
         raise RuntimeError(f"media INIT: no media id in {r.text[:300]}")
@@ -258,54 +377,53 @@ def x_upload_media(access_token, img_bytes, mime):
     # 2. append (single chunk)
     ext = "jpg" if mime == "image/jpeg" else "png"
     files = {"media": (f"image.{ext}", img_bytes, mime)}
-    r = requests.post(f"{X_UPLOAD_API_V2}/{media_id}/append", headers=headers,
-                      data={"segment_index": 0},
-                      files=files, timeout=60)
-    if r.status_code not in (200, 201, 202, 204):
-        raise RuntimeError(f"media APPEND {r.status_code}: {r.text[:300]}")
+    _http_call(
+        lambda: requests.post(f"{X_UPLOAD_API_V2}/{media_id}/append",
+                              headers=headers, data={"segment_index": 0},
+                              files=files, timeout=60),
+        "media APPEND")
     # 3. finalize
-    r = requests.post(f"{X_UPLOAD_API_V2}/{media_id}/finalize",
-                      headers=headers, timeout=30)
-    if r.status_code not in (200, 201, 202):
-        raise RuntimeError(f"media FINALIZE {r.status_code}: {r.text[:300]}")
+    r = _http_call(
+        lambda: requests.post(f"{X_UPLOAD_API_V2}/{media_id}/finalize",
+                              headers=headers, timeout=30),
+        "media FINALIZE")
     final_id = _v2_media_id(r.json()) or media_id
     return str(final_id)
 
 
 def x_post_tweet(access_token, text, media_id):
-    """Post a tweet with one attached image (or text-only if media_id is None). Returns the tweet id."""
-    payload = {"text": text}
-    if media_id:
-        payload["media"] = {"media_ids": [media_id]}
-    r = requests.post(f"{X_API}/tweets",
-                      headers={"Authorization": f"Bearer {access_token}",
-                               "Content-Type": "application/json"},
-                      json=payload, timeout=30)
-    if r.status_code not in (200, 201):
-        raise RuntimeError(f"tweet post {r.status_code}: {r.text[:300]}")
+    """Post a tweet with one attached image. media_id is required: this
+    is a photo account, a text-only post would cost $0.015 for nothing
+    and mark the item published. Retries transient failures."""
+    if not media_id:
+        raise RuntimeError("refusing text-only post: no media_id")
+    payload = {"text": text, "media": {"media_ids": [media_id]}}
+    r = _http_call(
+        lambda: requests.post(f"{X_API}/tweets",
+                              headers={"Authorization": f"Bearer {access_token}",
+                                       "Content-Type": "application/json"},
+                              json=payload, timeout=30),
+        "tweet post")
     return r.json()["data"]["id"]
 
 
 def publish_x(item, dry_run):
-    text = post_text(item)
+    text = x_format_text(item)
     if dry_run:
         print(f"[x] WOULD POST {item['id']}: {text[:80]}... [image: "
-              f"{'restored' if item.get('restored_url') else 'original'}]")
+              f"{'restored' if item.get('restored_url') else 'original'}]"
+              f" [weighted={_x_weighted_len(text)}]")
         return None
     if not os.environ.get("CF_API_TOKEN"):
         return {"status": "error", "post_id": None, "url": None,
                 "at": now_iso(), "error": "missing CF_API_TOKEN"}
     try:
         access_token, _ = x_refresh_token()
-        media_id = None
-        try:
-            img_bytes, mime, _, _ = prepare_image(item)
-            media_id = x_upload_media(access_token, img_bytes, mime)
-        except Exception as me:
-            # v1.1 media upload may reject OAuth 2.0 Bearer tokens (403).
-            # Fall back to a text-only tweet so X posting still works;
-            # the media failure is recorded in the log for later fixing.
-            print(f"[x] media upload failed, posting text-only: {me}")
+        # No text-only fallback: a photo account must not spend $0.015
+        # on an imageless post, and a failed media upload must leave
+        # the item pending (not published) so it can be retried.
+        img_bytes, mime, _, _ = prepare_image(item)
+        media_id = x_upload_media(access_token, img_bytes, mime)
         tweet_id = x_post_tweet(access_token, text, media_id)
         url = f"https://x.com/{X_HANDLE}/status/{tweet_id}"
         print(f"[x] POSTED {item['id']} -> {url}")
