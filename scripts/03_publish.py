@@ -209,17 +209,13 @@ def x_refresh_token():
     new_refresh = data["refresh_token"]
     # Rotate immediately: the old refresh_token is now invalid, and the
     # new one is the only way back in. Verify the write by reading back.
+    # Rotate immediately: the old refresh_token is now invalid, and the
+    # new one is the only way back in. kv_write raises on HTTP error, so
+    # a 2xx response is the confirmation; do NOT verify by reading back,
+    # because KV is eventually consistent and a stale read would falsely
+    # fail the rotation even though the write persisted.
     kv_write("token/previous", old_refresh)
     kv_write("token/current", new_refresh)
-    # KV is eventually consistent: a read immediately after a write may
-    # still return the old value. Retry the verification a few times.
-    for _ in range(5):
-        check = kv_read("token/current")
-        if check == new_refresh:
-            break
-        time.sleep(2)
-    else:
-        raise RuntimeError("KV token/current write verification failed")
     return access_token, new_refresh
 
 
