@@ -152,7 +152,11 @@ CF_ACCOUNT_ID = os.environ.get("CF_ACCOUNT_ID", "304dd7f23ee97b5dc12a83dfcbba977
 CF_KV_NAMESPACE = "82842a2ac6724108a5dad05a8d78a957"
 CF_API = "https://api.cloudflare.com/client/v4"
 X_API = "https://api.x.com/2"
-X_UPLOAD_API = "https://upload.twitter.com/1.1/media/upload.json"
+# Media upload: v1.1 (upload.twitter.com) is OAuth 1.0a only and returns a
+# bare 403 on OAuth 2.0 Bearer tokens even with media.write scope. The v2
+# endpoint (api.x.com/2/media/upload) accepts OAuth 2.0 user context with
+# media.write scope, using the same INIT / APPEND / FINALIZE chunked flow.
+X_UPLOAD_API_V2 = "https://api.x.com/2/media/upload"
 X_HANDLE = "SepiaStoriesHQ"
 
 
@@ -219,15 +223,52 @@ def x_refresh_token():
     return access_token, new_refresh
 
 
+def _v2_media_id(payload):
+    """Extract a media id from a v2 media/upload response (data.id or legacy)."""
+    if isinstance(payload, dict):
+        data = payload.get("data") or payload
+        return (data.get("id") or data.get("media_id_string")
+                or data.get("media_id"))
+    return None
+
+
 def x_upload_media(access_token, img_bytes, mime):
-    """Upload image bytes to X (v1.1 media upload). Returns media_id string."""
-    files = {"media": ("image.jpg", img_bytes, mime)}
-    r = requests.post(X_UPLOAD_API,
-                      headers={"Authorization": f"Bearer {access_token}"},
+    """Upload image bytes to X via the v2 chunked media endpoint.
+
+    INIT -> APPEND (single chunk, images are < 5MB) -> FINALIZE.
+    Returns the media_id string. Raises RuntimeError with the API's
+    response body on failure so the cause is visible in the log.
+    """
+    headers = {"Authorization": f"Bearer {access_token}"}
+    total = len(img_bytes)
+    # 1. INIT
+    r = requests.post(X_UPLOAD_API_V2, headers=headers,
+                      json={"command": "INIT", "media_type": mime,
+                            "total_bytes": total,
+                            "media_category": "tweet_image"}, timeout=30)
+    if r.status_code not in (200, 201, 202):
+        raise RuntimeError(f"media INIT {r.status_code}: {r.text[:300]}")
+    media_id = _v2_media_id(r.json())
+    if not media_id:
+        raise RuntimeError(f"media INIT: no media id in {r.text[:300]}")
+    media_id = str(media_id)
+    # 2. APPEND (single chunk)
+    ext = "jpg" if mime == "image/jpeg" else "png"
+    files = {"media": (f"image.{ext}", img_bytes, mime)}
+    r = requests.post(X_UPLOAD_API_V2, headers=headers,
+                      data={"command": "APPEND", "media_id": media_id,
+                            "segment_index": 0},
                       files=files, timeout=60)
-    if r.status_code not in (200, 201):
-        raise RuntimeError(f"media upload {r.status_code}: {r.text[:300]}")
-    return r.json()["media_id_string"]
+    if r.status_code not in (200, 201, 202, 204):
+        raise RuntimeError(f"media APPEND {r.status_code}: {r.text[:300]}")
+    # 3. FINALIZE
+    r = requests.post(X_UPLOAD_API_V2, headers=headers,
+                      json={"command": "FINALIZE", "media_id": media_id},
+                      timeout=30)
+    if r.status_code not in (200, 201, 202):
+        raise RuntimeError(f"media FINALIZE {r.status_code}: {r.text[:300]}")
+    final_id = _v2_media_id(r.json()) or media_id
+    return str(final_id)
 
 
 def x_post_tweet(access_token, text, media_id):
