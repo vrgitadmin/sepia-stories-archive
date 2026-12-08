@@ -13,7 +13,7 @@
   "height": 1024,
   "r2_key": "1894/bath-g-v.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/bath-g-v.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "1894: G.V. Bath poses for a studio portrait in rimless pince-nez, a stiff high collar and pale tie, hair parted. His name is handwritten across the top of the glass negative.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white studio portrait of a young man with side-parted, slicked hair, rimless pince-nez glasses, a high white collar, a pale tie, a dark vest and a dark jacket, looking off to the left. A handwritten label reading \"G.V. Bath\" runs across the top of the negative, and the upper-left corner shows damage.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/bath-g-v.webp",
@@ -26,10 +26,10 @@
   "geo_precision": null,
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2130233600327172457",
+      "url": "https://x.com/SepiaStoriesHQ/status/2130233600327172457",
+      "at": "2026-12-08T09:30:43.045638+00:00",
       "error": null
     },
     "bluesky": {
@@ -51,7 +51,7 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-65b5ea662e.jpg",
   "is_photo": true
 }

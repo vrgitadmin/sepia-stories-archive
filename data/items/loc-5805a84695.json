@@ -15,10 +15,10 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1926/murphy-ames.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1926/murphy-ames.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1926/murphy-ames.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1926: Boxy cars line a muddy, rutted street outside Murphy & Ames, a clapboard lumber and millwork office, its name painted again on the warehouse behind.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of a two-story shingled building with a sign reading \"Lumber, Murphy & Ames Inc., Millwork\" on a corner of a muddy, unpaved street. Several 1920s automobiles and a truck are parked along a row of warehouses under utility poles and wires.",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "United States",
   "country_code": "US",
@@ -26,5 +26,14 @@
   "lng": -100.445882,
   "geo_precision": "country",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5805a84695.jpg",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n45jzhoqfs26",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45jzhoqfs26",
+      "at": "2026-12-08T09:30:41.059079+00:00",
+      "error": null
+    }
+  }
 }
