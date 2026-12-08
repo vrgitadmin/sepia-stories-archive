@@ -24,5 +24,6 @@
   "country_code": "US",
   "lat": 41.8907451,
   "lng": -72.5356793,
-  "geo_precision": "city"
+  "geo_precision": "city",
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-740e9eea63.jpg"
 }
