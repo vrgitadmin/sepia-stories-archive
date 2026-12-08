@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T14:20:19.237946+00:00",
+  "generated_at": "2026-12-08T20:28:02.717692+00:00",
   "counts": {
-    "candidates": 24,
-    "captioned": 24,
-    "published": 31
+    "candidates": 22,
+    "captioned": 22,
+    "published": 33
   },
   "items": [
     {
@@ -1488,6 +1488,90 @@
       }
     },
     {
+      "id": "loc-8c92b74f43",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-8c92b74f43.jpg",
+      "is_photo": true,
+      "title": "Church of St. James. Ancient tiles from 1719 A.D. of N.T. [i.e., New Testament] scenes",
+      "year": 1934,
+      "year_end": null,
+      "location": "jerusalem",
+      "city": "Jerusalem",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2019696512/",
+      "r2_url": null,
+      "thumb_url": null,
+      "display_url": null,
+      "caption": "Jerusalem, 1934: In the Armenian Church of St. James, a 1719 tile shows the risen Christ holding a banner above the tomb as halberd-wielding guards stare, one cowering below.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a painted ceramic tile showing the Resurrection: Christ stands holding a banner above a domed building while soldiers with halberds watch and one crouches, framed by Armenian inscriptions. Tiles with large floral and scroll patterns surround the scene.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n46oqgemia25",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n46oqgemia25",
+          "at": "2026-12-08T20:27:45.163125+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-98b4aec2f9",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-98b4aec2f9.jpg",
+      "is_photo": true,
+      "title": "[Group; Champ Clark, right]",
+      "year": 1919,
+      "year_end": null,
+      "location": "washington d.c., washington (d.c.), district of columbia, united states",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016869916/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1919/group-champ-clark-right.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1919/group-champ-clark-right.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1919/group-champ-clark-right.webp",
+      "caption": "Washington, D.C., 1919: Champ Clark, right, in a long overcoat with papers in hand, poses on stone steps beside a young soldier in WWI uniform and a woman holding a fur stole.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of four people standing on the stone steps of a large building with an arched passage: a man in a suit and fedora, a woman in a dark dress holding a fur stole and beaded purse, a young soldier in uniform and cap, and an older man in a long overcoat and hat holding papers.",
+      "status": "published",
+      "channels": {
+        "x": {
+          "status": "published",
+          "post_id": "2130398958392312190",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130398958392312190",
+          "at": "2026-12-08T20:27:47.551060+00:00",
+          "error": null
+        },
+        "bluesky": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      }
+    },
+    {
       "id": "loc-0324e0eade",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0324e0eade.jpg",
       "is_photo": true,
@@ -1837,82 +1921,6 @@
       "alt_text": "Black-and-white, low-angle portrait of a Black man in a dark cap and wool jacket gazing upward against a pale sky, with a pencil tucked into the side of his cap and a small badge on his collar. A utility pole and bare trees appear in the background.",
       "status": "captioned",
       "channels": null
-    },
-    {
-      "id": "loc-8c92b74f43",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-8c92b74f43.jpg",
-      "is_photo": true,
-      "title": "Church of St. James. Ancient tiles from 1719 A.D. of N.T. [i.e., New Testament] scenes",
-      "year": 1934,
-      "year_end": null,
-      "location": "jerusalem",
-      "city": "Jerusalem",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2019696512/",
-      "r2_url": null,
-      "thumb_url": null,
-      "display_url": null,
-      "caption": "Jerusalem, 1934: In the Armenian Church of St. James, a 1719 tile shows the risen Christ holding a banner above the tomb as halberd-wielding guards stare, one cowering below.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a painted ceramic tile showing the Resurrection: Christ stands holding a banner above a domed building while soldiers with halberds watch and one crouches, framed by Armenian inscriptions. Tiles with large floral and scroll patterns surround the scene.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-98b4aec2f9",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-98b4aec2f9.jpg",
-      "is_photo": true,
-      "title": "[Group; Champ Clark, right]",
-      "year": 1919,
-      "year_end": null,
-      "location": "washington d.c., washington (d.c.), district of columbia, united states",
-      "city": "Washington, D.C.",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.8950982,
-      "lng": -77.0363849,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016869916/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1919/group-champ-clark-right.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1919/group-champ-clark-right.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1919/group-champ-clark-right.webp",
-      "caption": "Washington, D.C., 1919: Champ Clark, right, in a long overcoat with papers in hand, poses on stone steps beside a young soldier in WWI uniform and a woman holding a fur stole.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of four people standing on the stone steps of a large building with an arched passage: a man in a suit and fedora, a woman in a dark dress holding a fur stole and beaded purse, a young soldier in uniform and cap, and an older man in a long overcoat and hat holding papers.",
-      "status": "captioned",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      }
     },
     {
       "id": "loc-9c0e27e20e",
