@@ -67,14 +67,37 @@ jobs:
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
         run: python scripts/03_publish.py
 
-      - name: Ledger
+            - name: Ledger
+        if: always()
         run: python scripts/04_ledger.py
 
       - name: Commit state & ledger
+        if: always()
         run: |
           git config user.name "sepia-pipeline"
           git config user.email "pipeline@sepia-stories.local"
-          git add data ledger site/ledger.json
+          # 1. Push the source of truth FIRST (data/items): this carries
+          # the channels.x writeback. If it is lost, the next run would
+          # re-post the same item and charge again.
+          git add data
           git diff --cached --quiet || git commit -m "pipeline: ${{ steps.mode.outputs.mode }} $(date -u +%F-%H%M)"
+          for i in 1 2 3; do
+            if git pull --rebase && git push; then
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          git pull --rebase && git push
+          # 2. Regenerate the derived files (state.json, ledger) from the
+          # merged source, then push them. state.json and ledger are
+          # rewritten every run, so they are the files that used to
+          # conflict on rebase and block the writeback. If this second
+          # push fails, only the mirror is stale; the next run
+          # regenerates it, and no post is duplicated.
+          python scripts/04_ledger.py
+          python -c "import sys; sys.path.insert(0,'scripts'); from _store import load_all, save_all; save_all(load_all())"
+          git add data ledger site/ledger.json
+          git diff --cached --quiet || git commit -m "pipeline: ${{ steps.mode.outputs.mode }} $(date -u +%F-%H%M) ledger"
           git pull --rebase
           git push
