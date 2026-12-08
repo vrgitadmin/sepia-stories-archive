@@ -14,7 +14,7 @@
   "height": 1552,
   "r2_key": "1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "December 19, 1905, Boston: a man in a bowler hat waits on a rutted street as a covered footbridge links Atlantic Avenue's elevated station to State Street, gateway to the new East Boston Tunnel.\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white photo of a curved stone station building with lattice windows, joined by an enclosed footbridge to a steel elevated railway platform where a few people stand. A man in a bowler hat stands on the unpaved street at right, with a blurred horse-drawn wagon and brick buildings behind; handwritten text at the bottom reads 'State St. Station connection with E. Boston Tunnel, Dec. 19, 05.'",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
@@ -34,10 +34,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n44zkcul5y2x",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n44zkcul5y2x",
+      "at": "2026-12-08T04:35:53.263828+00:00",
       "error": null
     },
     "pinterest": {
@@ -52,6 +52,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a1d2485540.jpg"
 }

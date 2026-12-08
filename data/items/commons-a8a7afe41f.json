@@ -27,11 +27,11 @@
   "geo_precision": "city",
   "channels": {
     "x": {
-      "status": "pending",
+      "status": "error",
       "post_id": null,
       "url": null,
-      "at": null,
-      "error": null
+      "at": "2026-12-08T04:35:53.327805+00:00",
+      "error": "401 Client Error: Unauthorized for url: https://api.cloudflare.com/client/v4/accounts/304dd7f23ee97b5dc12a83dfcbba9776/storage/kv/namespaces/82842a2ac6724108a5dad05a8d78a957/values/token%2Fcurrent"
     },
     "bluesky": {
       "status": "pending",

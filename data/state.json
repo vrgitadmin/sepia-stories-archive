@@ -1,63 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T03:32:09.347373+00:00",
+  "updated_at": "2026-12-08T04:35:53.777535+00:00",
   "candidates": [
-    {
-      "id": "commons-a1d2485540",
-      "source": "commons",
-      "title": "Atlantic Avenue station and footbridge to State Street station, December 1905",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Avenue_station_and_footbridge_to_State_Street_station,_December_1905.jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg/1920px-Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 1552,
-      "r2_key": "1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
-      "status": "captioned",
-      "caption": "December 19, 1905, Boston: a man in a bowler hat waits on a rutted street as a covered footbridge links Atlantic Avenue's elevated station to State Street, gateway to the new East Boston Tunnel.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of a curved stone station building with lattice windows, joined by an enclosed footbridge to a steel elevated railway platform where a few people stand. A man in a bowler hat stands on the unpaved street at right, with a blurred horse-drawn wagon and brick buildings behind; handwritten text at the bottom reads 'State St. Station connection with E. Boston Tunnel, Dec. 19, 05.'",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
-      "city": "Boston",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 42.3588336,
-      "lng": -71.0578303,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates"
-    },
     {
       "id": "commons-a8a7afe41f",
       "source": "commons",
@@ -87,11 +31,11 @@
       "geo_precision": "city",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T04:35:53.327805+00:00",
+          "error": "401 Client Error: Unauthorized for url: https://api.cloudflare.com/client/v4/accounts/304dd7f23ee97b5dc12a83dfcbba9776/storage/kv/namespaces/82842a2ac6724108a5dad05a8d78a957/values/token%2Fcurrent"
         },
         "bluesky": {
           "status": "pending",
@@ -112,7 +56,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a8a7afe41f.jpg"
     },
     {
       "id": "commons-af5dcc92a1",
@@ -168,7 +113,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-af5dcc92a1.jpg"
     },
     {
       "id": "commons-cc810d84b2",
@@ -224,7 +170,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-cc810d84b2.jpg"
     },
     {
       "id": "commons-ccb69b5525",
@@ -280,7 +227,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg"
     },
     {
       "id": "commons-e0c1fa4784",
@@ -336,7 +284,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-e0c1fa4784.jpg"
     },
     {
       "id": "loc-0823bbc2b0",
@@ -364,7 +313,8 @@
       "country_code": "US",
       "lat": 40.7127281,
       "lng": -74.0060152,
-      "geo_precision": "city"
+      "geo_precision": "city",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0823bbc2b0.jpg"
     },
     {
       "id": "loc-0b1388c398",
@@ -419,7 +369,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0b1388c398.jpg"
     },
     {
       "id": "loc-191039fab2",
@@ -447,7 +398,8 @@
       "country_code": "US",
       "lat": 44.534084,
       "lng": -73.1846098,
-      "geo_precision": "city"
+      "geo_precision": "city",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-191039fab2.jpg"
     },
     {
       "id": "loc-380735d732",
@@ -502,7 +454,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-380735d732.jpg"
     },
     {
       "id": "loc-3c94cd6c35",
@@ -530,7 +483,8 @@
       "country_code": "",
       "lat": null,
       "lng": null,
-      "geo_precision": null
+      "geo_precision": null,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3c94cd6c35.jpg"
     },
     {
       "id": "loc-3d7741fe11",
@@ -586,7 +540,8 @@
       "country_code": "US",
       "lat": 39.7837304,
       "lng": -100.445882,
-      "geo_precision": "country"
+      "geo_precision": "country",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-3de4679a5d.jpg"
     },
     {
       "id": "loc-4458319a78",
@@ -641,7 +596,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4458319a78.jpg"
     },
     {
       "id": "loc-463681700c",
@@ -696,7 +652,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-463681700c.jpg"
     },
     {
       "id": "loc-4718319b5f",
@@ -751,7 +708,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4718319b5f.jpg"
     },
     {
       "id": "loc-4a714e0ea5",
@@ -806,7 +764,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4a714e0ea5.jpg"
     },
     {
       "id": "loc-5515af5d7e",
@@ -861,7 +820,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5515af5d7e.jpg"
     },
     {
       "id": "loc-55a6fab0b6",
@@ -916,7 +876,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-55a6fab0b6.jpg"
     },
     {
       "id": "loc-5805a84695",
@@ -944,7 +905,8 @@
       "country_code": "US",
       "lat": 39.7837304,
       "lng": -100.445882,
-      "geo_precision": "country"
+      "geo_precision": "country",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5805a84695.jpg"
     },
     {
       "id": "loc-65b5ea662e",
@@ -999,7 +961,8 @@
           "url": null
         }
       },
-      "list": "candidates"
+      "list": "candidates",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-65b5ea662e.jpg"
     },
     {
       "id": "loc-740e9eea63",
@@ -1027,7 +990,8 @@
       "country_code": "US",
       "lat": 41.8907451,
       "lng": -72.5356793,
-      "geo_precision": "city"
+      "geo_precision": "city",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-740e9eea63.jpg"
     },
     {
       "id": "loc-85a6bdb459",
@@ -1852,7 +1816,8 @@
           "url": null
         }
       },
-      "list": "published"
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-6eebede263.jpg"
     },
     {
       "id": "commons-9cc08880d3",
@@ -1908,7 +1873,65 @@
           "url": null
         }
       },
-      "list": "published"
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-9cc08880d3.jpg"
+    },
+    {
+      "id": "commons-a1d2485540",
+      "source": "commons",
+      "title": "Atlantic Avenue station and footbridge to State Street station, December 1905",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Avenue_station_and_footbridge_to_State_Street_station,_December_1905.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg/1920px-Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Atlantic_Avenue_station_and_footbridge_to_State_Street_station%2C_December_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1552,
+      "r2_key": "1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/atlantic-avenue-station-and-footbridge-to-state-.jpg",
+      "status": "published",
+      "caption": "December 19, 1905, Boston: a man in a bowler hat waits on a rutted street as a covered footbridge links Atlantic Avenue's elevated station to State Street, gateway to the new East Boston Tunnel.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photo of a curved stone station building with lattice windows, joined by an enclosed footbridge to a steel elevated railway platform where a few people stand. A man in a bowler hat stands on the unpaved street at right, with a blurred horse-drawn wagon and brick buildings behind; handwritten text at the bottom reads 'State St. Station connection with E. Boston Tunnel, Dec. 19, 05.'",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n44zkcul5y2x",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n44zkcul5y2x",
+          "at": "2026-12-08T04:35:53.263828+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a1d2485540.jpg"
     }
   ]
 }

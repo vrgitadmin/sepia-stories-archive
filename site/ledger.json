@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T03:32:09.387922+00:00",
+  "generated_at": "2026-12-08T04:35:53.938884+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 9
+    "candidates": 28,
+    "captioned": 28,
+    "published": 10
   },
   "items": [
     {
@@ -469,7 +469,7 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/atlantic-avenue-station-and-footbridge-to-state-.webp",
       "caption": "December 19, 1905, Boston: a man in a bowler hat waits on a rutted street as a covered footbridge links Atlantic Avenue's elevated station to State Street, gateway to the new East Boston Tunnel.\nSource: Wikimedia Commons",
       "alt_text": "Black-and-white photo of a curved stone station building with lattice windows, joined by an enclosed footbridge to a steel elevated railway platform where a few people stand. A man in a bowler hat stands on the unpaved street at right, with a blurred horse-drawn wagon and brick buildings behind; handwritten text at the bottom reads 'State St. Station connection with E. Boston Tunnel, Dec. 19, 05.'",
-      "status": "captioned",
+      "status": "published",
       "channels": {
         "x": {
           "status": "pending",
@@ -479,10 +479,10 @@
           "error": null
         },
         "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "3n44zkcul5y2x",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n44zkcul5y2x",
+          "at": "2026-12-08T04:35:53.263828+00:00",
           "error": null
         },
         "pinterest": {
@@ -520,11 +520,11 @@
       "status": "captioned",
       "channels": {
         "x": {
-          "status": "pending",
+          "status": "error",
           "post_id": null,
           "url": null,
-          "at": null,
-          "error": null
+          "at": "2026-12-08T04:35:53.327805+00:00",
+          "error": "401 Client Error: Unauthorized for url: https://api.cloudflare.com/client/v4/accounts/304dd7f23ee97b5dc12a83dfcbba9776/storage/kv/namespaces/82842a2ac6724108a5dad05a8d78a957/values/token%2Fcurrent"
         },
         "bluesky": {
           "status": "pending",
