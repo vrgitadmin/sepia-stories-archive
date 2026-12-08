@@ -56,6 +56,7 @@ jobs:
         run: |
           python scripts/01_fetch.py
           python scripts/02_caption.py
+          python scripts/02b_restore.py
 
       - name: Publish (Bluesky + X live)
         if: steps.mode.outputs.mode == 'publish' || steps.mode.outputs.mode == 'all'
