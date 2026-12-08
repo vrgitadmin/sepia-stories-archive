@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """01_fetch — collect public-domain historical photo candidates.
 
+Hardening 2026-12-08: plural-aware title filter, undated items rejected,
+fetched_at written, dedup covers published, r2_url backfill on each run.
+
 Sources: Library of Congress JSON API + Wikimedia Commons API.
 Hard filters: long edge < 1000px rejected; non-photo title keywords rejected;
 Commons fuzzy dates (circa / between) parsed into year ranges.
@@ -84,8 +87,9 @@ def parse_year_range(text):
 
 
 def title_is_photo(title):
+    # Allow plural forms: "Posters." must match "poster".
     t = (title or "").lower()
-    return not any(re.search(rf"\b{w}\b", t) for w in NON_PHOTO_WORDS)
+    return not any(re.search(rf"\b{w}s?\b", t) for w in NON_PHOTO_WORDS)
 
 
 # ---------- Cloudflare R2 upload via the S3-compatible API (SigV4 PUT).
@@ -196,7 +200,12 @@ def process_candidate(cand, seen_ids):
     """Download image, verify size with PIL, upload to R2, return state entry."""
     if cand["id"] in seen_ids or not title_is_photo(cand["title"]):
         return None
-    if cand.get("year") and cand["year"] > 1950:
+    if not cand.get("year"):
+        # Undated items used to bypass the pre-1950 filter entirely.
+        # "Verified photos with exact years" needs a year; skip them.
+        print(f"  skip {cand['id']}: no year", file=sys.stderr)
+        return None
+    if cand["year"] > 1950:
         print(f"  skip {cand['id']}: not historical (year {cand['year']})",
               file=sys.stderr)
         return None
@@ -248,7 +257,8 @@ def process_candidate(cand, seen_ids):
     entry = dict(cand)
     entry.update({"width": w, "height": h, "r2_key": key, "r2_url": r2_url,
                   "thumb_url": thumb_url, "display_url": display_url,
-                  "status": "candidate", "caption": None, "alt_text": None})
+                  "status": "candidate", "caption": None, "alt_text": None,
+                  "fetched_at": datetime.now(timezone.utc).isoformat()})
     return entry
 
 
@@ -345,9 +355,50 @@ def fetch_commons(want):
     return out
 
 
+def backfill_r2_url(item):
+    """Re-upload a candidate whose first upload failed (r2_url is None).
+    Downloads image_url again, uploads the original + WebP variants with
+    the same key layout as process_candidate, and fills the URLs in place.
+    Returns True on success."""
+    try:
+        raw = http_get(item["image_url"], timeout=20, max_bytes=12_000_000,
+                       deadline_s=40)
+        img = Image.open(io.BytesIO(raw))
+        if max(img.size) > 3000:
+            img.thumbnail((3000, 3000), Image.LANCZOS)
+        year = item.get("year")
+        key = f"{year or 'unknown'}/{slugify(item['title'], item['id'])}.jpg"
+        buf = io.BytesIO()
+        img.convert("RGB").save(buf, "JPEG", quality=90)
+        r2_url = r2_upload(key, buf.getvalue())
+        if not r2_url:
+            return False
+        base = key.rsplit(".", 1)[0]
+        item.update({"width": img.size[0], "height": img.size[1],
+                     "r2_key": key, "r2_url": r2_url,
+                     "thumb_url": r2_upload(f"thumb/{base}.webp",
+                                            make_webp(img, 400, 80),
+                                            "image/webp"),
+                     "display_url": r2_upload(f"disp/{base}.webp",
+                                              make_webp(img, 1024, 82),
+                                              "image/webp")})
+        return True
+    except Exception as e:  # noqa: BLE001
+        print(f"  backfill failed for {item['id']}: {e}", file=sys.stderr)
+        return False
+
+
 def main():
     state = load_all()
-    seen = {c["id"] for c in state["candidates"]}
+    # Backfill first: items whose first upload failed never got a retry.
+    for item in state["candidates"]:
+        if not item.get("r2_url"):
+            if backfill_r2_url(item):
+                print(f"  backfilled r2 for {item['id']}")
+    # Dedup must cover published too: once any channel publishes, mark()
+    # moves the item to published, and a candidates-only set would re-fetch
+    # it as a brand-new item on the next collect.
+    seen = {c["id"] for c in state["candidates"] + state["published"]}
     need = TARGET_TOTAL - len(state["candidates"])
     if need <= 0:
         print(f"Already have {len(state['candidates'])} candidates; nothing to do.")
