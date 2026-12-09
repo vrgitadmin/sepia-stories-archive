@@ -33,10 +33,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n4b77f6mop25",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4b77f6mop25",
+      "at": "2026-12-09T20:27:46.813778+00:00",
       "error": null
     },
     "pinterest": {
