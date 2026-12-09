@@ -13,7 +13,7 @@
   "height": 1024,
   "r2_key": "1861/unidentified-soldiers-of-7th-new-york-state-mili.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1861/unidentified-soldiers-of-7th-new-york-state-mili.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "1861, Fort Federal Hill, Baltimore: 7th New York Militia soldiers pose on a pivot-mounted cannon beside a pyramid of cannonballs, the city's rooftops and steeples spread below.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Sepia photograph of Union soldiers standing on and around a large cannon on a circular pivot platform and a second cannon on a wooden carriage, with a stack of cannonballs in the foreground. Behind the fort's wooden parapet, rows of brick buildings with many chimneys and distant church spires stretch across Baltimore.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1861/unidentified-soldiers-of-7th-new-york-state-mili.webp",
@@ -26,10 +26,10 @@
   "geo_precision": "city",
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2130579071234986115",
+      "url": "https://x.com/SepiaStoriesHQ/status/2130579071234986115",
+      "at": "2026-12-09T08:23:29.725063+00:00",
       "error": null
     },
     "bluesky": {
@@ -51,6 +51,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "is_photo": true
 }

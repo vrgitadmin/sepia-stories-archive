@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-09T02:26:15.078571+00:00",
+  "updated_at": "2026-12-09T08:23:29.739168+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -727,63 +727,6 @@
       "is_photo": true
     },
     {
-      "id": "loc-c6c72d8c04",
-      "source": "loc",
-      "title": "G.A.R. & C.S.A. ? Veterans, Gettysburg, Pa., 1913",
-      "year": 1913,
-      "year_end": null,
-      "location": "united states, gettysburg, pennsylvania",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016851257/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/28200/28209v.jpg#h=737&w=1024",
-      "width": 1024,
-      "height": 737,
-      "r2_key": "1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
-      "status": "captioned",
-      "caption": "Gettysburg, Pennsylvania, 1913: five Civil War veterans stand hats in hand before the reunion tents, two of them clasping hands in the tall grass fifty years after the battle.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of five elderly, mostly bearded men in dark suits standing in tall grass in front of large canvas tents, most holding straw or felt hats. The second and third men from the left are shaking hands.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
-      "city": "Gettysburg",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.8308973,
-      "lng": -77.231012,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c6c72d8c04.jpg",
-      "is_photo": true
-    },
-    {
       "id": "loc-cb26554ffd",
       "source": "loc",
       "title": "H.M.S. Australia",
@@ -901,62 +844,6 @@
       "lat": 38.8950982,
       "lng": -77.0363849,
       "geo_precision": "city",
-      "is_photo": true
-    },
-    {
-      "id": "loc-f8619e3717",
-      "source": "loc",
-      "title": "[Unidentified soldiers of 7th New York State Militia in Union uniforms with two cannons on top of Fort Federal Hill, Baltimore, Maryland]",
-      "year": 1861,
-      "year_end": null,
-      "location": "united states, maryland, baltimore",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2022631312/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/80200/80261v.jpg#h=1024&w=833",
-      "width": 833,
-      "height": 1024,
-      "r2_key": "1861/unidentified-soldiers-of-7th-new-york-state-mili.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1861/unidentified-soldiers-of-7th-new-york-state-mili.jpg",
-      "status": "captioned",
-      "caption": "1861, Fort Federal Hill, Baltimore: 7th New York Militia soldiers pose on a pivot-mounted cannon beside a pyramid of cannonballs, the city's rooftops and steeples spread below.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Sepia photograph of Union soldiers standing on and around a large cannon on a circular pivot platform and a second cannon on a wooden carriage, with a stack of cannonballs in the foreground. Behind the fort's wooden parapet, rows of brick buildings with many chimneys and distant church spires stretch across Baltimore.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1861/unidentified-soldiers-of-7th-new-york-state-mili.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1861/unidentified-soldiers-of-7th-new-york-state-mili.webp",
-      "city": "Baltimore",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.2908816,
-      "lng": -76.610759,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
       "is_photo": true
     },
     {
@@ -2820,6 +2707,119 @@
       },
       "list": "published",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-98b4aec2f9.jpg",
+      "is_photo": true
+    },
+    {
+      "id": "loc-c6c72d8c04",
+      "source": "loc",
+      "title": "G.A.R. & C.S.A. ? Veterans, Gettysburg, Pa., 1913",
+      "year": 1913,
+      "year_end": null,
+      "location": "united states, gettysburg, pennsylvania",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016851257/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/28200/28209v.jpg#h=737&w=1024",
+      "width": 1024,
+      "height": 737,
+      "r2_key": "1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
+      "status": "published",
+      "caption": "Gettysburg, Pennsylvania, 1913: five Civil War veterans stand hats in hand before the reunion tents, two of them clasping hands in the tall grass fifty years after the battle.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of five elderly, mostly bearded men in dark suits standing in tall grass in front of large canvas tents, most holding straw or felt hats. The second and third men from the left are shaking hands.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
+      "city": "Gettysburg",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.8308973,
+      "lng": -77.231012,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n47wq7llzl2b",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n47wq7llzl2b",
+          "at": "2026-12-09T08:23:27.725057+00:00",
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c6c72d8c04.jpg",
+      "is_photo": true
+    },
+    {
+      "id": "loc-f8619e3717",
+      "source": "loc",
+      "title": "[Unidentified soldiers of 7th New York State Militia in Union uniforms with two cannons on top of Fort Federal Hill, Baltimore, Maryland]",
+      "year": 1861,
+      "year_end": null,
+      "location": "united states, maryland, baltimore",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2022631312/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/80200/80261v.jpg#h=1024&w=833",
+      "width": 833,
+      "height": 1024,
+      "r2_key": "1861/unidentified-soldiers-of-7th-new-york-state-mili.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1861/unidentified-soldiers-of-7th-new-york-state-mili.jpg",
+      "status": "published",
+      "caption": "1861, Fort Federal Hill, Baltimore: 7th New York Militia soldiers pose on a pivot-mounted cannon beside a pyramid of cannonballs, the city's rooftops and steeples spread below.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Sepia photograph of Union soldiers standing on and around a large cannon on a circular pivot platform and a second cannon on a wooden carriage, with a stack of cannonballs in the foreground. Behind the fort's wooden parapet, rows of brick buildings with many chimneys and distant church spires stretch across Baltimore.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1861/unidentified-soldiers-of-7th-new-york-state-mili.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1861/unidentified-soldiers-of-7th-new-york-state-mili.webp",
+      "city": "Baltimore",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.2908816,
+      "lng": -76.610759,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "published",
+          "post_id": "2130579071234986115",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130579071234986115",
+          "at": "2026-12-09T08:23:29.725063+00:00",
+          "error": null
+        },
+        "bluesky": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
       "is_photo": true
     }
   ]

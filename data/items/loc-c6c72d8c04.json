@@ -13,7 +13,7 @@
   "height": 737,
   "r2_key": "1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Gettysburg, Pennsylvania, 1913: five Civil War veterans stand hats in hand before the reunion tents, two of them clasping hands in the tall grass fifty years after the battle.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of five elderly, mostly bearded men in dark suits standing in tall grass in front of large canvas tents, most holding straw or felt hats. The second and third men from the left are shaking hands.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1913/g-a-r-c-s-a-veterans-gettysburg-pa-1913.webp",
@@ -33,10 +33,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n47wq7llzl2b",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n47wq7llzl2b",
+      "at": "2026-12-09T08:23:27.725057+00:00",
       "error": null
     },
     "pinterest": {
@@ -51,7 +51,7 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c6c72d8c04.jpg",
   "is_photo": true
 }
