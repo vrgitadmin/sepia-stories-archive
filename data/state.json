@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-09T08:23:45.107278+00:00",
+  "updated_at": "2026-12-09T14:20:02.410733+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -847,62 +847,6 @@
       "is_photo": true
     },
     {
-      "id": "loc-fed4c23910",
-      "source": "loc",
-      "title": "El Paso Lode, Adjacent to Highway 67, .5 mile east of Cripple Creek, Cripple Creek, Teller County, CO",
-      "year": null,
-      "year_end": null,
-      "location": "colorado, cripple creek, teller county",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/co0925/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/co/co0900/co0925/photos/365716pv.jpg#h=822&w=1024",
-      "width": 1024,
-      "height": 822,
-      "r2_key": "unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.jpg",
-      "status": "captioned",
-      "caption": "Undated view of the El Paso Lode, half a mile east of Cripple Creek, Teller County, Colorado. A headframe rises above pale waste-rock dumps beside a wooden mine building.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a grassy meadow in the foreground and, beyond it, a sloping hillside dotted with pine trees, where a small wooden mine building, a tall headframe, a utility pole, and light-colored piles of mine waste rock sit. The print has a black border with the label HAER No. CO-92-1 along the right edge.",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.webp",
-      "city": "Cripple Creek",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.7466555,
-      "lng": -105.1783149,
-      "geo_precision": "city",
-      "channels": {
-        "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "pinterest": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
-          "error": null
-        },
-        "site": {
-          "status": "listed",
-          "url": null
-        }
-      },
-      "list": "candidates",
-      "is_photo": true
-    },
-    {
       "id": "loc-ff26f2eded",
       "source": "loc",
       "title": "Theatrical performance at Dongan Hall",
@@ -1026,10 +970,10 @@
       "geo_precision": "city",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2130668798122324361",
+          "url": "https://x.com/SepiaStoriesHQ/status/2130668798122324361",
+          "at": "2026-12-09T14:20:02.384673+00:00",
           "error": null
         },
         "bluesky": {
@@ -2805,6 +2749,62 @@
           "post_id": null,
           "url": null,
           "at": null,
+          "error": null
+        },
+        "pinterest": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "site": {
+          "status": "listed",
+          "url": null
+        }
+      },
+      "list": "published",
+      "is_photo": true
+    },
+    {
+      "id": "loc-fed4c23910",
+      "source": "loc",
+      "title": "El Paso Lode, Adjacent to Highway 67, .5 mile east of Cripple Creek, Cripple Creek, Teller County, CO",
+      "year": null,
+      "year_end": null,
+      "location": "colorado, cripple creek, teller county",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/co0925/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/co/co0900/co0925/photos/365716pv.jpg#h=822&w=1024",
+      "width": 1024,
+      "height": 822,
+      "r2_key": "unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.jpg",
+      "status": "published",
+      "caption": "Undated view of the El Paso Lode, half a mile east of Cripple Creek, Teller County, Colorado. A headframe rises above pale waste-rock dumps beside a wooden mine building.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a grassy meadow in the foreground and, beyond it, a sloping hillside dotted with pine trees, where a small wooden mine building, a tall headframe, a utility pole, and light-colored piles of mine waste rock sit. The print has a black border with the label HAER No. CO-92-1 along the right edge.",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.webp",
+      "city": "Cripple Creek",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.7466555,
+      "lng": -105.1783149,
+      "geo_precision": "city",
+      "channels": {
+        "x": {
+          "status": "pending",
+          "post_id": null,
+          "url": null,
+          "at": null,
+          "error": null
+        },
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4aknqkc4i2l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4aknqkc4i2l",
+          "at": "2026-12-09T14:19:59.777941+00:00",
           "error": null
         },
         "pinterest": {

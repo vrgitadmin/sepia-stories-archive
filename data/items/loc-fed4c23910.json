@@ -13,7 +13,7 @@
   "height": 822,
   "r2_key": "unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.jpg",
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.jpg",
-  "status": "captioned",
+  "status": "published",
   "caption": "Undated view of the El Paso Lode, half a mile east of Cripple Creek, Teller County, Colorado. A headframe rises above pale waste-rock dumps beside a wooden mine building.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a grassy meadow in the foreground and, beyond it, a sloping hillside dotted with pine trees, where a small wooden mine building, a tall headframe, a utility pole, and light-colored piles of mine waste rock sit. The print has a black border with the label HAER No. CO-92-1 along the right edge.",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/unknown/el-paso-lode-adjacent-to-highway-67-5-mile-east-.webp",
@@ -33,10 +33,10 @@
       "error": null
     },
     "bluesky": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "3n4aknqkc4i2l",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4aknqkc4i2l",
+      "at": "2026-12-09T14:19:59.777941+00:00",
       "error": null
     },
     "pinterest": {
@@ -51,6 +51,6 @@
       "url": null
     }
   },
-  "list": "candidates",
+  "list": "published",
   "is_photo": true
 }
