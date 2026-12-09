@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T20:28:02.762917+00:00",
+  "updated_at": "2026-12-09T02:25:59.825429+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -93,6 +93,67 @@
       "lng": null,
       "geo_precision": null,
       "is_photo": false
+    },
+    {
+      "id": "loc-10029fd599",
+      "source": "loc",
+      "title": "Julia Arthur",
+      "year": 1899,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2014635818/",
+      "image_url": "https://tile.loc.gov/storage-services/master/pnp/var/1400/1446/1446r.jpg#h=1024&w=691",
+      "width": 691,
+      "height": 1024,
+      "r2_key": "1899/julia-arthur.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1899/julia-arthur.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1899/julia-arthur.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1899/julia-arthur.webp",
+      "status": "captioned",
+      "caption": "1899: Actress Julia Arthur looks into the distance in profile, a jeweled band in her dark curls, framed by a gilded medallion on this crimson theatrical poster.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A color lithograph poster with a red background showing a circular portrait of a dark-haired woman in profile wearing a beaded headband and a pale draped garment, surrounded by ornate gold scrollwork. The name \"Julia Arthur\" is written in white script below.",
+      "fetched_at": "2026-12-09T02:18:37.383832+00:00",
+      "list": "candidates",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": false
+    },
+    {
+      "id": "loc-13ebf30b22",
+      "source": "loc",
+      "title": "Church of Nativity interior",
+      "year": 1898,
+      "year_end": null,
+      "location": "west bank, bethlehem",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2019697711/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/matpc/06200/06295v.jpg#h=1024&w=747",
+      "width": 747,
+      "height": 1024,
+      "r2_key": "1898/church-of-nativity-interior.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1898/church-of-nativity-interior.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1898/church-of-nativity-interior.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1898/church-of-nativity-interior.webp",
+      "status": "captioned",
+      "caption": "Bethlehem, 1898: Inside the Church of the Nativity, shrouded chandeliers hang like giant teardrops as robed clergy keep watch and one sweeps the sunlit stone floor.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white interior view of the Church of the Nativity, with large cloth-covered chandeliers and oil lamps hanging on chains above a raised stone platform. Several clergymen in dark robes and tall hats stand on the platform as sunlight streams through the windows onto the floor.",
+      "fetched_at": "2026-12-09T02:18:38.490478+00:00",
+      "list": "candidates",
+      "city": "Bethlehem",
+      "country": "Palestine",
+      "country_code": "PS",
+      "lat": 31.7036514,
+      "lng": 35.1859981,
+      "geo_precision": "city",
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-13ebf30b22.jpg"
     },
     {
       "id": "loc-1c962d4a11",
@@ -188,6 +249,37 @@
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg"
     },
     {
+      "id": "loc-39384f6b7d",
+      "source": "loc",
+      "title": "Organ, Old North Church [i.e. Christ Church], Boston, Mass.",
+      "year": 1910,
+      "year_end": null,
+      "location": "united states, massachusetts, boston",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016815619/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23900/4a23985v.jpg#h=1024&w=814",
+      "width": 814,
+      "height": 1024,
+      "r2_key": "1910/organ-old-north-church-i-e-christ-church-boston-.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1910/organ-old-north-church-i-e-christ-church-boston-.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
+      "status": "captioned",
+      "caption": "Boston, 1910: Carved wooden angels raise their trumpets beside the organ console in the gallery of Old North Church (Christ Church), keeping silent watch over the pipes.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a church gallery with a tall wooden organ case and rows of silver pipes above a two-manual console. Carved angel statues stand on pillars along a curtained balcony rail.",
+      "fetched_at": "2026-12-09T02:18:36.336438+00:00",
+      "list": "candidates",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city",
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-39384f6b7d.jpg"
+    },
+    {
       "id": "loc-40e89db4ff",
       "source": "loc",
       "title": "Alexander Hamilton",
@@ -245,7 +337,8 @@
       "lat": 13.4721533,
       "lng": 144.7165731,
       "geo_precision": "city",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4810596d7a.jpg"
     },
     {
       "id": "loc-4a714e0ea5",
@@ -332,7 +425,39 @@
       "lat": 39.7837304,
       "lng": -100.445882,
       "geo_precision": "country",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4d35b7ac9e.jpg"
+    },
+    {
+      "id": "loc-5095f59f55",
+      "source": "loc",
+      "title": "Wash. D.C. Put on pressure. Sen. Lynn J. Frazier (R. of N.D.) and Sen. Hugo L. Black (D. of Ala.) Chr. of the newly appointed Senate Lobby Investigation Com. which opened the doors Friday for utility hearings. This picture taken Friday during the hearing. 7/12/35",
+      "year": 1935,
+      "year_end": null,
+      "location": "united states, washington d.c., district of columbia, washington (d.c.)",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016881230/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/39000/39073v.jpg#h=793&w=1024",
+      "width": 1024,
+      "height": 793,
+      "r2_key": "1935/wash-d-c-put-on-pressure-sen-lynn-j-frazier-r-of.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/wash-d-c-put-on-pressure-sen-lynn-j-frazier-r-of.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/wash-d-c-put-on-pressure-sen-lynn-j-frazier-r-of.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/wash-d-c-put-on-pressure-sen-lynn-j-frazier-r-of.webp",
+      "status": "captioned",
+      "caption": "Washington, D.C., July 1935: Senators lean on their hands at the curved hearing table as the Senate Lobby Investigation Committee opens its utility hearings.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of several men in suits seated along a curved dark wooden table scattered with papers and glass ashtrays; two of them rest their heads on their hands. The negative shows crackled, damaged emulsion across the image.",
+      "fetched_at": "2026-12-09T02:18:39.985829+00:00",
+      "list": "candidates",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-5095f59f55.jpg"
     },
     {
       "id": "loc-5c5be6b5ce",
@@ -425,6 +550,66 @@
       "is_photo": true
     },
     {
+      "id": "loc-9206021ad7",
+      "source": "loc",
+      "title": "Stone, Mrs. M.F.",
+      "year": 1894,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016695575/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/bellcm/08100/08136v.jpg#h=1024&w=742",
+      "width": 742,
+      "height": 1024,
+      "r2_key": "1894/stone-mrs-m-f.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/stone-mrs-m-f.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/stone-mrs-m-f.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/stone-mrs-m-f.webp",
+      "status": "captioned",
+      "caption": "1894: Mrs. M.F. Stone sits with a beaming, bare baby on her lap, her hand steadying the child as it grins at the camera, her dark dress set off by a crisp white collar.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white portrait of a woman with center-parted hair, a dark dress and a white collar, holding a smiling, unclothed baby seated on a white blanket on her lap. The image sits inside a rounded frame and is marked with many dark spots and scratches.",
+      "fetched_at": "2026-12-09T02:18:41.450616+00:00",
+      "list": "candidates",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true
+    },
+    {
+      "id": "loc-93a035cf11",
+      "source": "loc",
+      "title": "[Department of Labor. A group of applicants for naturalization]",
+      "year": 1912,
+      "year_end": null,
+      "location": "united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/94507483/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c11000/3c11300/3c11344v.jpg#h=806&w=1024",
+      "width": 1024,
+      "height": 806,
+      "r2_key": "1912/department-of-labor-a-group-of-applicants-for-na.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1912/department-of-labor-a-group-of-applicants-for-na.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1912/department-of-labor-a-group-of-applicants-for-na.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1912/department-of-labor-a-group-of-applicants-for-na.webp",
+      "status": "captioned",
+      "caption": "United States, 1912: Applicants for U.S. citizenship gather on brick steps, a few in military uniform, two women in hats seated among the men in the front row.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white group portrait of about two dozen naturalization applicants, mostly men in suits and several in military uniforms, posed in tiered rows beside a brick wall, with two women in hats seated in the front row. A house with a porch is visible in the background.",
+      "fetched_at": "2026-12-09T02:18:35.188712+00:00",
+      "list": "candidates",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "is_photo": true
+    },
+    {
       "id": "loc-9c0e27e20e",
       "source": "loc",
       "title": "[Dan Casey, Philadelphia Quakers, baseball card portrait]",
@@ -508,6 +693,36 @@
       "country_code": "US",
       "lat": 40.6102386,
       "lng": -80.267726,
+      "geo_precision": "city",
+      "is_photo": true
+    },
+    {
+      "id": "loc-c34db8bb8d",
+      "source": "loc",
+      "title": "Old textile mills in Woonsocket, Rhode Island",
+      "year": 1940,
+      "year_end": null,
+      "location": "woonsocket, united states, rhode island, providence county",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017793047/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c04000/8c04100/8c04138v.jpg#h=776&w=1024",
+      "width": 1024,
+      "height": 776,
+      "r2_key": "1940/old-textile-mills-in-woonsocket-rhode-island.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/old-textile-mills-in-woonsocket-rhode-island.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/old-textile-mills-in-woonsocket-rhode-island.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/old-textile-mills-in-woonsocket-rhode-island.webp",
+      "status": "captioned",
+      "caption": "Woonsocket, Rhode Island, 1940: a railroad bridge on stone piers crosses the river as old mills, square towers and a tall smokestack line the far bank, a wisp of steam rising.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a steel railroad bridge on stone piers spanning a calm river, with rocky banks in the foreground. Multi-story textile mill buildings with square towers, a water tank, and a tall smokestack stand behind it under a pale sky.",
+      "fetched_at": "2026-12-09T02:18:33.837891+00:00",
+      "list": "candidates",
+      "city": "Woonsocket",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.0028761,
+      "lng": -71.5147839,
       "geo_precision": "city",
       "is_photo": true
     },
@@ -596,6 +811,36 @@
       "lat": null,
       "lng": null,
       "geo_precision": null,
+      "is_photo": true
+    },
+    {
+      "id": "loc-d13ef30326",
+      "source": "loc",
+      "title": "Bolivia Conference Committee",
+      "year": 1920,
+      "year_end": null,
+      "location": "united states, washington d.c., district of columbia, washington (d.c.)",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016870865/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/14100/14170v.jpg#h=814&w=1024",
+      "width": 1024,
+      "height": 814,
+      "r2_key": "1920/bolivia-conference-committee.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1920/bolivia-conference-committee.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1920/bolivia-conference-committee.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1920/bolivia-conference-committee.webp",
+      "status": "captioned",
+      "caption": "Washington, D.C., 1920: the Bolivia Conference Committee poses in an office whose glass door reads 'Bureau of Ordnance 3245' in reverse. A wall fan hangs behind them.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of fifteen men in suits, six seated in front and nine standing behind, in an office with a wall-mounted fan, a map, and a glass door lettered 'Bureau of Ordnance.' The right edge of the image shows damage to the original plate.",
+      "fetched_at": "2026-12-09T02:18:42.691418+00:00",
+      "list": "candidates",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
       "is_photo": true
     },
     {
@@ -862,7 +1107,8 @@
           "url": null
         }
       },
-      "list": "published"
+      "list": "published",
+      "is_photo": false
     },
     {
       "id": "commons-1ca94124c3",
@@ -919,7 +1165,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-1ca94124c3.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-1ca94124c3.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-2f1a6b8915",
@@ -976,7 +1223,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-2f1a6b8915.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-2f1a6b8915.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-52b4fcb40f",
@@ -1033,7 +1281,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-52b4fcb40f.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-52b4fcb40f.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-62ee46dfbc",
@@ -1089,7 +1338,8 @@
           "url": null
         }
       },
-      "list": "published"
+      "list": "published",
+      "is_photo": true
     },
     {
       "id": "commons-631b4d3431",
@@ -1139,7 +1389,8 @@
           "url": null
         }
       },
-      "list": "published"
+      "list": "published",
+      "is_photo": true
     },
     {
       "id": "commons-6c6ada7430",
@@ -1209,7 +1460,8 @@
           "url": "https://x.com/SepiaStoriesHQ/status/2129250269494182031",
           "at": "2026-12-05T16:23:00Z"
         }
-      ]
+      ],
+      "is_photo": true
     },
     {
       "id": "commons-6eebede263",
@@ -1266,7 +1518,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-6eebede263.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-6eebede263.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-9cc08880d3",
@@ -1323,7 +1576,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-9cc08880d3.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-9cc08880d3.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-a1d2485540",
@@ -1380,7 +1634,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a1d2485540.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a1d2485540.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-a8a7afe41f",
@@ -1437,7 +1692,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a8a7afe41f.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-a8a7afe41f.jpg",
+      "is_photo": false
     },
     {
       "id": "commons-af5dcc92a1",
@@ -1494,7 +1750,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-af5dcc92a1.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-af5dcc92a1.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-cc810d84b2",
@@ -1551,7 +1808,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-cc810d84b2.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-cc810d84b2.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-ccb69b5525",
@@ -1608,7 +1866,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg",
+      "is_photo": true
     },
     {
       "id": "commons-e0c1fa4784",
@@ -1665,7 +1924,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-e0c1fa4784.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-e0c1fa4784.jpg",
+      "is_photo": true
     },
     {
       "id": "loc-0823bbc2b0",
@@ -1710,7 +1970,8 @@
           "at": "2026-12-08T06:07:23.486402+00:00",
           "error": null
         }
-      }
+      },
+      "is_photo": true
     },
     {
       "id": "loc-0b1388c398",
@@ -1766,7 +2027,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0b1388c398.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0b1388c398.jpg",
+      "is_photo": true
     },
     {
       "id": "loc-191039fab2",
@@ -1811,7 +2073,8 @@
           "at": "2026-12-08T06:15:37.527577+00:00",
           "error": null
         }
-      }
+      },
+      "is_photo": true
     },
     {
       "id": "loc-380735d732",
@@ -1867,7 +2130,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-380735d732.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-380735d732.jpg",
+      "is_photo": true
     },
     {
       "id": "loc-3c94cd6c35",
@@ -1905,7 +2169,8 @@
           "at": "2026-12-08T06:25:20.398688+00:00",
           "error": null
         }
-      }
+      },
+      "is_photo": true
     },
     {
       "id": "loc-3d7741fe11",
@@ -1942,7 +2207,8 @@
           "at": "2026-12-08T06:25:21.621579+00:00",
           "error": null
         }
-      }
+      },
+      "is_photo": true
     },
     {
       "id": "loc-3de4679a5d",
@@ -1980,7 +2246,8 @@
           "at": "2026-12-08T06:27:53.822971+00:00",
           "error": null
         }
-      }
+      },
+      "is_photo": true
     },
     {
       "id": "loc-4458319a78",
@@ -2036,7 +2303,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4458319a78.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4458319a78.jpg",
+      "is_photo": false
     },
     {
       "id": "loc-463681700c",
@@ -2092,7 +2360,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-463681700c.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-463681700c.jpg",
+      "is_photo": true
     },
     {
       "id": "loc-4718319b5f",
@@ -2148,7 +2417,8 @@
         }
       },
       "list": "published",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4718319b5f.jpg"
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4718319b5f.jpg",
+      "is_photo": true
     },
     {
       "id": "loc-5515af5d7e",

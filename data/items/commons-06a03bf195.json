@@ -58,5 +58,6 @@
       "url": null
     }
   },
-  "list": "published"
+  "list": "published",
+  "is_photo": false
 }
