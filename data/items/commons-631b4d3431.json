@@ -21,10 +21,10 @@
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/tcitp-d085-street-scene-in-tientsin.webp",
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2131123736472404044",
+      "url": "https://x.com/SepiaStoriesHQ/status/2131123736472404044",
+      "at": "2026-12-10T20:27:48.214662+00:00",
       "error": null
     },
     "bluesky": {
