@@ -26,5 +26,6 @@
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9206021ad7.jpg"
 }

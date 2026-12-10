@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-09T20:28:04.218278+00:00",
+  "updated_at": "2026-12-10T02:19:45.728148+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -185,6 +185,37 @@
       "geo_precision": "city",
       "is_photo": true,
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-1c962d4a11.jpg"
+    },
+    {
+      "id": "loc-2865f62ebf",
+      "source": "loc",
+      "title": "St. Regis Hotel: Royal Suite",
+      "year": 1900,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2014681369/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/ggbain/01300/01374v.jpg#h=804&w=1024",
+      "width": 1024,
+      "height": 804,
+      "r2_key": "1900/st-regis-hotel-royal-suite.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/st-regis-hotel-royal-suite.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/st-regis-hotel-royal-suite.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/st-regis-hotel-royal-suite.webp",
+      "status": "captioned",
+      "caption": "New York, c. 1900: the St. Regis Hotel's Royal Suite, where tapestry-covered settees and chairs surround a carved marble-topped table and an ornate piano stands by the window.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a lavish hotel sitting room with paneled, brocade-covered walls, a crystal chandelier, upholstered Louis XVI-style sofa and armchairs, a carved marble-topped table with a vase, a fireplace with mirror and candelabra, and a decorated upright piano near curtained windows.",
+      "fetched_at": "2026-12-10T02:17:37.762018+00:00",
+      "list": "candidates",
+      "city": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2865f62ebf.jpg"
     },
     {
       "id": "loc-2a4247fa03",
@@ -517,7 +548,8 @@
       "lat": null,
       "lng": null,
       "geo_precision": null,
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-60c2ca19ab.jpg"
     },
     {
       "id": "loc-6d18309dff",
@@ -547,7 +579,8 @@
       "lat": 38.8950982,
       "lng": -77.0363849,
       "geo_precision": "city",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-6d18309dff.jpg"
     },
     {
       "id": "loc-9206021ad7",
@@ -577,7 +610,8 @@
       "lat": null,
       "lng": null,
       "geo_precision": null,
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9206021ad7.jpg"
     },
     {
       "id": "loc-93a035cf11",
@@ -607,7 +641,8 @@
       "lat": 39.7837304,
       "lng": -100.445882,
       "geo_precision": "country",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-93a035cf11.jpg"
     },
     {
       "id": "loc-9c0e27e20e",
@@ -664,6 +699,36 @@
       },
       "list": "candidates",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9c0e27e20e.jpg",
+      "is_photo": false
+    },
+    {
+      "id": "loc-a7ac544ab3",
+      "source": "loc",
+      "title": "[Trademark registration by E. Faber for Crescent Rubber. brand Rubber-Eraser]",
+      "year": 1875,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2020747239/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/trmk/1t00000/1t03000/1t03100/1t03133v.jpg#h=1024&w=698",
+      "width": 698,
+      "height": 1024,
+      "r2_key": "1875/trademark-registration-by-e-faber-for-crescent-r.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1875/trademark-registration-by-e-faber-for-crescent-r.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1875/trademark-registration-by-e-faber-for-crescent-r.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1875/trademark-registration-by-e-faber-for-crescent-r.webp",
+      "status": "captioned",
+      "caption": "1875: Eberhard Faber registered trademark No. 3,133 for the Crescent Rubber eraser, a half-moon label reading \"A.W. FABER.\" Clerks filed it under Stationery Miscellany.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A trademark registration sheet headed \"Trade-Mark, E. Faber, Rubber-Eraser, No. 3,133, Registered Nov. 16, 1875,\" with a half-circle label reading \"Crescent Rubber\" and \"A.W. Faber\" in the center. Handwritten witness and applicant signatures, purple \"Stationery Miscellany\" stamps, and pencil notes appear around the edges.",
+      "fetched_at": "2026-12-10T02:17:38.951014+00:00",
+      "list": "candidates",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
       "is_photo": false
     },
     {
@@ -724,6 +789,36 @@
       "lat": 42.0028761,
       "lng": -71.5147839,
       "geo_precision": "city",
+      "is_photo": true
+    },
+    {
+      "id": "loc-c3a84609ac",
+      "source": "loc",
+      "title": "Seed potatoes in a storage bin at the Woodman Potato Company. Eleven miles north of Caribou, Maine",
+      "year": 1940,
+      "year_end": null,
+      "location": "aroostook county, united states, caribou, maine",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017792121/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c03000/8c03400/8c03402v.jpg#h=786&w=1024",
+      "width": 1024,
+      "height": 786,
+      "r2_key": "1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.webp",
+      "status": "captioned",
+      "caption": "1940, Aroostook County, Maine: seed potatoes heaped wall to wall in a Woodman Potato Company bin, 11 miles north of Caribou, waiting out winter for spring planting.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a large storage bin filled with thousands of seed potatoes piled across the floor, with wooden plank walls and posts in the upper right corner.",
+      "fetched_at": "2026-12-10T02:17:36.525394+00:00",
+      "list": "candidates",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
       "is_photo": true
     },
     {
