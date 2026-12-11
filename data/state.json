@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T20:28:03.395856+00:00",
+  "updated_at": "2026-12-11T02:18:49.288457+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -759,7 +759,8 @@
       "lat": 40.6102386,
       "lng": -80.267726,
       "geo_precision": "city",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-aed238eceb.jpg"
     },
     {
       "id": "loc-c34db8bb8d",
@@ -789,7 +790,8 @@
       "lat": 42.0028761,
       "lng": -71.5147839,
       "geo_precision": "city",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c34db8bb8d.jpg"
     },
     {
       "id": "loc-c3a84609ac",
@@ -819,7 +821,8 @@
       "lat": 39.7837304,
       "lng": -100.445882,
       "geo_precision": "country",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c3a84609ac.jpg"
     },
     {
       "id": "loc-cb26554ffd",
@@ -849,7 +852,8 @@
       "lat": null,
       "lng": null,
       "geo_precision": null,
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-cb26554ffd.jpg"
     },
     {
       "id": "loc-d13ef30326",
@@ -879,7 +883,8 @@
       "lat": 38.8950982,
       "lng": -77.0363849,
       "geo_precision": "city",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-d13ef30326.jpg"
     },
     {
       "id": "loc-de30781336",

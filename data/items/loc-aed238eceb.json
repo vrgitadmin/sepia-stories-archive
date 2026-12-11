@@ -26,5 +26,6 @@
   "lat": 40.6102386,
   "lng": -80.267726,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-aed238eceb.jpg"
 }
