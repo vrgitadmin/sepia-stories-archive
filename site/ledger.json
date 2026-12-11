@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:20:21.171050+00:00",
+  "generated_at": "2026-12-11T20:28:03.151562+00:00",
   "counts": {
     "candidates": 30,
     "captioned": 30,
@@ -502,10 +502,10 @@
       "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2131486123927162904",
+          "url": "https://x.com/SepiaStoriesHQ/status/2131486123927162904",
+          "at": "2026-12-11T20:27:47.977408+00:00",
           "error": null
         },
         "bluesky": {
@@ -1559,10 +1559,10 @@
           "error": null
         },
         "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "3n4ga56u6jk2z",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4ga56u6jk2z",
+          "at": "2026-12-11T20:27:45.369195+00:00",
           "error": null
         },
         "pinterest": {
