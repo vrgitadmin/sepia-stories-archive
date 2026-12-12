@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/mr-addison-southard-10-7-22.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/mr-addison-southard-10-7-22.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/mr-addison-southard-10-7-22.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "October 7, 1922: Addison Southard sits for a formal portrait in a textured suit, high white collar and boldly striped bow tie, a framed picture hanging softly blurred behind him.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white head-and-shoulders portrait of a middle-aged man with short, neatly combed dark hair, wearing a suit jacket, white shirt, and striped bow tie. He looks toward the camera in front of a softly blurred indoor wall with a framed picture.",
   "fetched_at": "2026-12-08T07:00:26.844404+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
@@ -27,5 +27,14 @@
   "lng": null,
   "geo_precision": null,
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4i42jwhv52l",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4i42jwhv52l",
+      "at": "2026-12-12T14:20:00.823737+00:00",
+      "error": null
+    }
+  }
 }

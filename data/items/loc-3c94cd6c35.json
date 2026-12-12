@@ -33,6 +33,13 @@
       "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n457nzvyj32o",
       "at": "2026-12-08T06:25:20.398688+00:00",
       "error": null
+    },
+    "x": {
+      "status": "published",
+      "post_id": "2131755966274179439",
+      "url": "https://x.com/SepiaStoriesHQ/status/2131755966274179439",
+      "at": "2026-12-12T14:20:03.473628+00:00",
+      "error": null
     }
   },
   "is_photo": true
