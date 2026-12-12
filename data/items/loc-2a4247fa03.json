@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1934/shell-oil-tanks-near-haifa-showing-bridge-across.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1934/shell-oil-tanks-near-haifa-showing-bridge-across.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1934/shell-oil-tanks-near-haifa-showing-bridge-across.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Haifa, 1934: framed by two gnarled olive trees, the white tanks of the Shell oil depot gleam on the plain below, while an arched bridge spans the railroad.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white view from a hillside between two olive trees, looking down on a plain with large cylindrical oil storage tanks, scattered buildings, and an arched bridge crossing railroad tracks, with the sea faintly visible in the distance.",
   "fetched_at": "2026-12-08T07:00:27.964154+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Haifa",
   "country": "Israel",
   "country_code": "IL",
@@ -27,5 +27,14 @@
   "lng": 34.9983856,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2a4247fa03.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2a4247fa03.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4iqm4axyk2l",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4iqm4axyk2l",
+      "at": "2026-12-12T20:27:45.274453+00:00",
+      "error": null
+    }
+  }
 }
