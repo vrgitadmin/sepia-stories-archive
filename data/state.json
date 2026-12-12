@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T02:31:42.765354+00:00",
+  "updated_at": "2026-12-12T08:23:38.176848+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -1655,10 +1655,10 @@
       "geo_precision": "city",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2131666269904756951",
+          "url": "https://x.com/SepiaStoriesHQ/status/2131666269904756951",
+          "at": "2026-12-12T08:23:38.171960+00:00",
           "error": null
         },
         "bluesky": {
@@ -2852,10 +2852,10 @@
           "error": null
         },
         "bluesky": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "3n4hi57ufj225",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4hi57ufj225",
+          "at": "2026-12-12T08:23:35.935152+00:00",
           "error": null
         },
         "pinterest": {
