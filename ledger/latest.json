@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T08:23:53.300706+00:00",
+  "generated_at": "2026-12-12T14:20:18.653954+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 36
+    "candidates": 29,
+    "captioned": 29,
+    "published": 37
   },
   "items": [
     {
@@ -915,6 +915,39 @@
       }
     },
     {
+      "id": "loc-2cdb73eb7f",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg",
+      "is_photo": true,
+      "title": "Mr. Addison Southard, 10/7/22",
+      "year": 1922,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016833508/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/mr-addison-southard-10-7-22.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/mr-addison-southard-10-7-22.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/mr-addison-southard-10-7-22.webp",
+      "caption": "October 7, 1922: Addison Southard sits for a formal portrait in a textured suit, high white collar and boldly striped bow tie, a framed picture hanging softly blurred behind him.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white head-and-shoulders portrait of a middle-aged man with short, neatly combed dark hair, wearing a suit jacket, white shirt, and striped bow tie. He looks toward the camera in front of a softly blurred indoor wall with a framed picture.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4i42jwhv52l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4i42jwhv52l",
+          "at": "2026-12-12T14:20:00.823737+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-380735d732",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-380735d732.jpg",
       "is_photo": true,
@@ -994,6 +1027,13 @@
           "post_id": "3n457nzvyj32o",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n457nzvyj32o",
           "at": "2026-12-08T06:25:20.398688+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2131755966274179439",
+          "url": "https://x.com/SepiaStoriesHQ/status/2131755966274179439",
+          "at": "2026-12-12T14:20:03.473628+00:00",
           "error": null
         }
       }
@@ -1928,31 +1968,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1934/shell-oil-tanks-near-haifa-showing-bridge-across.webp",
       "caption": "Haifa, 1934: framed by two gnarled olive trees, the white tanks of the Shell oil depot gleam on the plain below, while an arched bridge spans the railroad.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white view from a hillside between two olive trees, looking down on a plain with large cylindrical oil storage tanks, scattered buildings, and an arched bridge crossing railroad tracks, with the sea faintly visible in the distance.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-2cdb73eb7f",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg",
-      "is_photo": true,
-      "title": "Mr. Addison Southard, 10/7/22",
-      "year": 1922,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016833508/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/mr-addison-southard-10-7-22.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/mr-addison-southard-10-7-22.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/mr-addison-southard-10-7-22.webp",
-      "caption": "October 7, 1922: Addison Southard sits for a formal portrait in a textured suit, high white collar and boldly striped bow tie, a framed picture hanging softly blurred behind him.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white head-and-shoulders portrait of a middle-aged man with short, neatly combed dark hair, wearing a suit jacket, white shirt, and striped bow tie. He looks toward the camera in front of a softly blurred indoor wall with a framed picture.",
       "status": "captioned",
       "channels": null
     },

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T14:20:03.503637+00:00",
+  "updated_at": "2026-12-12T14:20:18.716173+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -1977,6 +1977,46 @@
       "is_photo": true
     },
     {
+      "id": "loc-2cdb73eb7f",
+      "source": "loc",
+      "title": "Mr. Addison Southard, 10/7/22",
+      "year": 1922,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016833508/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/07100/07167v.jpg#h=1024&w=837",
+      "width": 837,
+      "height": 1024,
+      "r2_key": "1922/mr-addison-southard-10-7-22.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/mr-addison-southard-10-7-22.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/mr-addison-southard-10-7-22.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/mr-addison-southard-10-7-22.webp",
+      "status": "published",
+      "caption": "October 7, 1922: Addison Southard sits for a formal portrait in a textured suit, high white collar and boldly striped bow tie, a framed picture hanging softly blurred behind him.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white head-and-shoulders portrait of a middle-aged man with short, neatly combed dark hair, wearing a suit jacket, white shirt, and striped bow tie. He looks toward the camera in front of a softly blurred indoor wall with a framed picture.",
+      "fetched_at": "2026-12-08T07:00:26.844404+00:00",
+      "list": "published",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4i42jwhv52l",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4i42jwhv52l",
+          "at": "2026-12-12T14:20:00.823737+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-380735d732",
       "source": "loc",
       "title": "Schneider, C.",
@@ -2904,46 +2944,6 @@
       },
       "list": "published",
       "is_photo": true
-    },
-    {
-      "id": "loc-2cdb73eb7f",
-      "source": "loc",
-      "title": "Mr. Addison Southard, 10/7/22",
-      "year": 1922,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016833508/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/07100/07167v.jpg#h=1024&w=837",
-      "width": 837,
-      "height": 1024,
-      "r2_key": "1922/mr-addison-southard-10-7-22.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/mr-addison-southard-10-7-22.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/mr-addison-southard-10-7-22.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/mr-addison-southard-10-7-22.webp",
-      "status": "published",
-      "caption": "October 7, 1922: Addison Southard sits for a formal portrait in a textured suit, high white collar and boldly striped bow tie, a framed picture hanging softly blurred behind him.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white head-and-shoulders portrait of a middle-aged man with short, neatly combed dark hair, wearing a suit jacket, white shirt, and striped bow tie. He looks toward the camera in front of a softly blurred indoor wall with a framed picture.",
-      "fetched_at": "2026-12-08T07:00:26.844404+00:00",
-      "list": "published",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "is_photo": true,
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg",
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n4i42jwhv52l",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4i42jwhv52l",
-          "at": "2026-12-12T14:20:00.823737+00:00",
-          "error": null
-        }
-      }
     }
   ]
 }
