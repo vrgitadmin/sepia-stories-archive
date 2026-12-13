@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1908, Qinglongqiao station near Beijing: switches fan out below the Great Wall on the ridge, while workers stand by a brick water tower and a loaded flatcar waits on the rails.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "A railway station platform with several converging tracks in a steep mountain valley. The Great Wall runs along the ridge at right, and workers stand beside a brick building topped by a water tank with a tall ladder, next to a loaded flatcar.",
   "fetched_at": "2026-12-08T07:01:04.602045+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Beijing",
   "country": "China",
   "country_code": "CN",
   "lat": 39.9057136,
   "lng": 116.3912972,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4kmjgzhow2o",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4kmjgzhow2o",
+      "at": "2026-12-13T14:20:00.369937+00:00",
+      "error": null
+    }
+  }
 }

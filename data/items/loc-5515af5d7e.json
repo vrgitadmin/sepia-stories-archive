@@ -26,10 +26,10 @@
   "geo_precision": "country",
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2132118352407523582",
+      "url": "https://x.com/SepiaStoriesHQ/status/2132118352407523582",
+      "at": "2026-12-13T14:20:03.059813+00:00",
       "error": null
     },
     "bluesky": {

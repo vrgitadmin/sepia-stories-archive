@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-13T08:23:44.550209+00:00",
+  "updated_at": "2026-12-13T14:20:03.076181+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -852,36 +852,6 @@
       "geo_precision": "city",
       "is_photo": true,
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-d13ef30326.jpg"
-    },
-    {
-      "id": "loc-de30781336",
-      "source": "loc",
-      "title": "Qinglongqiao ting che chang you dong shou zheng shi quan jing",
-      "year": 1908,
-      "year_end": null,
-      "location": "beijing, china, qinglongqiao",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2021668909/",
-      "image_url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:64:2:wdl_14642:066/full/pct:100/0/default.jpg#h=3419&w=4420",
-      "width": 3000,
-      "height": 2321,
-      "r2_key": "1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.webp",
-      "status": "captioned",
-      "caption": "1908, Qinglongqiao station near Beijing: switches fan out below the Great Wall on the ridge, while workers stand by a brick water tower and a loaded flatcar waits on the rails.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A railway station platform with several converging tracks in a steep mountain valley. The Great Wall runs along the ridge at right, and workers stand beside a brick building topped by a water tank with a tall ladder, next to a loaded flatcar.",
-      "fetched_at": "2026-12-08T07:01:04.602045+00:00",
-      "list": "candidates",
-      "city": "Beijing",
-      "country": "China",
-      "country_code": "CN",
-      "lat": 39.9057136,
-      "lng": 116.3912972,
-      "geo_precision": "city",
-      "is_photo": true
     },
     {
       "id": "loc-e12436b95c",
@@ -2487,10 +2457,10 @@
       "geo_precision": "country",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2132118352407523582",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132118352407523582",
+          "at": "2026-12-13T14:20:03.059813+00:00",
           "error": null
         },
         "bluesky": {
@@ -3029,6 +2999,45 @@
       },
       "list": "published",
       "is_photo": true
+    },
+    {
+      "id": "loc-de30781336",
+      "source": "loc",
+      "title": "Qinglongqiao ting che chang you dong shou zheng shi quan jing",
+      "year": 1908,
+      "year_end": null,
+      "location": "beijing, china, qinglongqiao",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2021668909/",
+      "image_url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:64:2:wdl_14642:066/full/pct:100/0/default.jpg#h=3419&w=4420",
+      "width": 3000,
+      "height": 2321,
+      "r2_key": "1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/qinglongqiao-ting-che-chang-you-dong-shou-zheng-.webp",
+      "status": "published",
+      "caption": "1908, Qinglongqiao station near Beijing: switches fan out below the Great Wall on the ridge, while workers stand by a brick water tower and a loaded flatcar waits on the rails.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A railway station platform with several converging tracks in a steep mountain valley. The Great Wall runs along the ridge at right, and workers stand beside a brick building topped by a water tank with a tall ladder, next to a loaded flatcar.",
+      "fetched_at": "2026-12-08T07:01:04.602045+00:00",
+      "list": "published",
+      "city": "Beijing",
+      "country": "China",
+      "country_code": "CN",
+      "lat": 39.9057136,
+      "lng": 116.3912972,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4kmjgzhow2o",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4kmjgzhow2o",
+          "at": "2026-12-13T14:20:00.369937+00:00",
+          "error": null
+        }
+      }
     }
   ]
 }
