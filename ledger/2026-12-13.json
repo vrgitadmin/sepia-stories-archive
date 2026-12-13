@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T02:34:48.162871+00:00",
+  "generated_at": "2026-12-13T08:23:44.503655+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 38
+    "candidates": 29,
+    "captioned": 29,
+    "published": 39
   },
   "items": [
     {
@@ -824,6 +824,39 @@
       }
     },
     {
+      "id": "loc-0addd67d1a",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0addd67d1a.jpg",
+      "is_photo": true,
+      "title": "PRESIDENT ROOSEVELT THROWS OUT BALL",
+      "year": 1937,
+      "year_end": null,
+      "location": "united states",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016883752/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/president-roosevelt-throws-out-ball.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/president-roosevelt-throws-out-ball.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/president-roosevelt-throws-out-ball.webp",
+      "caption": "1937, United States: President Franklin D. Roosevelt throws out the ball from a flag-draped box, the ball frozen mid-air above the crowd as a New York player watches nearby.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of President Franklin D. Roosevelt in a white suit and hat, his arm raised after throwing a baseball that hangs in the air above a packed grandstand. Officials in suits and a naval officer in dress whites stand beside him behind patriotic bunting, with a player in a 'New York' uniform at right.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4jylu5s2f24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4jylu5s2f24",
+          "at": "2026-12-13T08:23:26.692436+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-0b1388c398",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0b1388c398.jpg",
       "is_photo": true,
@@ -1227,10 +1260,10 @@
       "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2132028620772098306",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132028620772098306",
+          "at": "2026-12-13T08:23:29.323291+00:00",
           "error": null
         },
         "bluesky": {
@@ -1858,31 +1891,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/row-of-houses-on-charlton-street-savannah-georgi.webp",
       "caption": "Savannah, Georgia, 1941: On Charlton Street, twin staircases flank a small balcony where someone keeps a neat row of potted plants in the sun, above peeling stucco walls.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photograph of a row of attached stucco townhouses with bay windows and ornate cornices. Two wooden staircases with turned balusters lead to raised entrances on either side of a small balcony lined with potted plants.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-0addd67d1a",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0addd67d1a.jpg",
-      "is_photo": true,
-      "title": "PRESIDENT ROOSEVELT THROWS OUT BALL",
-      "year": 1937,
-      "year_end": null,
-      "location": "united states",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016883752/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/president-roosevelt-throws-out-ball.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/president-roosevelt-throws-out-ball.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/president-roosevelt-throws-out-ball.webp",
-      "caption": "1937, United States: President Franklin D. Roosevelt throws out the ball from a flag-draped box, the ball frozen mid-air above the crowd as a New York player watches nearby.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of President Franklin D. Roosevelt in a white suit and hat, his arm raised after throwing a baseball that hangs in the air above a packed grandstand. Officials in suits and a naval officer in dress whites stand beside him behind patriotic bunting, with a player in a 'New York' uniform at right.",
       "status": "captioned",
       "channels": null
     },
