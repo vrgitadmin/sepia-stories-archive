@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-13T02:34:48.269541+00:00",
+  "updated_at": "2026-12-13T08:23:29.338737+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -62,37 +62,6 @@
       "lng": -81.0921335,
       "geo_precision": "city",
       "is_photo": true
-    },
-    {
-      "id": "loc-0addd67d1a",
-      "source": "loc",
-      "title": "PRESIDENT ROOSEVELT THROWS OUT BALL",
-      "year": 1937,
-      "year_end": null,
-      "location": "united states",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016883752/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/47300/47321v.jpg#h=793&w=1024",
-      "width": 1024,
-      "height": 793,
-      "r2_key": "1937/president-roosevelt-throws-out-ball.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/president-roosevelt-throws-out-ball.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/president-roosevelt-throws-out-ball.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/president-roosevelt-throws-out-ball.webp",
-      "status": "captioned",
-      "caption": "1937, United States: President Franklin D. Roosevelt throws out the ball from a flag-draped box, the ball frozen mid-air above the crowd as a New York player watches nearby.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of President Franklin D. Roosevelt in a white suit and hat, his arm raised after throwing a baseball that hangs in the air above a packed grandstand. Officials in suits and a naval officer in dress whites stand beside him behind patriotic bunting, with a player in a 'New York' uniform at right.",
-      "fetched_at": "2026-12-08T07:00:30.281027+00:00",
-      "list": "candidates",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "is_photo": true,
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0addd67d1a.jpg"
     },
     {
       "id": "loc-0cd06bb171",
@@ -2364,10 +2333,10 @@
       "geo_precision": "city",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2132028620772098306",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132028620772098306",
+          "at": "2026-12-13T08:23:29.323291+00:00",
           "error": null
         },
         "bluesky": {
@@ -3020,6 +2989,46 @@
       },
       "list": "published",
       "is_photo": true
+    },
+    {
+      "id": "loc-0addd67d1a",
+      "source": "loc",
+      "title": "PRESIDENT ROOSEVELT THROWS OUT BALL",
+      "year": 1937,
+      "year_end": null,
+      "location": "united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016883752/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/47300/47321v.jpg#h=793&w=1024",
+      "width": 1024,
+      "height": 793,
+      "r2_key": "1937/president-roosevelt-throws-out-ball.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/president-roosevelt-throws-out-ball.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/president-roosevelt-throws-out-ball.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/president-roosevelt-throws-out-ball.webp",
+      "status": "published",
+      "caption": "1937, United States: President Franklin D. Roosevelt throws out the ball from a flag-draped box, the ball frozen mid-air above the crowd as a New York player watches nearby.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of President Franklin D. Roosevelt in a white suit and hat, his arm raised after throwing a baseball that hangs in the air above a packed grandstand. Officials in suits and a naval officer in dress whites stand beside him behind patriotic bunting, with a player in a 'New York' uniform at right.",
+      "fetched_at": "2026-12-08T07:00:30.281027+00:00",
+      "list": "published",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0addd67d1a.jpg",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4jylu5s2f24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4jylu5s2f24",
+          "at": "2026-12-13T08:23:26.692436+00:00",
+          "error": null
+        }
+      }
     }
   ]
 }
