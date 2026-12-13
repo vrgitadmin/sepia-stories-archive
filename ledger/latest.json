@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T14:20:18.241122+00:00",
+  "generated_at": "2026-12-13T20:28:01.487278+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 40
+    "candidates": 27,
+    "captioned": 27,
+    "published": 41
   },
   "items": [
     {
@@ -1469,6 +1469,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45jzhoqfs26",
           "at": "2026-12-08T09:30:41.059079+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2132210891793780955",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132210891793780955",
+          "at": "2026-12-13T20:27:46.305679+00:00",
+          "error": null
         }
       }
     },
@@ -1874,6 +1881,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "loc-ff26f2eded",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Theatrical performance at Dongan Hall",
+      "year": 1921,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2018712993/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/theatrical-performance-at-dongan-hall.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/theatrical-performance-at-dongan-hall.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/theatrical-performance-at-dongan-hall.webp",
+      "caption": "1921: Costumed for a play at Dongan Hall, a woman in a flowing white veil rests a hand on a long-haired girl gripping a rough wooden staff.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a woman in a long white dress and white head veil standing on a lawn, bending slightly behind a young girl with long dark hair who wears a cloak and holds a tall wooden staff. Trees and shrubs fill the blurred background.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4lb2y2iit2o",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4lb2y2iit2o",
+          "at": "2026-12-13T20:27:43.530113+00:00",
+          "error": null
         }
       }
     },
@@ -2601,31 +2641,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1917/inauguration-of-president-wilson-second-term-mar.webp",
       "caption": "March 5, 1917, Washington, D.C.: a sea of spectators fills the Capitol's east front as Woodrow Wilson begins his second term, the stands draped in swags of patriotic bunting.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Panoramic black-and-white photograph of the U.S. Capitol with an enormous crowd gathered in front for President Wilson's second inauguration. Bunting hangs in swags along the barriers and stands, and flags decorate the central portico.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-ff26f2eded",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Theatrical performance at Dongan Hall",
-      "year": 1921,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2018712993/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/theatrical-performance-at-dongan-hall.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/theatrical-performance-at-dongan-hall.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/theatrical-performance-at-dongan-hall.webp",
-      "caption": "1921: Costumed for a play at Dongan Hall, a woman in a flowing white veil rests a hand on a long-haired girl gripping a rough wooden staff.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a woman in a long white dress and white head veil standing on a lawn, bending slightly behind a young girl with long dark hair who wears a cloak and holds a tall wooden staff. Trees and shrubs fill the blurred background.",
       "status": "captioned",
       "channels": null
     }
