@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/theatrical-performance-at-dongan-hall.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/theatrical-performance-at-dongan-hall.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/theatrical-performance-at-dongan-hall.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1921: Costumed for a play at Dongan Hall, a woman in a flowing white veil rests a hand on a long-haired girl gripping a rough wooden staff.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a woman in a long white dress and white head veil standing on a lawn, bending slightly behind a young girl with long dark hair who wears a cloak and holds a tall wooden staff. Trees and shrubs fill the blurred background.",
   "fetched_at": "2026-12-08T07:01:08.085822+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4lb2y2iit2o",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4lb2y2iit2o",
+      "at": "2026-12-13T20:27:43.530113+00:00",
+      "error": null
+    }
+  }
 }

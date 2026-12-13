@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-13T14:20:18.295612+00:00",
+  "updated_at": "2026-12-13T20:27:46.328989+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -881,36 +881,6 @@
       "lat": 38.8950982,
       "lng": -77.0363849,
       "geo_precision": "city",
-      "is_photo": true
-    },
-    {
-      "id": "loc-ff26f2eded",
-      "source": "loc",
-      "title": "Theatrical performance at Dongan Hall",
-      "year": 1921,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2018712993/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/agc/7a01000/7a01000/7a01007v.jpg#h=1024&w=790",
-      "width": 790,
-      "height": 1024,
-      "r2_key": "1921/theatrical-performance-at-dongan-hall.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/theatrical-performance-at-dongan-hall.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/theatrical-performance-at-dongan-hall.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/theatrical-performance-at-dongan-hall.webp",
-      "status": "captioned",
-      "caption": "1921: Costumed for a play at Dongan Hall, a woman in a flowing white veil rests a hand on a long-haired girl gripping a rough wooden staff.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a woman in a long white dress and white head veil standing on a lawn, bending slightly behind a young girl with long dark hair who wears a cloak and holds a tall wooden staff. Trees and shrubs fill the blurred background.",
-      "fetched_at": "2026-12-08T07:01:08.085822+00:00",
-      "list": "candidates",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
       "is_photo": true
     }
   ],
@@ -2579,6 +2549,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n45jzhoqfs26",
           "at": "2026-12-08T09:30:41.059079+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2132210891793780955",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132210891793780955",
+          "at": "2026-12-13T20:27:46.305679+00:00",
+          "error": null
         }
       }
     },
@@ -3038,6 +3015,45 @@
       },
       "list": "published",
       "is_photo": true
+    },
+    {
+      "id": "loc-ff26f2eded",
+      "source": "loc",
+      "title": "Theatrical performance at Dongan Hall",
+      "year": 1921,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2018712993/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/agc/7a01000/7a01000/7a01007v.jpg#h=1024&w=790",
+      "width": 790,
+      "height": 1024,
+      "r2_key": "1921/theatrical-performance-at-dongan-hall.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1921/theatrical-performance-at-dongan-hall.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1921/theatrical-performance-at-dongan-hall.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1921/theatrical-performance-at-dongan-hall.webp",
+      "status": "published",
+      "caption": "1921: Costumed for a play at Dongan Hall, a woman in a flowing white veil rests a hand on a long-haired girl gripping a rough wooden staff.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a woman in a long white dress and white head veil standing on a lawn, bending slightly behind a young girl with long dark hair who wears a cloak and holds a tall wooden staff. Trees and shrubs fill the blurred background.",
+      "fetched_at": "2026-12-08T07:01:08.085822+00:00",
+      "list": "published",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4lb2y2iit2o",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4lb2y2iit2o",
+          "at": "2026-12-13T20:27:43.530113+00:00",
+          "error": null
+        }
+      }
     }
   ]
 }
