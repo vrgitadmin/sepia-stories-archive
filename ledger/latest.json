@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T14:20:23.384802+00:00",
+  "generated_at": "2026-12-14T20:28:13.250581+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 43
+    "candidates": 27,
+    "captioned": 27,
+    "published": 44
   },
   "items": [
     {
@@ -780,6 +780,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "loc-0324e0eade",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0324e0eade.jpg",
+      "is_photo": true,
+      "title": "BLUE DEVILS (CHASSEURS ALPINE)",
+      "year": 1918,
+      "year_end": null,
+      "location": "washington (d.c.), united states, district of columbia, washington d.c.",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016869187/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1918/blue-devils-chasseurs-alpine.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1918/blue-devils-chasseurs-alpine.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1918/blue-devils-chasseurs-alpine.webp",
+      "caption": "Washington, D.C., 1918: France's 'Blue Devils,' the Chasseurs Alpins, gather on a lawn in berets with a U.S. flag, while a man in a top hat strokes his chin among the officers.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of French Chasseurs Alpins soldiers in berets and uniforms standing on a lawn with uniformed officers and a man in a top hat and formal suit. An American flag is held at right, with trees and a building behind them.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4nrkb2lx52v",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4nrkb2lx52v",
+          "at": "2026-12-14T20:27:55.834143+00:00",
+          "error": null
         }
       }
     },
@@ -1803,10 +1836,10 @@
       "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2132573329806798915",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132573329806798915",
+          "at": "2026-12-14T20:27:58.122785+00:00",
           "error": null
         },
         "bluesky": {
@@ -1996,31 +2029,6 @@
           "error": null
         }
       }
-    },
-    {
-      "id": "loc-0324e0eade",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-0324e0eade.jpg",
-      "is_photo": true,
-      "title": "BLUE DEVILS (CHASSEURS ALPINE)",
-      "year": 1918,
-      "year_end": null,
-      "location": "washington (d.c.), united states, district of columbia, washington d.c.",
-      "city": "Washington, D.C.",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.8950982,
-      "lng": -77.0363849,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016869187/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1918/blue-devils-chasseurs-alpine.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1918/blue-devils-chasseurs-alpine.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1918/blue-devils-chasseurs-alpine.webp",
-      "caption": "Washington, D.C., 1918: France's 'Blue Devils,' the Chasseurs Alpins, gather on a lawn in berets with a U.S. flag, while a man in a top hat strokes his chin among the officers.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of French Chasseurs Alpins soldiers in berets and uniforms standing on a lawn with uniformed officers and a man in a top hat and formal suit. An American flag is held at right, with trees and a building behind them.",
-      "status": "captioned",
-      "channels": null
     },
     {
       "id": "loc-06c449434f",
