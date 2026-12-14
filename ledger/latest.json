@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T02:33:27.989370+00:00",
+  "generated_at": "2026-12-14T08:23:50.907510+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 41
+    "candidates": 29,
+    "captioned": 29,
+    "published": 42
   },
   "items": [
     {
@@ -1480,6 +1480,39 @@
       }
     },
     {
+      "id": "loc-60c2ca19ab",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-60c2ca19ab.jpg",
+      "is_photo": true,
+      "title": "Jones, K.",
+      "year": 1894,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016697799/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/jones-k.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/jones-k.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/jones-k.webp",
+      "caption": "1894: Two women pose in a studio, one standing with a gloved hand on her seated companion's shoulder. Both wear towering hats, one plumed with feathers, one piled with flowers.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white studio portrait of two women in dark jackets and elaborate hats in front of a painted backdrop. One woman stands with her hand on the shoulder of the other, who sits in a wicker chair holding a rose.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4mj2xzw3a2b",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4mj2xzw3a2b",
+          "at": "2026-12-14T08:23:33.143585+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-65b5ea662e",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-65b5ea662e.jpg",
       "is_photo": true,
@@ -1559,6 +1592,13 @@
           "post_id": "3n4626uivnh2z",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4626uivnh2z",
           "at": "2026-12-08T14:20:01.207149+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2132391035485728930",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132391035485728930",
+          "at": "2026-12-14T08:23:35.732724+00:00",
           "error": null
         }
       }
@@ -2365,31 +2405,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1899/trademark-registration-by-farbenfabriken-of-elbe.webp",
       "caption": "1899, United States: Farbenfabriken of Elberfeld registers ACAPRIN, an anti-sweat remedy, as trademark No. 32,736. The filing notes the name had been in use since February 1.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A scanned trademark registration document with the word \"ACAPRIN.\" in large capital letters below a printed header reading \"Trade-Mark No. 32,736, Registered Apr. 18, 1899, Farbenfabriken of Elberfeld Company, Antihydroticum.\" A small printed clipping is pasted near the top, handwritten notes run along the margins, and signatures of witnesses and an attorney appear at the bottom.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-60c2ca19ab",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-60c2ca19ab.jpg",
-      "is_photo": true,
-      "title": "Jones, K.",
-      "year": 1894,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016697799/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/jones-k.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/jones-k.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/jones-k.webp",
-      "caption": "1894: Two women pose in a studio, one standing with a gloved hand on her seated companion's shoulder. Both wear towering hats, one plumed with feathers, one piled with flowers.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of two women in dark jackets and elaborate hats in front of a painted backdrop. One woman stands with her hand on the shoulder of the other, who sits in a wicker chair holding a rose.",
       "status": "captioned",
       "channels": null
     },

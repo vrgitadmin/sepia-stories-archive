@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-14T08:23:35.749004+00:00",
+  "updated_at": "2026-12-14T08:23:50.954763+00:00",
   "candidates": [
     {
       "id": "loc-0324e0eade",
@@ -2619,6 +2619,46 @@
       }
     },
     {
+      "id": "loc-60c2ca19ab",
+      "source": "loc",
+      "title": "Jones, K.",
+      "year": 1894,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016697799/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/bellcm/10300/10360v.jpg#h=1024&w=749",
+      "width": 749,
+      "height": 1024,
+      "r2_key": "1894/jones-k.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/jones-k.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/jones-k.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/jones-k.webp",
+      "status": "published",
+      "caption": "1894: Two women pose in a studio, one standing with a gloved hand on her seated companion's shoulder. Both wear towering hats, one plumed with feathers, one piled with flowers.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white studio portrait of two women in dark jackets and elaborate hats in front of a painted backdrop. One woman stands with her hand on the shoulder of the other, who sits in a wicker chair holding a rose.",
+      "fetched_at": "2026-12-08T07:01:10.801046+00:00",
+      "list": "published",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-60c2ca19ab.jpg",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4mj2xzw3a2b",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4mj2xzw3a2b",
+          "at": "2026-12-14T08:23:33.143585+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-65b5ea662e",
       "source": "loc",
       "title": "Bath, G.V.",
@@ -3117,46 +3157,6 @@
           "post_id": "3n4lb2y2iit2o",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4lb2y2iit2o",
           "at": "2026-12-13T20:27:43.530113+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-60c2ca19ab",
-      "source": "loc",
-      "title": "Jones, K.",
-      "year": 1894,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016697799/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/bellcm/10300/10360v.jpg#h=1024&w=749",
-      "width": 749,
-      "height": 1024,
-      "r2_key": "1894/jones-k.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/jones-k.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/jones-k.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/jones-k.webp",
-      "status": "published",
-      "caption": "1894: Two women pose in a studio, one standing with a gloved hand on her seated companion's shoulder. Both wear towering hats, one plumed with feathers, one piled with flowers.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of two women in dark jackets and elaborate hats in front of a painted backdrop. One woman stands with her hand on the shoulder of the other, who sits in a wicker chair holding a rose.",
-      "fetched_at": "2026-12-08T07:01:10.801046+00:00",
-      "list": "published",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "is_photo": true,
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-60c2ca19ab.jpg",
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n4mj2xzw3a2b",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4mj2xzw3a2b",
-          "at": "2026-12-14T08:23:33.143585+00:00",
           "error": null
         }
       }
