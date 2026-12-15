@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T08:23:46.123888+00:00",
+  "generated_at": "2026-12-15T14:20:19.371991+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 45
+    "candidates": 28,
+    "captioned": 28,
+    "published": 46
   },
   "items": [
     {
@@ -1076,6 +1076,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4i42jwhv52l",
           "at": "2026-12-12T14:20:00.823737+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2132843133280866696",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132843133280866696",
+          "at": "2026-12-15T14:20:04.227171+00:00",
+          "error": null
         }
       }
     },
@@ -1892,6 +1899,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "loc-cb26554ffd",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-cb26554ffd.jpg",
+      "is_photo": true,
+      "title": "H.M.S. Australia",
+      "year": 1893,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016804302/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1893/h-m-s-australia.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1893/h-m-s-australia.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1893/h-m-s-australia.webp",
+      "caption": "1893: H.M.S. Australia sits on choppy water, her dark hull topped by twin funnels and two masts with fighting tops. Sailors gather on deck as the ensign flies astern.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a British warship with a dark hull, two funnels, and two masts, sitting on open water with a low shoreline, trees, and buildings behind it. A flag flies at the stern, and the plate is marked \"021115 - H.M.S. Australia\" and \"Detroit Photographic Co.\"",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4pnhcnsvf2f",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4pnhcnsvf2f",
+          "at": "2026-12-15T14:20:01.411937+00:00",
+          "error": null
         }
       }
     },
@@ -2762,31 +2802,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.webp",
       "caption": "1940, Aroostook County, Maine: seed potatoes heaped wall to wall in a Woodman Potato Company bin, 11 miles north of Caribou, waiting out winter for spring planting.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photograph of a large storage bin filled with thousands of seed potatoes piled across the floor, with wooden plank walls and posts in the upper right corner.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-cb26554ffd",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-cb26554ffd.jpg",
-      "is_photo": true,
-      "title": "H.M.S. Australia",
-      "year": 1893,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016804302/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1893/h-m-s-australia.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1893/h-m-s-australia.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1893/h-m-s-australia.webp",
-      "caption": "1893: H.M.S. Australia sits on choppy water, her dark hull topped by twin funnels and two masts with fighting tops. Sailors gather on deck as the ensign flies astern.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a British warship with a dark hull, two funnels, and two masts, sitting on open water with a low shoreline, trees, and buildings behind it. A flag flies at the stern, and the plate is marked \"021115 - H.M.S. Australia\" and \"Detroit Photographic Co.\"",
       "status": "captioned",
       "channels": null
     },
