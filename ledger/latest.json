@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T02:34:14.442944+00:00",
+  "generated_at": "2026-12-15T08:23:46.123888+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 44
+    "candidates": 29,
+    "captioned": 29,
+    "published": 45
   },
   "items": [
     {
@@ -1812,6 +1812,39 @@
       }
     },
     {
+      "id": "loc-aed238eceb",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-aed238eceb.jpg",
+      "is_photo": true,
+      "title": "[Untitled photo, possibly related to: A group of steelworkers discussing politics, Aliquippa, Pennsylvania]",
+      "year": 1938,
+      "year_end": null,
+      "location": "united states, aliquippa, pennsylvania",
+      "city": "Aliquippa",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.6102386,
+      "lng": -80.267726,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017723729/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1938/untitled-photo-possibly-related-to-a-group-of-st.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1938/untitled-photo-possibly-related-to-a-group-of-st.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1938/untitled-photo-possibly-related-to-a-group-of-st.webp",
+      "caption": "Aliquippa, Pennsylvania, 1938: steelworkers talk politics outside a Greek coffeehouse whose window reads \"Eleftheria,\" Freedom. The black dot marks a rejected negative.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a group of men in hats and shirtsleeves talking on a sidewalk outside a cafe whose window is lettered in Greek \"Ellinikon Kaffeneion I Eleftheria\" (Greek Coffeehouse Freedom). A black hole is punched through the negative over one man's back, and film sprocket holes line the top and bottom edges.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4ozjr7cb72d",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4ozjr7cb72d",
+          "at": "2026-12-15T08:23:28.687191+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-c6c72d8c04",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c6c72d8c04.jpg",
       "is_photo": true,
@@ -1971,10 +2004,10 @@
       "status": "published",
       "channels": {
         "x": {
-          "status": "pending",
-          "post_id": null,
-          "url": null,
-          "at": null,
+          "status": "published",
+          "post_id": "2132753403629404282",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132753403629404282",
+          "at": "2026-12-15T08:23:30.968712+00:00",
           "error": null
         },
         "bluesky": {
@@ -2654,31 +2687,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1875/trademark-registration-by-e-faber-for-crescent-r.webp",
       "caption": "1875: Eberhard Faber registered trademark No. 3,133 for the Crescent Rubber eraser, a half-moon label reading \"A.W. FABER.\" Clerks filed it under Stationery Miscellany.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A trademark registration sheet headed \"Trade-Mark, E. Faber, Rubber-Eraser, No. 3,133, Registered Nov. 16, 1875,\" with a half-circle label reading \"Crescent Rubber\" and \"A.W. Faber\" in the center. Handwritten witness and applicant signatures, purple \"Stationery Miscellany\" stamps, and pencil notes appear around the edges.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-aed238eceb",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-aed238eceb.jpg",
-      "is_photo": true,
-      "title": "[Untitled photo, possibly related to: A group of steelworkers discussing politics, Aliquippa, Pennsylvania]",
-      "year": 1938,
-      "year_end": null,
-      "location": "united states, aliquippa, pennsylvania",
-      "city": "Aliquippa",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.6102386,
-      "lng": -80.267726,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017723729/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1938/untitled-photo-possibly-related-to-a-group-of-st.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1938/untitled-photo-possibly-related-to-a-group-of-st.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1938/untitled-photo-possibly-related-to-a-group-of-st.webp",
-      "caption": "Aliquippa, Pennsylvania, 1938: steelworkers talk politics outside a Greek coffeehouse whose window reads \"Eleftheria,\" Freedom. The black dot marks a rejected negative.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a group of men in hats and shirtsleeves talking on a sidewalk outside a cafe whose window is lettered in Greek \"Ellinikon Kaffeneion I Eleftheria\" (Greek Coffeehouse Freedom). A black hole is punched through the negative over one man's back, and film sprocket holes line the top and bottom edges.",
       "status": "captioned",
       "channels": null
     },
