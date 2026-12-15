@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T14:20:19.371991+00:00",
+  "generated_at": "2026-12-15T20:28:03.220007+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 46
+    "candidates": 27,
+    "captioned": 27,
+    "published": 47
   },
   "items": [
     {
@@ -1043,6 +1043,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4iqm4axyk2l",
           "at": "2026-12-12T20:27:45.274453+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2132935675573862864",
+          "url": "https://x.com/SepiaStoriesHQ/status/2132935675573862864",
+          "at": "2026-12-15T20:27:48.059142+00:00",
+          "error": null
         }
       }
     },
@@ -1969,6 +1976,39 @@
       }
     },
     {
+      "id": "loc-e12436b95c",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Inauguration of President Wilson, second term, March 5th, 1917",
+      "year": 1917,
+      "year_end": null,
+      "location": "washington d.c., washington (d.c.), united states, district of columbia",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2007663484/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1917/inauguration-of-president-wilson-second-term-mar.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1917/inauguration-of-president-wilson-second-term-mar.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1917/inauguration-of-president-wilson-second-term-mar.webp",
+      "caption": "March 5, 1917, Washington, D.C.: a sea of spectators fills the Capitol's east front as Woodrow Wilson begins his second term, the stands draped in swags of patriotic bunting.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Panoramic black-and-white photograph of the U.S. Capitol with an enormous crowd gathered in front for President Wilson's second inauguration. Bunting hangs in swags along the barriers and stands, and flags decorate the central portico.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4qbyumsxj2y",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4qbyumsxj2y",
+          "at": "2026-12-15T20:27:45.291612+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-f8619e3717",
       "restored_url": null,
       "is_photo": true,
@@ -2827,31 +2867,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1920/bolivia-conference-committee.webp",
       "caption": "Washington, D.C., 1920: the Bolivia Conference Committee poses in an office whose glass door reads 'Bureau of Ordnance 3245' in reverse. A wall fan hangs behind them.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photograph of fifteen men in suits, six seated in front and nine standing behind, in an office with a wall-mounted fan, a map, and a glass door lettered 'Bureau of Ordnance.' The right edge of the image shows damage to the original plate.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-e12436b95c",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Inauguration of President Wilson, second term, March 5th, 1917",
-      "year": 1917,
-      "year_end": null,
-      "location": "washington d.c., washington (d.c.), united states, district of columbia",
-      "city": "Washington, D.C.",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.8950982,
-      "lng": -77.0363849,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2007663484/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1917/inauguration-of-president-wilson-second-term-mar.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1917/inauguration-of-president-wilson-second-term-mar.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1917/inauguration-of-president-wilson-second-term-mar.webp",
-      "caption": "March 5, 1917, Washington, D.C.: a sea of spectators fills the Capitol's east front as Woodrow Wilson begins his second term, the stands draped in swags of patriotic bunting.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Panoramic black-and-white photograph of the U.S. Capitol with an enormous crowd gathered in front for President Wilson's second inauguration. Bunting hangs in swags along the barriers and stands, and flags decorate the central portico.",
       "status": "captioned",
       "channels": null
     }
