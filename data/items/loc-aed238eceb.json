@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1938/untitled-photo-possibly-related-to-a-group-of-st.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1938/untitled-photo-possibly-related-to-a-group-of-st.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1938/untitled-photo-possibly-related-to-a-group-of-st.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Aliquippa, Pennsylvania, 1938: steelworkers talk politics outside a Greek coffeehouse whose window reads \"Eleftheria,\" Freedom. The black dot marks a rejected negative.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of a group of men in hats and shirtsleeves talking on a sidewalk outside a cafe whose window is lettered in Greek \"Ellinikon Kaffeneion I Eleftheria\" (Greek Coffeehouse Freedom). A black hole is punched through the negative over one man's back, and film sprocket holes line the top and bottom edges.",
   "fetched_at": "2026-12-08T07:01:15.761481+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Aliquippa",
   "country": "United States",
   "country_code": "US",
@@ -27,5 +27,14 @@
   "lng": -80.267726,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-aed238eceb.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-aed238eceb.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4ozjr7cb72d",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4ozjr7cb72d",
+      "at": "2026-12-15T08:23:28.687191+00:00",
+      "error": null
+    }
+  }
 }

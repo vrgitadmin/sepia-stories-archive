@@ -26,10 +26,10 @@
   "geo_precision": "city",
   "channels": {
     "x": {
-      "status": "pending",
-      "post_id": null,
-      "url": null,
-      "at": null,
+      "status": "published",
+      "post_id": "2132753403629404282",
+      "url": "https://x.com/SepiaStoriesHQ/status/2132753403629404282",
+      "at": "2026-12-15T08:23:30.968712+00:00",
       "error": null
     },
     "bluesky": {
