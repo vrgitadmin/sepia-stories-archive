@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1893/h-m-s-australia.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1893/h-m-s-australia.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1893/h-m-s-australia.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1893: H.M.S. Australia sits on choppy water, her dark hull topped by twin funnels and two masts with fighting tops. Sailors gather on deck as the ensign flies astern.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a British warship with a dark hull, two funnels, and two masts, sitting on open water with a low shoreline, trees, and buildings behind it. A flag flies at the stern, and the plate is marked \"021115 - H.M.S. Australia\" and \"Detroit Photographic Co.\"",
   "fetched_at": "2026-12-08T07:01:18.619741+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
@@ -27,5 +27,14 @@
   "lng": null,
   "geo_precision": null,
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-cb26554ffd.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-cb26554ffd.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4pnhcnsvf2f",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4pnhcnsvf2f",
+      "at": "2026-12-15T14:20:01.411937+00:00",
+      "error": null
+    }
+  }
 }
