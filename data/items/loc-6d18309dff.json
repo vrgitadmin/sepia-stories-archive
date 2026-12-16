@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1942/washington-d-c-mr-venus-alsobrook-official-salva.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1942/washington-d-c-mr-venus-alsobrook-official-salva.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1942/washington-d-c-mr-venus-alsobrook-official-salva.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Washington, D.C., 1942: Venus Alsobrook, the government's official salvage collector, looks skyward with a pencil tucked into his cap and a badge pinned to his collar.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white, low-angle portrait of a Black man in a dark cap and wool jacket gazing upward against a pale sky, with a pencil tucked into the side of his cap and a small badge on his collar. A utility pole and bare trees appear in the background.",
   "fetched_at": "2026-12-08T07:01:47.764997+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Washington, D.C.",
   "country": "United States",
   "country_code": "US",
@@ -27,5 +27,14 @@
   "lng": -77.0363849,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-6d18309dff.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-6d18309dff.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4s5whjsr62c",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4s5whjsr62c",
+      "at": "2026-12-16T14:20:08.951265+00:00",
+      "error": null
+    }
+  }
 }
