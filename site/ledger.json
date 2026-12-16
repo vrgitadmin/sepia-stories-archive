@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T02:40:17.931010+00:00",
+  "generated_at": "2026-12-16T08:23:45.246278+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 47
+    "candidates": 29,
+    "captioned": 29,
+    "published": 48
   },
   "items": [
     {
@@ -886,6 +886,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4jylu5s2f24",
           "at": "2026-12-13T08:23:26.692436+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2133115787699474549",
+          "url": "https://x.com/SepiaStoriesHQ/status/2133115787699474549",
+          "at": "2026-12-16T08:23:30.059950+00:00",
+          "error": null
         }
       }
     },
@@ -1414,6 +1421,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "loc-4810596d7a",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4810596d7a.jpg",
+      "is_photo": true,
+      "title": "[Stretchers on a roadway in the Nidual River valley leading to the 3rd Marine Division Navy field hospital, which was the scene of a dawn attack by Japanese forces]",
+      "year": 1944,
+      "year_end": null,
+      "location": "asan, guam",
+      "city": "Asan",
+      "country": "Guam",
+      "country_code": "GU",
+      "lat": 13.4721533,
+      "lng": 144.7165731,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/94502126/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.webp",
+      "caption": "Asan, Guam, 1944: Two empty stretchers lie on a palm-lined road to a 3rd Marine Division Navy field hospital, struck by a Japanese dawn attack, as men walk toward its tents.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a dirt road through a palm-lined valley, with two empty stretchers and scattered debris in the foreground and what appear to be bodies lying beside the road. Several men in uniform walk toward tents in the distance, with a jeep parked at left.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4rjynqgmg2y",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4rjynqgmg2y",
+          "at": "2026-12-16T08:23:27.819982+00:00",
+          "error": null
         }
       }
     },
@@ -2490,31 +2530,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1897/trademark-registration-by-margareta-kazis-for-ha.webp",
       "caption": "1897, New York: Margareta Kazis trademarks HAREM for cigarettes of Oriental or Egyptian tobacco. No. 31,013, registered Dec. 21, claims use since 1890.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A trademark registration sheet with the word HAREM printed in large bold letters in the center. A small pasted clipping at upper left repeats the mark, and handwritten notes, witness signatures, and the proprietor's signature appear around the edges.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-4810596d7a",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4810596d7a.jpg",
-      "is_photo": true,
-      "title": "[Stretchers on a roadway in the Nidual River valley leading to the 3rd Marine Division Navy field hospital, which was the scene of a dawn attack by Japanese forces]",
-      "year": 1944,
-      "year_end": null,
-      "location": "asan, guam",
-      "city": "Asan",
-      "country": "Guam",
-      "country_code": "GU",
-      "lat": 13.4721533,
-      "lng": 144.7165731,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/94502126/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.webp",
-      "caption": "Asan, Guam, 1944: Two empty stretchers lie on a palm-lined road to a 3rd Marine Division Navy field hospital, struck by a Japanese dawn attack, as men walk toward its tents.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a dirt road through a palm-lined valley, with two empty stretchers and scattered debris in the foreground and what appear to be bodies lying beside the road. Several men in uniform walk toward tents in the distance, with a jeep parked at left.",
       "status": "captioned",
       "channels": null
     },
