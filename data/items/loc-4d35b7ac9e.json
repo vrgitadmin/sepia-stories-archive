@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1920/group-on-mayflower-10-2-20.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1920/group-on-mayflower-10-2-20.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1920/group-on-mayflower-10-2-20.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "October 2, 1920: a crowd in coats and feathered hats packs the deck of the Mayflower, gathered beneath a towering American flag, with the ship's wheel in the foreground.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a large group of men and women in overcoats and hats standing on a ship's deck beneath an American flag, with open water and a distant shoreline behind them and a ship's wheel in the foreground. The image has visible spotting and damage.",
   "fetched_at": "2026-12-08T07:01:48.859908+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "United States",
   "country_code": "US",
@@ -27,5 +27,14 @@
   "lng": -100.445882,
   "geo_precision": "country",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4d35b7ac9e.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4d35b7ac9e.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4ssjuc3lu2y",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4ssjuc3lu2y",
+      "at": "2026-12-16T20:28:54.810719+00:00",
+      "error": null
+    }
+  }
 }
