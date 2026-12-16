@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T08:23:45.246278+00:00",
+  "generated_at": "2026-12-16T14:20:26.196740+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 48
+    "candidates": 28,
+    "captioned": 28,
+    "published": 49
   },
   "items": [
     {
@@ -1684,6 +1684,39 @@
       }
     },
     {
+      "id": "loc-6d18309dff",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-6d18309dff.jpg",
+      "is_photo": true,
+      "title": "Washington, D.C. Mr. Venus Alsobrook, official salvage collector for the government",
+      "year": 1942,
+      "year_end": null,
+      "location": "washington d.c., washington (d.c.), united states, district of columbia",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017839555/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1942/washington-d-c-mr-venus-alsobrook-official-salva.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1942/washington-d-c-mr-venus-alsobrook-official-salva.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1942/washington-d-c-mr-venus-alsobrook-official-salva.webp",
+      "caption": "Washington, D.C., 1942: Venus Alsobrook, the government's official salvage collector, looks skyward with a pencil tucked into his cap and a badge pinned to his collar.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white, low-angle portrait of a Black man in a dark cap and wool jacket gazing upward against a pale sky, with a pencil tucked into the side of his cap and a small badge on his collar. A utility pole and bare trees appear in the background.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4s5whjsr62c",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4s5whjsr62c",
+          "at": "2026-12-16T14:20:08.951265+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-740e9eea63",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-740e9eea63.jpg",
       "is_photo": true,
@@ -2011,6 +2044,13 @@
           "post_id": "3n4kmjgzhow2o",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4kmjgzhow2o",
           "at": "2026-12-13T14:20:00.369937+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2133205549965529257",
+          "url": "https://x.com/SepiaStoriesHQ/status/2133205549965529257",
+          "at": "2026-12-16T14:20:11.062319+00:00",
           "error": null
         }
       }
@@ -2681,31 +2721,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1875/trademark-registration-by-mcbeth-bentel-margedan.webp",
       "caption": "1875: McBeth, Bentel & Margedant reregister their trademark \"The Universal Wood Worker,\" a printed slip pasted onto a page first stamped JUL 18 1871, signed per their attorneys.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "An aged cream-colored trademark registration form for McBeth, Bentel, & Margedant Wood Working Machinery, No. 2,715, registered July 18, 1871 and reregistered July 6, 1875. A small pasted label in the center reads \"The Universal Wood Worker,\" and handwritten witness and attorney signatures appear at the bottom.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-6d18309dff",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-6d18309dff.jpg",
-      "is_photo": true,
-      "title": "Washington, D.C. Mr. Venus Alsobrook, official salvage collector for the government",
-      "year": 1942,
-      "year_end": null,
-      "location": "washington d.c., washington (d.c.), united states, district of columbia",
-      "city": "Washington, D.C.",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.8950982,
-      "lng": -77.0363849,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017839555/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1942/washington-d-c-mr-venus-alsobrook-official-salva.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1942/washington-d-c-mr-venus-alsobrook-official-salva.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1942/washington-d-c-mr-venus-alsobrook-official-salva.webp",
-      "caption": "Washington, D.C., 1942: Venus Alsobrook, the government's official salvage collector, looks skyward with a pencil tucked into his cap and a badge pinned to his collar.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white, low-angle portrait of a Black man in a dark cap and wool jacket gazing upward against a pale sky, with a pencil tucked into the side of his cap and a small badge on his collar. A utility pole and bare trees appear in the background.",
       "status": "captioned",
       "channels": null
     },
