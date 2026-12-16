@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1944/stretchers-on-a-roadway-in-the-nidual-river-vall.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Asan, Guam, 1944: Two empty stretchers lie on a palm-lined road to a 3rd Marine Division Navy field hospital, struck by a Japanese dawn attack, as men walk toward its tents.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of a dirt road through a palm-lined valley, with two empty stretchers and scattered debris in the foreground and what appear to be bodies lying beside the road. Several men in uniform walk toward tents in the distance, with a jeep parked at left.",
   "fetched_at": "2026-12-08T07:01:45.420232+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Asan",
   "country": "Guam",
   "country_code": "GU",
@@ -27,5 +27,14 @@
   "lng": 144.7165731,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4810596d7a.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-4810596d7a.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4rjynqgmg2y",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4rjynqgmg2y",
+      "at": "2026-12-16T08:23:27.819982+00:00",
+      "error": null
+    }
+  }
 }
