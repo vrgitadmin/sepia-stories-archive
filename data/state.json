@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T08:23:55.450965+00:00",
+  "updated_at": "2026-12-17T14:20:03.678676+00:00",
   "candidates": [
     {
       "id": "commons-55b7f80506",
@@ -696,37 +696,6 @@
       "geo_precision": null,
       "is_photo": true,
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9206021ad7.jpg"
-    },
-    {
-      "id": "loc-93a035cf11",
-      "source": "loc",
-      "title": "[Department of Labor. A group of applicants for naturalization]",
-      "year": 1912,
-      "year_end": null,
-      "location": "united states",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/94507483/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c11000/3c11300/3c11344v.jpg#h=806&w=1024",
-      "width": 1024,
-      "height": 806,
-      "r2_key": "1912/department-of-labor-a-group-of-applicants-for-na.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1912/department-of-labor-a-group-of-applicants-for-na.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1912/department-of-labor-a-group-of-applicants-for-na.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1912/department-of-labor-a-group-of-applicants-for-na.webp",
-      "status": "captioned",
-      "caption": "United States, 1912: Applicants for U.S. citizenship gather on brick steps, a few in military uniform, two women in hats seated among the men in the front row.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white group portrait of about two dozen naturalization applicants, mostly men in suits and several in military uniforms, posed in tiered rows beside a brick wall, with two women in hats seated in the front row. A house with a porch is visible in the background.",
-      "fetched_at": "2026-12-09T02:18:35.188712+00:00",
-      "list": "candidates",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "is_photo": true,
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-93a035cf11.jpg"
     },
     {
       "id": "loc-9a30f78b71",
@@ -2091,6 +2060,13 @@
           "post_id": "3n4n4yirgiz2v",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4n4yirgiz2v",
           "at": "2026-12-14T14:20:05.190659+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2133567906436784609",
+          "url": "https://x.com/SepiaStoriesHQ/status/2133567906436784609",
+          "at": "2026-12-17T14:20:03.663846+00:00",
           "error": null
         }
       }
@@ -3560,6 +3536,46 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-93a035cf11",
+      "source": "loc",
+      "title": "[Department of Labor. A group of applicants for naturalization]",
+      "year": 1912,
+      "year_end": null,
+      "location": "united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/94507483/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c11000/3c11300/3c11344v.jpg#h=806&w=1024",
+      "width": 1024,
+      "height": 806,
+      "r2_key": "1912/department-of-labor-a-group-of-applicants-for-na.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1912/department-of-labor-a-group-of-applicants-for-na.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1912/department-of-labor-a-group-of-applicants-for-na.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1912/department-of-labor-a-group-of-applicants-for-na.webp",
+      "status": "published",
+      "caption": "United States, 1912: Applicants for U.S. citizenship gather on brick steps, a few in military uniform, two women in hats seated among the men in the front row.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white group portrait of about two dozen naturalization applicants, mostly men in suits and several in military uniforms, posed in tiered rows beside a brick wall, with two women in hats seated in the front row. A house with a porch is visible in the background.",
+      "fetched_at": "2026-12-09T02:18:35.188712+00:00",
+      "list": "published",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-93a035cf11.jpg",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4uof5c3zs2i",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4uof5c3zs2i",
+          "at": "2026-12-17T14:20:00.931663+00:00",
           "error": null
         }
       }
