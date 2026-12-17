@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T14:20:18.803189+00:00",
+  "generated_at": "2026-12-17T20:28:10.632686+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 52
+    "candidates": 27,
+    "captioned": 27,
+    "published": 53
   },
   "items": [
     {
@@ -813,6 +813,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4nrkb2lx52v",
           "at": "2026-12-14T20:27:55.834143+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2133660482401677444",
+          "url": "https://x.com/SepiaStoriesHQ/status/2133660482401677444",
+          "at": "2026-12-17T20:27:55.456508+00:00",
+          "error": null
         }
       }
     },
@@ -1155,6 +1162,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "loc-39384f6b7d",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-39384f6b7d.jpg",
+      "is_photo": true,
+      "title": "Organ, Old North Church [i.e. Christ Church], Boston, Mass.",
+      "year": 1910,
+      "year_end": null,
+      "location": "united states, massachusetts, boston",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016815619/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1910/organ-old-north-church-i-e-christ-church-boston-.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
+      "caption": "Boston, 1910: Carved wooden angels raise their trumpets beside the organ console in the gallery of Old North Church (Christ Church), keeping silent watch over the pipes.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a church gallery with a tall wooden organ case and rows of silver pipes above a two-manual console. Carved angel statues stand on pillars along a curtained balcony rail.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4vcwwe7po2r",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4vcwwe7po2r",
+          "at": "2026-12-17T20:27:52.432301+00:00",
+          "error": null
         }
       }
     },
@@ -2615,31 +2655,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
       "caption": "Richmond, Virginia, 1908: In Hollywood Cemetery, a marble angel sits on a rock at the Winnie Davis memorial, flowers in hand, gazing down at the flower-planted grave beside her.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photograph of a white stone statue of a winged angel seated on a rock atop an inscribed pedestal, looking down at a planted grave plot. A large tree, curving paths, lawns, and a hillside are in the background.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-39384f6b7d",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-39384f6b7d.jpg",
-      "is_photo": true,
-      "title": "Organ, Old North Church [i.e. Christ Church], Boston, Mass.",
-      "year": 1910,
-      "year_end": null,
-      "location": "united states, massachusetts, boston",
-      "city": "Boston",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 42.3588336,
-      "lng": -71.0578303,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016815619/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1910/organ-old-north-church-i-e-christ-church-boston-.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
-      "caption": "Boston, 1910: Carved wooden angels raise their trumpets beside the organ console in the gallery of Old North Church (Christ Church), keeping silent watch over the pipes.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a church gallery with a tall wooden organ case and rows of silver pipes above a two-manual console. Carved angel statues stand on pillars along a curtained balcony rail.",
       "status": "captioned",
       "channels": null
     },
