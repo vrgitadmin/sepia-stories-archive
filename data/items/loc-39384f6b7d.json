@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1910/organ-old-north-church-i-e-christ-church-boston-.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1910/organ-old-north-church-i-e-christ-church-boston-.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Boston, 1910: Carved wooden angels raise their trumpets beside the organ console in the gallery of Old North Church (Christ Church), keeping silent watch over the pipes.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a church gallery with a tall wooden organ case and rows of silver pipes above a two-manual console. Carved angel statues stand on pillars along a curtained balcony rail.",
   "fetched_at": "2026-12-09T02:18:36.336438+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Boston",
   "country": "United States",
   "country_code": "US",
@@ -27,5 +27,14 @@
   "lng": -71.0578303,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-39384f6b7d.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-39384f6b7d.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4vcwwe7po2r",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4vcwwe7po2r",
+      "at": "2026-12-17T20:27:52.432301+00:00",
+      "error": null
+    }
+  }
 }
