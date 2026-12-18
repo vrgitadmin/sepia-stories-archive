@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1898/church-of-nativity-interior.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1898/church-of-nativity-interior.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1898/church-of-nativity-interior.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Bethlehem, 1898: Inside the Church of the Nativity, shrouded chandeliers hang like giant teardrops as robed clergy keep watch and one sweeps the sunlit stone floor.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white interior view of the Church of the Nativity, with large cloth-covered chandeliers and oil lamps hanging on chains above a raised stone platform. Several clergymen in dark robes and tall hats stand on the platform as sunlight streams through the windows onto the floor.",
   "fetched_at": "2026-12-09T02:18:38.490478+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Bethlehem",
   "country": "Palestine",
   "country_code": "PS",
@@ -27,5 +27,14 @@
   "lng": 35.1859981,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-13ebf30b22.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-13ebf30b22.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4wkwouyiq2g",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4wkwouyiq2g",
+      "at": "2026-12-18T08:23:34.150421+00:00",
+      "error": null
+    }
+  }
 }
