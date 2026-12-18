@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T14:20:31.061434+00:00",
+  "generated_at": "2026-12-18T20:28:24.378768+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 55
+    "candidates": 27,
+    "captioned": 27,
+    "published": 56
   },
   "items": [
     {
@@ -2001,6 +2001,39 @@
       }
     },
     {
+      "id": "loc-9206021ad7",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9206021ad7.jpg",
+      "is_photo": true,
+      "title": "Stone, Mrs. M.F.",
+      "year": 1894,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016695575/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/stone-mrs-m-f.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/stone-mrs-m-f.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/stone-mrs-m-f.webp",
+      "caption": "1894: Mrs. M.F. Stone sits with a beaming, bare baby on her lap, her hand steadying the child as it grins at the camera, her dark dress set off by a crisp white collar.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white portrait of a woman with center-parted hair, a dark dress and a white collar, holding a smiling, unclothed baby seated on a white blanket on her lap. The image sits inside a rounded frame and is marked with many dark spots and scratches.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4xtgbwbgl24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4xtgbwbgl24",
+          "at": "2026-12-18T20:28:07.234420+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-93a035cf11",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-93a035cf11.jpg",
       "is_photo": true,
@@ -2317,6 +2350,13 @@
           "post_id": "3n4qbyumsxj2y",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4qbyumsxj2y",
           "at": "2026-12-15T20:27:45.291612+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2134022928526426446",
+          "url": "https://x.com/SepiaStoriesHQ/status/2134022928526426446",
+          "at": "2026-12-18T20:28:09.242912+00:00",
           "error": null
         }
       }
@@ -2986,31 +3026,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1897/trademark-registration-by-kurvem-dress-stay-comp.webp",
       "caption": "1897, Eau Claire, Wisconsin: Kurvem Dress Stay Company trademarks its corset-stay brand, \"KURVEM\" in white on a black banner. A clipping notes it was in use since Jan. 15, 1896.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A printed trademark registration sheet headed \"Trade-Mark. Kurvem Dress Stay Company. Dress Stays. No. 30,897. Registered Nov. 23, 1897,\" with the word KURVEM in white letters on a black banner at the center and a small pasted clipping circled in red above it. Handwritten notes run along the margins, and the bottom carries the signatures of two witnesses and the company's attorney.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-9206021ad7",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9206021ad7.jpg",
-      "is_photo": true,
-      "title": "Stone, Mrs. M.F.",
-      "year": 1894,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016695575/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/stone-mrs-m-f.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/stone-mrs-m-f.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/stone-mrs-m-f.webp",
-      "caption": "1894: Mrs. M.F. Stone sits with a beaming, bare baby on her lap, her hand steadying the child as it grins at the camera, her dark dress set off by a crisp white collar.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white portrait of a woman with center-parted hair, a dark dress and a white collar, holding a smiling, unclothed baby seated on a white blanket on her lap. The image sits inside a rounded frame and is marked with many dark spots and scratches.",
       "status": "captioned",
       "channels": null
     },
