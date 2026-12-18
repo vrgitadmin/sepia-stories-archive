@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T14:20:31.115341+00:00",
+  "updated_at": "2026-12-18T20:28:09.248989+00:00",
   "candidates": [
     {
       "id": "commons-55b7f80506",
@@ -632,37 +632,6 @@
       "lng": -91.4984941,
       "geo_precision": "city",
       "is_photo": false
-    },
-    {
-      "id": "loc-9206021ad7",
-      "source": "loc",
-      "title": "Stone, Mrs. M.F.",
-      "year": 1894,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016695575/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/bellcm/08100/08136v.jpg#h=1024&w=742",
-      "width": 742,
-      "height": 1024,
-      "r2_key": "1894/stone-mrs-m-f.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/stone-mrs-m-f.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/stone-mrs-m-f.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/stone-mrs-m-f.webp",
-      "status": "captioned",
-      "caption": "1894: Mrs. M.F. Stone sits with a beaming, bare baby on her lap, her hand steadying the child as it grins at the camera, her dark dress set off by a crisp white collar.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white portrait of a woman with center-parted hair, a dark dress and a white collar, holding a smiling, unclothed baby seated on a white blanket on her lap. The image sits inside a rounded frame and is marked with many dark spots and scratches.",
-      "fetched_at": "2026-12-09T02:18:41.450616+00:00",
-      "list": "candidates",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "is_photo": true,
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9206021ad7.jpg"
     },
     {
       "id": "loc-9a30f78b71",
@@ -3557,6 +3526,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4qbyumsxj2y",
           "at": "2026-12-15T20:27:45.291612+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2134022928526426446",
+          "url": "https://x.com/SepiaStoriesHQ/status/2134022928526426446",
+          "at": "2026-12-18T20:28:09.242912+00:00",
+          "error": null
         }
       }
     },
@@ -3714,6 +3690,46 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-9206021ad7",
+      "source": "loc",
+      "title": "Stone, Mrs. M.F.",
+      "year": 1894,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016695575/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/bellcm/08100/08136v.jpg#h=1024&w=742",
+      "width": 742,
+      "height": 1024,
+      "r2_key": "1894/stone-mrs-m-f.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1894/stone-mrs-m-f.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1894/stone-mrs-m-f.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1894/stone-mrs-m-f.webp",
+      "status": "published",
+      "caption": "1894: Mrs. M.F. Stone sits with a beaming, bare baby on her lap, her hand steadying the child as it grins at the camera, her dark dress set off by a crisp white collar.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white portrait of a woman with center-parted hair, a dark dress and a white collar, holding a smiling, unclothed baby seated on a white blanket on her lap. The image sits inside a rounded frame and is marked with many dark spots and scratches.",
+      "fetched_at": "2026-12-09T02:18:41.450616+00:00",
+      "list": "published",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-9206021ad7.jpg",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4xtgbwbgl24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4xtgbwbgl24",
+          "at": "2026-12-18T20:28:07.234420+00:00",
           "error": null
         }
       }
