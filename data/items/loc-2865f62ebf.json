@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/st-regis-hotel-royal-suite.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/st-regis-hotel-royal-suite.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/st-regis-hotel-royal-suite.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "New York, c. 1900: the St. Regis Hotel's Royal Suite, where tapestry-covered settees and chairs surround a carved marble-topped table and an ornate piano stands by the window.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a lavish hotel sitting room with paneled, brocade-covered walls, a crystal chandelier, upholstered Louis XVI-style sofa and armchairs, a carved marble-topped table with a vase, a fireplace with mirror and candelabra, and a decorated upright piano near curtained windows.",
   "fetched_at": "2026-12-10T02:17:37.762018+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "New York",
   "country": "United States",
   "country_code": "US",
@@ -27,5 +27,14 @@
   "lng": -74.0060152,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2865f62ebf.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2865f62ebf.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n52dupdsq72q",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n52dupdsq72q",
+      "at": "2026-12-19T20:27:50.343041+00:00",
+      "error": null
+    }
+  }
 }
