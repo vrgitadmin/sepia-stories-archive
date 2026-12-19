@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T02:49:24.545796+00:00",
+  "generated_at": "2026-12-19T08:23:51.813049+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 56
+    "candidates": 29,
+    "captioned": 29,
+    "published": 57
   },
   "items": [
     {
@@ -1534,6 +1534,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4rjynqgmg2y",
           "at": "2026-12-16T08:23:27.819982+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2134202978533859435",
+          "url": "https://x.com/SepiaStoriesHQ/status/2134202978533859435",
+          "at": "2026-12-19T08:23:36.616708+00:00",
+          "error": null
         }
       }
     },
@@ -2277,6 +2284,39 @@
           "post_id": "2133930345829478725",
           "url": "https://x.com/SepiaStoriesHQ/status/2133930345829478725",
           "at": "2026-12-18T14:20:15.896208+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-d13ef30326",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-d13ef30326.jpg",
+      "is_photo": true,
+      "title": "Bolivia Conference Committee",
+      "year": 1920,
+      "year_end": null,
+      "location": "united states, washington d.c., district of columbia, washington (d.c.)",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016870865/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1920/bolivia-conference-committee.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1920/bolivia-conference-committee.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1920/bolivia-conference-committee.webp",
+      "caption": "Washington, D.C., 1920: the Bolivia Conference Committee poses in an office whose glass door reads 'Bureau of Ordnance 3245' in reverse. A wall fan hangs behind them.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of fifteen men in suits, six seated in front and nine standing behind, in an office with a wall-mounted fan, a map, and a glass door lettered 'Bureau of Ordnance.' The right edge of the image shows damage to the original plate.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n4z3fmdoxr2b",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4z3fmdoxr2b",
+          "at": "2026-12-19T08:23:34.099907+00:00",
           "error": null
         }
       }
@@ -3227,31 +3267,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.webp",
       "caption": "1940, Aroostook County, Maine: seed potatoes heaped wall to wall in a Woodman Potato Company bin, 11 miles north of Caribou, waiting out winter for spring planting.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photograph of a large storage bin filled with thousands of seed potatoes piled across the floor, with wooden plank walls and posts in the upper right corner.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-d13ef30326",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-d13ef30326.jpg",
-      "is_photo": true,
-      "title": "Bolivia Conference Committee",
-      "year": 1920,
-      "year_end": null,
-      "location": "united states, washington d.c., district of columbia, washington (d.c.)",
-      "city": "Washington, D.C.",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.8950982,
-      "lng": -77.0363849,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016870865/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1920/bolivia-conference-committee.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1920/bolivia-conference-committee.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1920/bolivia-conference-committee.webp",
-      "caption": "Washington, D.C., 1920: the Bolivia Conference Committee poses in an office whose glass door reads 'Bureau of Ordnance 3245' in reverse. A wall fan hangs behind them.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of fifteen men in suits, six seated in front and nine standing behind, in an office with a wall-mounted fan, a map, and a glass door lettered 'Bureau of Ordnance.' The right edge of the image shows damage to the original plate.",
       "status": "captioned",
       "channels": null
     },
