@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1920/bolivia-conference-committee.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1920/bolivia-conference-committee.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1920/bolivia-conference-committee.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Washington, D.C., 1920: the Bolivia Conference Committee poses in an office whose glass door reads 'Bureau of Ordnance 3245' in reverse. A wall fan hangs behind them.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of fifteen men in suits, six seated in front and nine standing behind, in an office with a wall-mounted fan, a map, and a glass door lettered 'Bureau of Ordnance.' The right edge of the image shows damage to the original plate.",
   "fetched_at": "2026-12-09T02:18:42.691418+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Washington, D.C.",
   "country": "United States",
   "country_code": "US",
@@ -27,5 +27,14 @@
   "lng": -77.0363849,
   "geo_precision": "city",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-d13ef30326.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-d13ef30326.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4z3fmdoxr2b",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4z3fmdoxr2b",
+      "at": "2026-12-19T08:23:34.099907+00:00",
+      "error": null
+    }
+  }
 }
