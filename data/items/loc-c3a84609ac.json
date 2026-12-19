@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/seed-potatoes-in-a-storage-bin-at-the-woodman-po.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1940, Aroostook County, Maine: seed potatoes heaped wall to wall in a Woodman Potato Company bin, 11 miles north of Caribou, waiting out winter for spring planting.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a large storage bin filled with thousands of seed potatoes piled across the floor, with wooden plank walls and posts in the upper right corner.",
   "fetched_at": "2026-12-10T02:17:36.525394+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "United States",
   "country_code": "US",
@@ -27,5 +27,14 @@
   "lng": -100.445882,
   "geo_precision": "country",
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c3a84609ac.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-c3a84609ac.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n4zpd2ijzp2b",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4zpd2ijzp2b",
+      "at": "2026-12-19T14:20:03.172487+00:00",
+      "error": null
+    }
+  }
 }
