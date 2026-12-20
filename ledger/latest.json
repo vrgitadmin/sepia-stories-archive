@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T14:20:26.320166+00:00",
+  "generated_at": "2026-12-20T20:28:06.648634+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 61
+    "candidates": 27,
+    "captioned": 27,
+    "published": 62
   },
   "items": [
     {
@@ -1207,6 +1207,39 @@
       }
     },
     {
+      "id": "loc-2b18c8a58b",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Winnie Davis memorial, Hollywood [Cemetery], Richmond, Va.",
+      "year": 1908,
+      "year_end": null,
+      "location": "virginia, united states, richmond",
+      "city": "Richmond",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 37.5385087,
+      "lng": -77.43428,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016814706/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/winnie-davis-memorial-hollywood-cemetery-richmon.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
+      "caption": "Richmond, Virginia, 1908: In Hollywood Cemetery, a marble angel sits on a rock at the Winnie Davis memorial, flowers in hand, gazing down at the flower-planted grave beside her.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a white stone statue of a winged angel seated on a rock atop an inscribed pedestal, looking down at a planted grave plot. A large tree, curving paths, lawns, and a hillside are in the background.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n54udlq6bn24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n54udlq6bn24",
+          "at": "2026-12-20T20:27:49.149744+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-2cdb73eb7f",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2cdb73eb7f.jpg",
       "is_photo": true,
@@ -1326,6 +1359,13 @@
           "post_id": "3n4vcwwe7po2r",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4vcwwe7po2r",
           "at": "2026-12-17T20:27:52.432301+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2134747629313540306",
+          "url": "https://x.com/SepiaStoriesHQ/status/2134747629313540306",
+          "at": "2026-12-20T20:27:51.451055+00:00",
           "error": null
         }
       }
@@ -2875,31 +2915,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/family-living-in-this-converted-trailer-owned-on.webp",
       "caption": "Near Whitestone, South Carolina, 1941: beside their converted trailer, a family packs a truck to leave the Camp Croft area for rented land with no house.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white photo of a converted trailer with a screened porch and brick chimney on a dirt lot, with a woman in a plaid coat walking toward a truck loaded with furniture and an old car parked beside it. A small cinderblock shed stands to the left, and an eroded dirt bank fills the foreground.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-2b18c8a58b",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Winnie Davis memorial, Hollywood [Cemetery], Richmond, Va.",
-      "year": 1908,
-      "year_end": null,
-      "location": "virginia, united states, richmond",
-      "city": "Richmond",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 37.5385087,
-      "lng": -77.43428,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016814706/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/winnie-davis-memorial-hollywood-cemetery-richmon.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
-      "caption": "Richmond, Virginia, 1908: In Hollywood Cemetery, a marble angel sits on a rock at the Winnie Davis memorial, flowers in hand, gazing down at the flower-planted grave beside her.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a white stone statue of a winged angel seated on a rock atop an inscribed pedestal, looking down at a planted grave plot. A large tree, curving paths, lawns, and a hillside are in the background.",
       "status": "captioned",
       "channels": null
     },

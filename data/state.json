@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T20:27:51.483650+00:00",
+  "updated_at": "2026-12-20T20:28:06.717211+00:00",
   "candidates": [
     {
       "id": "commons-55b7f80506",
@@ -2248,6 +2248,45 @@
       }
     },
     {
+      "id": "loc-2b18c8a58b",
+      "source": "loc",
+      "title": "Winnie Davis memorial, Hollywood [Cemetery], Richmond, Va.",
+      "year": 1908,
+      "year_end": null,
+      "location": "virginia, united states, richmond",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016814706/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23000/4a23049v.jpg#h=1024&w=810",
+      "width": 810,
+      "height": 1024,
+      "r2_key": "1908/winnie-davis-memorial-hollywood-cemetery-richmon.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/winnie-davis-memorial-hollywood-cemetery-richmon.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
+      "status": "published",
+      "caption": "Richmond, Virginia, 1908: In Hollywood Cemetery, a marble angel sits on a rock at the Winnie Davis memorial, flowers in hand, gazing down at the flower-planted grave beside her.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a white stone statue of a winged angel seated on a rock atop an inscribed pedestal, looking down at a planted grave plot. A large tree, curving paths, lawns, and a hillside are in the background.",
+      "fetched_at": "2026-12-14T02:17:29.303635+00:00",
+      "list": "published",
+      "city": "Richmond",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 37.5385087,
+      "lng": -77.43428,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n54udlq6bn24",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n54udlq6bn24",
+          "at": "2026-12-20T20:27:49.149744+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-2cdb73eb7f",
       "source": "loc",
       "title": "Mr. Addison Southard, 10/7/22",
@@ -3968,45 +4007,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-2b18c8a58b",
-      "source": "loc",
-      "title": "Winnie Davis memorial, Hollywood [Cemetery], Richmond, Va.",
-      "year": 1908,
-      "year_end": null,
-      "location": "virginia, united states, richmond",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016814706/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23000/4a23049v.jpg#h=1024&w=810",
-      "width": 810,
-      "height": 1024,
-      "r2_key": "1908/winnie-davis-memorial-hollywood-cemetery-richmon.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/winnie-davis-memorial-hollywood-cemetery-richmon.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
-      "status": "published",
-      "caption": "Richmond, Virginia, 1908: In Hollywood Cemetery, a marble angel sits on a rock at the Winnie Davis memorial, flowers in hand, gazing down at the flower-planted grave beside her.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a white stone statue of a winged angel seated on a rock atop an inscribed pedestal, looking down at a planted grave plot. A large tree, curving paths, lawns, and a hillside are in the background.",
-      "fetched_at": "2026-12-14T02:17:29.303635+00:00",
-      "list": "published",
-      "city": "Richmond",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 37.5385087,
-      "lng": -77.43428,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n54udlq6bn24",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n54udlq6bn24",
-          "at": "2026-12-20T20:27:49.149744+00:00",
           "error": null
         }
       }
