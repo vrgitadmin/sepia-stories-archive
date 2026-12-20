@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/atty-gen-stone-with-members-of-supreme-court-cal.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/atty-gen-stone-with-members-of-supreme-court-cal.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/atty-gen-stone-with-members-of-supreme-court-cal.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Washington, D.C., 1924: Attorney General Stone and Supreme Court justices line up at the White House to call on President Coolidge. At right, one man tips his top hat.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of about a dozen men in dark formal suits, several holding top hats and canes, standing in a row before an ornate doorway with a fanlight window at the White House. At right, one man raises his top hat from his head.",
   "fetched_at": "2026-12-13T02:17:34.464783+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Washington",
   "country": "United States",
   "country_code": "US",
   "lat": 38.8950982,
   "lng": -77.0363849,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n547s5atsi2g",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n547s5atsi2g",
+      "at": "2026-12-20T14:20:08.634386+00:00",
+      "error": null
+    }
+  }
 }
