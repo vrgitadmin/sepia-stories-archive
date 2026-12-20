@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/row-of-houses-on-charlton-street-savannah-georgi.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/row-of-houses-on-charlton-street-savannah-georgi.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/row-of-houses-on-charlton-street-savannah-georgi.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Savannah, Georgia, 1941: On Charlton Street, twin staircases flank a small balcony where someone keeps a neat row of potted plants in the sun, above peeling stucco walls.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a row of attached stucco townhouses with bay windows and ornate cornices. Two wooden staircases with turned balusters lead to raised entrances on either side of a small balcony lined with potted plants.",
   "fetched_at": "2026-12-13T02:17:33.234336+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Savannah",
   "country": "United States",
   "country_code": "US",
   "lat": 32.0790074,
   "lng": -81.0921335,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n53lugjugd2b",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n53lugjugd2b",
+      "at": "2026-12-20T08:23:30.676967+00:00",
+      "error": null
+    }
+  }
 }
