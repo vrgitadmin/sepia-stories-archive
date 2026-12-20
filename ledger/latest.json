@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T02:51:21.181378+00:00",
+  "generated_at": "2026-12-20T08:23:48.204674+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 59
+    "candidates": 29,
+    "captioned": 29,
+    "published": 60
   },
   "items": [
     {
@@ -819,6 +819,39 @@
           "post_id": "2133660482401677444",
           "url": "https://x.com/SepiaStoriesHQ/status/2133660482401677444",
           "at": "2026-12-17T20:27:55.456508+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-06c449434f",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Row of houses on Charlton Street, Savannah, Georgia",
+      "year": 1941,
+      "year_end": null,
+      "location": "georgia, united states, savannah, chatham county",
+      "city": "Savannah",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 32.0790074,
+      "lng": -81.0921335,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017794156/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/row-of-houses-on-charlton-street-savannah-georgi.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/row-of-houses-on-charlton-street-savannah-georgi.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/row-of-houses-on-charlton-street-savannah-georgi.webp",
+      "caption": "Savannah, Georgia, 1941: On Charlton Street, twin staircases flank a small balcony where someone keeps a neat row of potted plants in the sun, above peeling stucco walls.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of a row of attached stucco townhouses with bay windows and ornate cornices. Two wooden staircases with turned balusters lead to raised entrances on either side of a small balcony lined with potted plants.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n53lugjugd2b",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n53lugjugd2b",
+          "at": "2026-12-20T08:23:30.676967+00:00",
           "error": null
         }
       }
@@ -2241,6 +2274,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4u2hv3ur32v",
           "at": "2026-12-17T08:23:38.127600+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2134565351266386227",
+          "url": "https://x.com/SepiaStoriesHQ/status/2134565351266386227",
+          "at": "2026-12-20T08:23:32.999699+00:00",
+          "error": null
         }
       }
     },
@@ -2720,31 +2760,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1877/trademark-registration-by-j-v-farwell-co-for-alb.webp",
       "caption": "In 1877, J. V. Farwell & Co. registered this trademark for Albany Mills cotton-flannel, stamping it with an engraving of a shaggy bison — No. 5,179, registered Sept. 25.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A printed 1877 trademark document for J. V. Farwell & Co. cotton-flannel, featuring an engraved bison above ornate lettering reading \"Albany E Mills,\" stamped \"Trade Mark Dry Goods.\"",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-06c449434f",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Row of houses on Charlton Street, Savannah, Georgia",
-      "year": 1941,
-      "year_end": null,
-      "location": "georgia, united states, savannah, chatham county",
-      "city": "Savannah",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 32.0790074,
-      "lng": -81.0921335,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017794156/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/row-of-houses-on-charlton-street-savannah-georgi.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/row-of-houses-on-charlton-street-savannah-georgi.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/row-of-houses-on-charlton-street-savannah-georgi.webp",
-      "caption": "Savannah, Georgia, 1941: On Charlton Street, twin staircases flank a small balcony where someone keeps a neat row of potted plants in the sun, above peeling stucco walls.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of a row of attached stucco townhouses with bay windows and ornate cornices. Two wooden staircases with turned balusters lead to raised entrances on either side of a small balcony lined with potted plants.",
       "status": "captioned",
       "channels": null
     },
