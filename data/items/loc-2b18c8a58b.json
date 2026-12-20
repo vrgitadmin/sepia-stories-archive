@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1908/winnie-davis-memorial-hollywood-cemetery-richmon.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1908/winnie-davis-memorial-hollywood-cemetery-richmon.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Richmond, Virginia, 1908: In Hollywood Cemetery, a marble angel sits on a rock at the Winnie Davis memorial, flowers in hand, gazing down at the flower-planted grave beside her.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a white stone statue of a winged angel seated on a rock atop an inscribed pedestal, looking down at a planted grave plot. A large tree, curving paths, lawns, and a hillside are in the background.",
   "fetched_at": "2026-12-14T02:17:29.303635+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Richmond",
   "country": "United States",
   "country_code": "US",
   "lat": 37.5385087,
   "lng": -77.43428,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n54udlq6bn24",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n54udlq6bn24",
+      "at": "2026-12-20T20:27:49.149744+00:00",
+      "error": null
+    }
+  }
 }
