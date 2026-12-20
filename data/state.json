@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T14:20:11.165331+00:00",
+  "updated_at": "2026-12-20T14:20:26.372409+00:00",
   "candidates": [
     {
       "id": "commons-55b7f80506",
@@ -2105,6 +2105,45 @@
       "is_photo": true
     },
     {
+      "id": "loc-195f1ab026",
+      "source": "loc",
+      "title": "Atty. Gen. Stone with members of Supreme Court call on Pres. Coolidge, [10/6/24]",
+      "year": 1924,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016849568/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/26200/26234v.jpg#h=740&w=1024",
+      "width": 1024,
+      "height": 740,
+      "r2_key": "1924/atty-gen-stone-with-members-of-supreme-court-cal.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/atty-gen-stone-with-members-of-supreme-court-cal.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/atty-gen-stone-with-members-of-supreme-court-cal.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/atty-gen-stone-with-members-of-supreme-court-cal.webp",
+      "status": "published",
+      "caption": "Washington, D.C., 1924: Attorney General Stone and Supreme Court justices line up at the White House to call on President Coolidge. At right, one man tips his top hat.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of about a dozen men in dark formal suits, several holding top hats and canes, standing in a row before an ornate doorway with a fanlight window at the White House. At right, one man raises his top hat from his head.",
+      "fetched_at": "2026-12-13T02:17:34.464783+00:00",
+      "list": "published",
+      "city": "Washington",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n547s5atsi2g",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n547s5atsi2g",
+          "at": "2026-12-20T14:20:08.634386+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-1c962d4a11",
       "source": "loc",
       "title": "Base Hospital 41. Saint Denis. The Red Cross Lady distributes fruits to the hungry boys. That the fruit, this AMERICAN RED CROSS lady is distributing to the hungry boys at Base Hospital No 41 St-Denis, is welcome is quite evident by the expressions of their faces",
@@ -3952,45 +3991,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-195f1ab026",
-      "source": "loc",
-      "title": "Atty. Gen. Stone with members of Supreme Court call on Pres. Coolidge, [10/6/24]",
-      "year": 1924,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016849568/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/26200/26234v.jpg#h=740&w=1024",
-      "width": 1024,
-      "height": 740,
-      "r2_key": "1924/atty-gen-stone-with-members-of-supreme-court-cal.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/atty-gen-stone-with-members-of-supreme-court-cal.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/atty-gen-stone-with-members-of-supreme-court-cal.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/atty-gen-stone-with-members-of-supreme-court-cal.webp",
-      "status": "published",
-      "caption": "Washington, D.C., 1924: Attorney General Stone and Supreme Court justices line up at the White House to call on President Coolidge. At right, one man tips his top hat.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of about a dozen men in dark formal suits, several holding top hats and canes, standing in a row before an ornate doorway with a fanlight window at the White House. At right, one man raises his top hat from his head.",
-      "fetched_at": "2026-12-13T02:17:34.464783+00:00",
-      "list": "published",
-      "city": "Washington",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.8950982,
-      "lng": -77.0363849,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n547s5atsi2g",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n547s5atsi2g",
-          "at": "2026-12-20T14:20:08.634386+00:00",
           "error": null
         }
       }
