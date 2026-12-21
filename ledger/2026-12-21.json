@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T14:20:22.490496+00:00",
+  "generated_at": "2026-12-21T20:28:06.985551+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 64
+    "candidates": 27,
+    "captioned": 27,
+    "published": 65
   },
   "items": [
     {
@@ -245,6 +245,39 @@
           "post_id": "3n56qawsh3k2o",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n56qawsh3k2o",
           "at": "2026-12-21T14:20:04.548091+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "commons-60d8553367",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Exterior view of the Fischer Vaudeville Theater (now City Hall), between Main Street and Spring Street, ca.1905 (CHS-5124)",
+      "year": 1905,
+      "year_end": 1905,
+      "location": "",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 34.0536923,
+      "lng": -118.2427676,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Fischer_Vaudeville_Theater_(now_City_Hall),_between_Main_Street_and_Spring_Street,_ca.1905_(CHS-5124).jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-fischer-vaudeville-theater-.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-fischer-vaudeville-theater-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-fischer-vaudeville-theater-.webp",
+      "caption": "Los Angeles, ca. 1905: Fischer's Theatre promised vaudeville for 10 and 20 cents, and its sidewalk poster billed \"A Warm Reception,\" a \"screaming farce\" for Monday, Sept. 11. City Hall stands here now.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photo of the ornate two-story front of Fischer's Theatre, with a large arched window section, a striped awning, and a rooftop sign reading \"Vaudeville 10 & 20.\" A tall poster stand on the sidewalk advertises the farce \"A Warm Reception.\"",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n57esiplsi2y",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n57esiplsi2y",
+          "at": "2026-12-21T20:27:48.704347+00:00",
           "error": null
         }
       }
@@ -2270,6 +2303,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4xtgbwbgl24",
           "at": "2026-12-18T20:28:07.234420+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2135110018529694121",
+          "url": "https://x.com/SepiaStoriesHQ/status/2135110018529694121",
+          "at": "2026-12-21T20:27:51.818429+00:00",
+          "error": null
         }
       }
     },
@@ -2822,31 +2862,6 @@
           "error": null
         }
       }
-    },
-    {
-      "id": "commons-60d8553367",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Exterior view of the Fischer Vaudeville Theater (now City Hall), between Main Street and Spring Street, ca.1905 (CHS-5124)",
-      "year": 1905,
-      "year_end": 1905,
-      "location": "",
-      "city": "Los Angeles",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 34.0536923,
-      "lng": -118.2427676,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Fischer_Vaudeville_Theater_(now_City_Hall),_between_Main_Street_and_Spring_Street,_ca.1905_(CHS-5124).jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-fischer-vaudeville-theater-.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-fischer-vaudeville-theater-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-fischer-vaudeville-theater-.webp",
-      "caption": "Los Angeles, ca. 1905: Fischer's Theatre promised vaudeville for 10 and 20 cents, and its sidewalk poster billed \"A Warm Reception,\" a \"screaming farce\" for Monday, Sept. 11. City Hall stands here now.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photo of the ornate two-story front of Fischer's Theatre, with a large arched window section, a striped awning, and a rooftop sign reading \"Vaudeville 10 & 20.\" A tall poster stand on the sidewalk advertises the farce \"A Warm Reception.\"",
-      "status": "captioned",
-      "channels": null
     },
     {
       "id": "commons-f324053e40",
