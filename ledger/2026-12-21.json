@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T03:00:26.232483+00:00",
+  "generated_at": "2026-12-21T08:23:48.182869+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 62
+    "candidates": 29,
+    "captioned": 29,
+    "published": 63
   },
   "items": [
     {
@@ -1016,6 +1016,46 @@
           "post_id": "3n4wkwouyiq2g",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4wkwouyiq2g",
           "at": "2026-12-18T08:23:34.150421+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2134927739425890378",
+          "url": "https://x.com/SepiaStoriesHQ/status/2134927739425890378",
+          "at": "2026-12-21T08:23:33.032042+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-163b315a25",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Family living in this converted trailer owned one acre of land adjoining their house. They are moving out of the Camp Croft area to a place which they have rented where there is no house. Near Whitestone, South Carolina region",
+      "year": 1941,
+      "year_end": null,
+      "location": "united states, south carolina, whitestone, spartanburg county",
+      "city": "Whitestone",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7945457,
+      "lng": -73.8184674,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017794040/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/family-living-in-this-converted-trailer-owned-on.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/family-living-in-this-converted-trailer-owned-on.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/family-living-in-this-converted-trailer-owned-on.webp",
+      "caption": "Near Whitestone, South Carolina, 1941: beside their converted trailer, a family packs a truck to leave the Camp Croft area for rented land with no house.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photo of a converted trailer with a screened porch and brick chimney on a dirt lot, with a woman in a plaid coat walking toward a truck loaded with furniture and an old car parked beside it. A small cinderblock shed stands to the left, and an eroded dirt bank fills the foreground.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n564dd7fbm2v",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n564dd7fbm2v",
+          "at": "2026-12-21T08:23:29.875672+00:00",
           "error": null
         }
       }
@@ -2890,31 +2930,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1899/julia-arthur.webp",
       "caption": "1899: Actress Julia Arthur looks into the distance in profile, a jeweled band in her dark curls, framed by a gilded medallion on this crimson theatrical poster.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A color lithograph poster with a red background showing a circular portrait of a dark-haired woman in profile wearing a beaded headband and a pale draped garment, surrounded by ornate gold scrollwork. The name \"Julia Arthur\" is written in white script below.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-163b315a25",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Family living in this converted trailer owned one acre of land adjoining their house. They are moving out of the Camp Croft area to a place which they have rented where there is no house. Near Whitestone, South Carolina region",
-      "year": 1941,
-      "year_end": null,
-      "location": "united states, south carolina, whitestone, spartanburg county",
-      "city": "Whitestone",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.7945457,
-      "lng": -73.8184674,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017794040/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/family-living-in-this-converted-trailer-owned-on.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/family-living-in-this-converted-trailer-owned-on.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/family-living-in-this-converted-trailer-owned-on.webp",
-      "caption": "Near Whitestone, South Carolina, 1941: beside their converted trailer, a family packs a truck to leave the Camp Croft area for rented land with no house.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photo of a converted trailer with a screened porch and brick chimney on a dirt lot, with a woman in a plaid coat walking toward a truck loaded with furniture and an old car parked beside it. A small cinderblock shed stands to the left, and an eroded dirt bank fills the foreground.",
       "status": "captioned",
       "channels": null
     },
