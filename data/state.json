@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T20:28:06.717211+00:00",
+  "updated_at": "2026-12-21T03:00:11.101024+00:00",
   "candidates": [
     {
       "id": "commons-55b7f80506",
@@ -243,7 +243,8 @@
       "lat": 31.3970365,
       "lng": -94.1751389,
       "geo_precision": "city",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2f38d3d2f7.jpg"
     },
     {
       "id": "loc-40e89db4ff",
@@ -721,6 +722,36 @@
       "is_photo": false
     },
     {
+      "id": "loc-adbf645111",
+      "source": "loc",
+      "title": "Winslow & Borah, 11/23/22",
+      "year": 1922,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016846953/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/23500/23575v.jpg#h=735&w=1024",
+      "width": 1024,
+      "height": 735,
+      "r2_key": "1922/winslow-borah-11-23-22.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/winslow-borah-11-23-22.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/winslow-borah-11-23-22.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/winslow-borah-11-23-22.webp",
+      "status": "captioned",
+      "caption": "1922: Senator William Borah, right, clutches a stack of newspapers as he walks with Winslow past a columned building—two men in hats deep in the day's headlines.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of two men in overcoats and hats standing outdoors; the older man has a white beard, and the other holds folded newspapers. Chemical staining marks the negative.",
+      "fetched_at": "2026-12-21T02:17:47.931424+00:00",
+      "list": "candidates",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true
+    },
+    {
       "id": "loc-b202a143c5",
       "source": "loc",
       "title": "[Trademark registration by B. Bates for \"Tonic Beer\" brand Beer]",
@@ -811,6 +842,36 @@
       "is_photo": true
     },
     {
+      "id": "loc-e1b570d676",
+      "source": "loc",
+      "title": "Washing facilities in farmhouse of southern South Dakota",
+      "year": 1937,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017781037/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b20000/8b20100/8b20156v.jpg#h=1024&w=786",
+      "width": 786,
+      "height": 1024,
+      "r2_key": "1937/washing-facilities-in-farmhouse-of-southern-sout.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/washing-facilities-in-farmhouse-of-southern-sout.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/washing-facilities-in-farmhouse-of-southern-sout.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/washing-facilities-in-farmhouse-of-southern-sout.webp",
+      "status": "captioned",
+      "caption": "1937, southern South Dakota: a farm family's wash corner—a basin on slender iron legs, a small mirror, and a calendar under signs made from old flour sacks. Homesteader walls papered with product labels tell their own story.\nSource: Library of Congress, Prints & Photographs…",
+      "alt_text": "A rustic farmhouse washing area with a metal washstand and basin, a small wall mirror, a paper calendar, and towel holders against walls covered in printed advertising paper, with a covered chamber pot on the floor.",
+      "fetched_at": "2026-12-21T02:17:46.919184+00:00",
+      "list": "candidates",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "is_photo": true
+    },
+    {
       "id": "loc-e4ec7f2c5c",
       "source": "loc",
       "title": "Looking over the day's orders in a commission house adjacent to the large fruit and vegetable market in San Antonio, Texas",
@@ -837,6 +898,36 @@
       "country_code": "US",
       "lat": 29.4246002,
       "lng": -98.4951405,
+      "geo_precision": "city",
+      "is_photo": true
+    },
+    {
+      "id": "loc-e8c04e78ab",
+      "source": "loc",
+      "title": "St. Paul's Episcopal Church, Cleveland, O[hio]",
+      "year": 1901,
+      "year_end": null,
+      "location": "cleveland, ohio, united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016808434/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a08000/4a08500/4a08599v.jpg#h=1024&w=809",
+      "width": 809,
+      "height": 1024,
+      "r2_key": "1901/st-paul-s-episcopal-church-cleveland-o-hio.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1901/st-paul-s-episcopal-church-cleveland-o-hio.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1901/st-paul-s-episcopal-church-cleveland-o-hio.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1901/st-paul-s-episcopal-church-cleveland-o-hio.webp",
+      "status": "captioned",
+      "caption": "1901, Cleveland, Ohio — St. Paul's Episcopal Church rises in Gothic stone splendor above bare trees and an unpaved street corner, its spired tower dominating the quiet neighborhood.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A Gothic-style stone church with a tall spired tower and arched stained-glass windows, seen across a dirt street with bare trees in Cleveland, Ohio, 1901.",
+      "fetched_at": "2026-12-21T02:17:49.117936+00:00",
+      "list": "candidates",
+      "city": "Cleveland",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 41.4996574,
+      "lng": -81.6936772,
       "geo_precision": "city",
       "is_photo": true
     },
@@ -1836,7 +1927,8 @@
           "at": "2026-12-20T08:23:30.676967+00:00",
           "error": null
         }
-      }
+      },
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-06c449434f.jpg"
     },
     {
       "id": "loc-0823bbc2b0",
@@ -3963,7 +4055,8 @@
         }
       },
       "list": "published",
-      "is_photo": true
+      "is_photo": true,
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-fed4c23910.jpg"
     },
     {
       "id": "loc-ff26f2eded",
