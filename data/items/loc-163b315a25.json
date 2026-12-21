@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/family-living-in-this-converted-trailer-owned-on.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/family-living-in-this-converted-trailer-owned-on.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/family-living-in-this-converted-trailer-owned-on.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Near Whitestone, South Carolina, 1941: beside their converted trailer, a family packs a truck to leave the Camp Croft area for rented land with no house.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photo of a converted trailer with a screened porch and brick chimney on a dirt lot, with a woman in a plaid coat walking toward a truck loaded with furniture and an old car parked beside it. A small cinderblock shed stands to the left, and an eroded dirt bank fills the foreground.",
   "fetched_at": "2026-12-15T02:18:05.649006+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Whitestone",
   "country": "United States",
   "country_code": "US",
   "lat": 40.7945457,
   "lng": -73.8184674,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n564dd7fbm2v",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n564dd7fbm2v",
+      "at": "2026-12-21T08:23:29.875672+00:00",
+      "error": null
+    }
+  }
 }
