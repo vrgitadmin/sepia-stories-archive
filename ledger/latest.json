@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T02:55:30.848439+00:00",
+  "generated_at": "2026-12-22T08:23:50.034032+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 65
+    "candidates": 29,
+    "captioned": 29,
+    "published": 66
   },
   "items": [
     {
@@ -846,6 +846,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "commons-f324053e40",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Exterior view of the Nadeau Hotel on Spring Street and First Street, Los Angeles, ca.1905 (CHS-5290)",
+      "year": 1905,
+      "year_end": 1905,
+      "location": "",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 34.0536923,
+      "lng": -118.2427676,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street,_Los_Angeles,_ca.1905_(CHS-5290).jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
+      "caption": "Los Angeles, ca. 1905: pedestrians gather under the Godfrey & Moore awning at the Hotel Nadeau, Spring and First Streets, as streetcar tracks curve past. The rooftop pediment still reads 'Nadeau 1883.'\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photograph of the four-story Hotel Nadeau on a street corner, with rows of arched windows, fire escapes, and a rooftop sign reading 'Hotel Nadeau.' Pedestrians and horse-drawn carriages line the sidewalk below shop awnings, and streetcar tracks cross the street in the foreground.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5amscx2642e",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5amscx2642e",
+          "at": "2026-12-22T08:23:32.257473+00:00",
+          "error": null
         }
       }
     },
@@ -2638,6 +2671,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n4z3fmdoxr2b",
           "at": "2026-12-19T08:23:34.099907+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2135290134908067946",
+          "url": "https://x.com/SepiaStoriesHQ/status/2135290134908067946",
+          "at": "2026-12-22T08:23:34.887847+00:00",
+          "error": null
         }
       }
     },
@@ -2862,31 +2902,6 @@
           "error": null
         }
       }
-    },
-    {
-      "id": "commons-f324053e40",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Exterior view of the Nadeau Hotel on Spring Street and First Street, Los Angeles, ca.1905 (CHS-5290)",
-      "year": 1905,
-      "year_end": 1905,
-      "location": "",
-      "city": "Los Angeles",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 34.0536923,
-      "lng": -118.2427676,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street,_Los_Angeles,_ca.1905_(CHS-5290).jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
-      "caption": "Los Angeles, ca. 1905: pedestrians gather under the Godfrey & Moore awning at the Hotel Nadeau, Spring and First Streets, as streetcar tracks curve past. The rooftop pediment still reads 'Nadeau 1883.'\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photograph of the four-story Hotel Nadeau on a street corner, with rows of arched windows, fire escapes, and a rooftop sign reading 'Hotel Nadeau.' Pedestrians and horse-drawn carriages line the sidewalk below shop awnings, and streetcar tracks cross the street in the foreground.",
-      "status": "captioned",
-      "channels": null
     },
     {
       "id": "loc-00431bff9f",
