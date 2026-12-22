@@ -16,16 +16,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Los Angeles, ca. 1905: pedestrians gather under the Godfrey & Moore awning at the Hotel Nadeau, Spring and First Streets, as streetcar tracks curve past. The rooftop pediment still reads 'Nadeau 1883.'\nSource: Wikimedia Commons",
   "alt_text": "Black-and-white photograph of the four-story Hotel Nadeau on a street corner, with rows of arched windows, fire escapes, and a rooftop sign reading 'Hotel Nadeau.' Pedestrians and horse-drawn carriages line the sidewalk below shop awnings, and streetcar tracks cross the street in the foreground.",
   "fetched_at": "2026-12-16T02:18:38.348988+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Los Angeles",
   "country": "United States",
   "country_code": "US",
   "lat": 34.0536923,
   "lng": -118.2427676,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5amscx2642e",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5amscx2642e",
+      "at": "2026-12-22T08:23:32.257473+00:00",
+      "error": null
+    }
+  }
 }
