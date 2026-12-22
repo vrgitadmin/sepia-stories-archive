@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/phi-gamma-delta-house-amherst-college.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/phi-gamma-delta-house-amherst-college.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/phi-gamma-delta-house-amherst-college.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Amherst, Massachusetts, 1900: tall shade trees hide the Phi Gamma Delta house at Amherst College, where a ladder leans against the porch and a dirt path curves past the lawn.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of a two-story house with a wide front porch, partly hidden behind tall leafy trees at the top of a sloping lawn. A curving dirt path runs along the right side toward a smaller building in the background.",
   "fetched_at": "2026-12-17T02:17:28.483999+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Amherst",
   "country": "United States",
   "country_code": "US",
   "lat": 42.3731948,
   "lng": -72.5198761,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5bvbz7s652m",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5bvbz7s652m",
+      "at": "2026-12-22T20:28:08.720626+00:00",
+      "error": null
+    }
+  }
 }
