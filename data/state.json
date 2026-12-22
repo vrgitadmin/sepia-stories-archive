@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T14:20:09.511972+00:00",
+  "updated_at": "2026-12-22T14:20:25.136135+00:00",
   "candidates": [
     {
       "id": "loc-00431bff9f",
@@ -3693,6 +3693,45 @@
       "is_photo": true
     },
     {
+      "id": "loc-9a30f78b71",
+      "source": "loc",
+      "title": "Old steam tractor and threshing machine, idle for nine years. Ellisville Township, Williams County, North Dakota",
+      "year": 1937,
+      "year_end": null,
+      "location": "ellisville township, united states, williams county, north dakota",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017780762/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b20000/8b20000/8b20012v.jpg#h=784&w=1024",
+      "width": 1024,
+      "height": 784,
+      "r2_key": "1937/old-steam-tractor-and-threshing-machine-idle-for.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/old-steam-tractor-and-threshing-machine-idle-for.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/old-steam-tractor-and-threshing-machine-idle-for.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/old-steam-tractor-and-threshing-machine-idle-for.webp",
+      "status": "published",
+      "caption": "1937, Ellisville Township, North Dakota: a steam tractor stamped \"Peoria, Ill.\" sits beside its threshing machine, both idle for nine years as a windmill stands behind them.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of an old steam traction engine with large spoked iron wheels parked next to a wooden threshing machine on a grassy farmyard. A windmill, low wooden farm buildings, and open prairie under a partly cloudy sky are in the background.",
+      "fetched_at": "2026-12-17T02:17:26.936358+00:00",
+      "list": "published",
+      "city": "Ellisville Township",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 44.9335465,
+      "lng": -99.5116051,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5bapw4a7u2r",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5bapw4a7u2r",
+          "at": "2026-12-22T14:20:06.620838+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-aed238eceb",
       "source": "loc",
       "title": "[Untitled photo, possibly related to: A group of steelworkers discussing politics, Aliquippa, Pennsylvania]",
@@ -4231,45 +4270,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-9a30f78b71",
-      "source": "loc",
-      "title": "Old steam tractor and threshing machine, idle for nine years. Ellisville Township, Williams County, North Dakota",
-      "year": 1937,
-      "year_end": null,
-      "location": "ellisville township, united states, williams county, north dakota",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017780762/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b20000/8b20000/8b20012v.jpg#h=784&w=1024",
-      "width": 1024,
-      "height": 784,
-      "r2_key": "1937/old-steam-tractor-and-threshing-machine-idle-for.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/old-steam-tractor-and-threshing-machine-idle-for.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/old-steam-tractor-and-threshing-machine-idle-for.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/old-steam-tractor-and-threshing-machine-idle-for.webp",
-      "status": "published",
-      "caption": "1937, Ellisville Township, North Dakota: a steam tractor stamped \"Peoria, Ill.\" sits beside its threshing machine, both idle for nine years as a windmill stands behind them.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of an old steam traction engine with large spoked iron wheels parked next to a wooden threshing machine on a grassy farmyard. A windmill, low wooden farm buildings, and open prairie under a partly cloudy sky are in the background.",
-      "fetched_at": "2026-12-17T02:17:26.936358+00:00",
-      "list": "published",
-      "city": "Ellisville Township",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 44.9335465,
-      "lng": -99.5116051,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5bapw4a7u2r",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5bapw4a7u2r",
-          "at": "2026-12-22T14:20:06.620838+00:00",
           "error": null
         }
       }
