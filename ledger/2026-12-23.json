@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T08:23:49.635595+00:00",
+  "generated_at": "2026-12-23T14:20:40.784545+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 69
+    "candidates": 28,
+    "captioned": 28,
+    "published": 70
   },
   "items": [
     {
@@ -1235,6 +1235,13 @@
           "post_id": "3n547s5atsi2g",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n547s5atsi2g",
           "at": "2026-12-20T14:20:08.634386+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2135742326337363984",
+          "url": "https://x.com/SepiaStoriesHQ/status/2135742326337363984",
+          "at": "2026-12-23T14:20:25.638166+00:00",
           "error": null
         }
       }
@@ -2882,6 +2889,39 @@
       }
     },
     {
+      "id": "loc-e4ec7f2c5c",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Looking over the day's orders in a commission house adjacent to the large fruit and vegetable market in San Antonio, Texas",
+      "year": 1939,
+      "year_end": null,
+      "location": "bexar county, texas, united states, san antonio",
+      "city": "San Antonio",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 29.4246002,
+      "lng": -98.4951405,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017782660/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1939/looking-over-the-day-s-orders-in-a-commission-ho.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1939/looking-over-the-day-s-orders-in-a-commission-ho.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1939/looking-over-the-day-s-orders-in-a-commission-ho.webp",
+      "caption": "San Antonio, 1939: two men lean over a worn counter in a commission house beside the city's big produce market, puzzling over the day's orders—one shielding his eyes while a fat order book waits nearby.",
+      "alt_text": "Two men in caps examine papers at a wooden counter in an office; posters and notices line the wall behind them, and another man stands smoking in the doorway.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5dr7dp7l32t",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5dr7dp7l32t",
+          "at": "2026-12-23T14:20:23.444910+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-f8619e3717",
       "restored_url": null,
       "is_photo": true,
@@ -3672,31 +3712,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/washing-facilities-in-farmhouse-of-southern-sout.webp",
       "caption": "1937, southern South Dakota: a farm family's wash corner—a basin on slender iron legs, a small mirror, and a calendar under signs made from old flour sacks. Homesteader walls papered with product labels tell their own story.\nSource: Library of Congress, Prints & Photographs…",
       "alt_text": "A rustic farmhouse washing area with a metal washstand and basin, a small wall mirror, a paper calendar, and towel holders against walls covered in printed advertising paper, with a covered chamber pot on the floor.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-e4ec7f2c5c",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Looking over the day's orders in a commission house adjacent to the large fruit and vegetable market in San Antonio, Texas",
-      "year": 1939,
-      "year_end": null,
-      "location": "bexar county, texas, united states, san antonio",
-      "city": "San Antonio",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 29.4246002,
-      "lng": -98.4951405,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017782660/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1939/looking-over-the-day-s-orders-in-a-commission-ho.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1939/looking-over-the-day-s-orders-in-a-commission-ho.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1939/looking-over-the-day-s-orders-in-a-commission-ho.webp",
-      "caption": "San Antonio, 1939: two men lean over a worn counter in a commission house beside the city's big produce market, puzzling over the day's orders—one shielding his eyes while a fat order book waits nearby.",
-      "alt_text": "Two men in caps examine papers at a wooden counter in an office; posters and notices line the wall behind them, and another man stands smoking in the doorway.",
       "status": "captioned",
       "channels": null
     },
