@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T14:20:40.784545+00:00",
+  "generated_at": "2026-12-23T20:28:08.748312+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 70
+    "candidates": 27,
+    "captioned": 27,
+    "published": 71
   },
   "items": [
     {
@@ -1396,6 +1396,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n54udlq6bn24",
           "at": "2026-12-20T20:27:49.149744+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2135834801999691914",
+          "url": "https://x.com/SepiaStoriesHQ/status/2135834801999691914",
+          "at": "2026-12-23T20:27:53.573090+00:00",
+          "error": null
         }
       }
     },
@@ -1646,6 +1653,39 @@
           "post_id": "2131848509829902731",
           "url": "https://x.com/SepiaStoriesHQ/status/2131848509829902731",
           "at": "2026-12-12T20:27:47.498214+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-43e38132e6",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-43e38132e6.jpg",
+      "is_photo": true,
+      "title": "Post Ofc. Clerks, calisthenics",
+      "year": 1923,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016847410/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/post-ofc-clerks-calisthenics.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/post-ofc-clerks-calisthenics.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/post-ofc-clerks-calisthenics.webp",
+      "caption": "1923: Post office clerks take a calisthenics break, arms stretched in unison on a breezy rooftop above the city — one way desk workers kept moving a century ago.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of thirteen women in 1920s dresses and skirts standing in a line on a rooftop, extending their arms forward in a synchronized calisthenics exercise, with a rooftop railing and distant cityscape behind them.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5efqfligt2m",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5efqfligt2m",
+          "at": "2026-12-23T20:27:50.867380+00:00",
           "error": null
         }
       }
@@ -3210,31 +3250,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/alexander-hamilton.webp",
       "caption": "1900: A Detroit Publishing Co. reproduction of John Trumbull's portrait of Alexander Hamilton, held by Yale School of Fine Arts. The canvas weave shows around his lace cravat.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white reproduction of a painted portrait of Alexander Hamilton, shown from the chest up with powdered hair, a ruffled white cravat, and a buttoned coat, gazing upward to the left. Labels read 'Colonel John Trumbull' at top and 'Alexander Hamilton' and 'Yale School of Fine Arts' at bottom.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-43e38132e6",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-43e38132e6.jpg",
-      "is_photo": true,
-      "title": "Post Ofc. Clerks, calisthenics",
-      "year": 1923,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016847410/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/post-ofc-clerks-calisthenics.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/post-ofc-clerks-calisthenics.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/post-ofc-clerks-calisthenics.webp",
-      "caption": "1923: Post office clerks take a calisthenics break, arms stretched in unison on a breezy rooftop above the city — one way desk workers kept moving a century ago.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of thirteen women in 1920s dresses and skirts standing in a line on a rooftop, extending their arms forward in a synchronized calisthenics exercise, with a rooftop railing and distant cityscape behind them.",
       "status": "captioned",
       "channels": null
     },
