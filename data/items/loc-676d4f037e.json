@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1929/american-ornithologists-union-47th-stated-meetin.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1929/american-ornithologists-union-47th-stated-meetin.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1929/american-ornithologists-union-47th-stated-meetin.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Philadelphia, 1929: bird experts at the American Ornithologists' Union meeting pose outside the Academy of Natural Sciences, many wearing numbered tags and clutching their hats.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white panoramic group photo of men and women in 1920s coats and hats posed on a sidewalk in front of the columned entrance of the Academy of Natural Sciences, with brick buildings along the street to the left. Several attendees wear numbered tags on their lapels, and a man crouches front and center holding his hat.",
   "fetched_at": "2026-12-17T02:17:29.883539+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Philadelphia",
   "country": "United States",
   "country_code": "US",
   "lat": 39.9527237,
   "lng": -75.1635262,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5d5b7vpge2c",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5d5b7vpge2c",
+      "at": "2026-12-23T08:23:31.745747+00:00",
+      "error": null
+    }
+  }
 }
