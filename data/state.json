@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T08:23:34.471875+00:00",
+  "updated_at": "2026-12-23T08:23:49.717519+00:00",
   "candidates": [
     {
       "id": "loc-00431bff9f",
@@ -3390,6 +3390,45 @@
       "is_photo": true
     },
     {
+      "id": "loc-676d4f037e",
+      "source": "loc",
+      "title": "American Ornithologists' Union, 47th stated meeting, Oct. 22-25, 1929, the Academy of Natural Sciences, Phila., Pa",
+      "year": 1929,
+      "year_end": null,
+      "location": "pennsylvania, united states, philadelphia",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2007663624/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c16000/3c16000/3c16080v.jpg#h=825&w=1024",
+      "width": 1024,
+      "height": 825,
+      "r2_key": "1929/american-ornithologists-union-47th-stated-meetin.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1929/american-ornithologists-union-47th-stated-meetin.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1929/american-ornithologists-union-47th-stated-meetin.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1929/american-ornithologists-union-47th-stated-meetin.webp",
+      "status": "published",
+      "caption": "Philadelphia, 1929: bird experts at the American Ornithologists' Union meeting pose outside the Academy of Natural Sciences, many wearing numbered tags and clutching their hats.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white panoramic group photo of men and women in 1920s coats and hats posed on a sidewalk in front of the columned entrance of the Academy of Natural Sciences, with brick buildings along the street to the left. Several attendees wear numbered tags on their lapels, and a man crouches front and center holding his hat.",
+      "fetched_at": "2026-12-17T02:17:29.883539+00:00",
+      "list": "published",
+      "city": "Philadelphia",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.9527237,
+      "lng": -75.1635262,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5d5b7vpge2c",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5d5b7vpge2c",
+          "at": "2026-12-23T08:23:31.745747+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-6d18309dff",
       "source": "loc",
       "title": "Washington, D.C. Mr. Venus Alsobrook, official salvage collector for the government",
@@ -4353,45 +4392,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-676d4f037e",
-      "source": "loc",
-      "title": "American Ornithologists' Union, 47th stated meeting, Oct. 22-25, 1929, the Academy of Natural Sciences, Phila., Pa",
-      "year": 1929,
-      "year_end": null,
-      "location": "pennsylvania, united states, philadelphia",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2007663624/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c16000/3c16000/3c16080v.jpg#h=825&w=1024",
-      "width": 1024,
-      "height": 825,
-      "r2_key": "1929/american-ornithologists-union-47th-stated-meetin.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1929/american-ornithologists-union-47th-stated-meetin.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1929/american-ornithologists-union-47th-stated-meetin.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1929/american-ornithologists-union-47th-stated-meetin.webp",
-      "status": "published",
-      "caption": "Philadelphia, 1929: bird experts at the American Ornithologists' Union meeting pose outside the Academy of Natural Sciences, many wearing numbered tags and clutching their hats.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white panoramic group photo of men and women in 1920s coats and hats posed on a sidewalk in front of the columned entrance of the Academy of Natural Sciences, with brick buildings along the street to the left. Several attendees wear numbered tags on their lapels, and a man crouches front and center holding his hat.",
-      "fetched_at": "2026-12-17T02:17:29.883539+00:00",
-      "list": "published",
-      "city": "Philadelphia",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.9527237,
-      "lng": -75.1635262,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5d5b7vpge2c",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5d5b7vpge2c",
-          "at": "2026-12-23T08:23:31.745747+00:00",
           "error": null
         }
       }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T03:00:03.176951+00:00",
+  "generated_at": "2026-12-23T08:23:49.635595+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 68
+    "candidates": 29,
+    "captioned": 29,
+    "published": 69
   },
   "items": [
     {
@@ -951,6 +951,13 @@
           "post_id": "3n53lugjugd2b",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n53lugjugd2b",
           "at": "2026-12-20T08:23:30.676967+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2135652520525476110",
+          "url": "https://x.com/SepiaStoriesHQ/status/2135652520525476110",
+          "at": "2026-12-23T08:23:34.432379+00:00",
           "error": null
         }
       }
@@ -2143,6 +2150,39 @@
       }
     },
     {
+      "id": "loc-676d4f037e",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "American Ornithologists' Union, 47th stated meeting, Oct. 22-25, 1929, the Academy of Natural Sciences, Phila., Pa",
+      "year": 1929,
+      "year_end": null,
+      "location": "pennsylvania, united states, philadelphia",
+      "city": "Philadelphia",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.9527237,
+      "lng": -75.1635262,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2007663624/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1929/american-ornithologists-union-47th-stated-meetin.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1929/american-ornithologists-union-47th-stated-meetin.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1929/american-ornithologists-union-47th-stated-meetin.webp",
+      "caption": "Philadelphia, 1929: bird experts at the American Ornithologists' Union meeting pose outside the Academy of Natural Sciences, many wearing numbered tags and clutching their hats.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white panoramic group photo of men and women in 1920s coats and hats posed on a sidewalk in front of the columned entrance of the Academy of Natural Sciences, with brick buildings along the street to the left. Several attendees wear numbered tags on their lapels, and a man crouches front and center holding his hat.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5d5b7vpge2c",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5d5b7vpge2c",
+          "at": "2026-12-23T08:23:31.745747+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-6d18309dff",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-6d18309dff.jpg",
       "is_photo": true,
@@ -3306,31 +3346,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1875/trademark-registration-by-mcbeth-bentel-margedan.webp",
       "caption": "1875: McBeth, Bentel & Margedant reregister their trademark \"The Universal Wood Worker,\" a printed slip pasted onto a page first stamped JUL 18 1871, signed per their attorneys.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "An aged cream-colored trademark registration form for McBeth, Bentel, & Margedant Wood Working Machinery, No. 2,715, registered July 18, 1871 and reregistered July 6, 1875. A small pasted label in the center reads \"The Universal Wood Worker,\" and handwritten witness and attorney signatures appear at the bottom.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-676d4f037e",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "American Ornithologists' Union, 47th stated meeting, Oct. 22-25, 1929, the Academy of Natural Sciences, Phila., Pa",
-      "year": 1929,
-      "year_end": null,
-      "location": "pennsylvania, united states, philadelphia",
-      "city": "Philadelphia",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.9527237,
-      "lng": -75.1635262,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2007663624/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1929/american-ornithologists-union-47th-stated-meetin.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1929/american-ornithologists-union-47th-stated-meetin.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1929/american-ornithologists-union-47th-stated-meetin.webp",
-      "caption": "Philadelphia, 1929: bird experts at the American Ornithologists' Union meeting pose outside the Academy of Natural Sciences, many wearing numbered tags and clutching their hats.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white panoramic group photo of men and women in 1920s coats and hats posed on a sidewalk in front of the columned entrance of the Academy of Natural Sciences, with brick buildings along the street to the left. Several attendees wear numbered tags on their lapels, and a man crouches front and center holding his hat.",
       "status": "captioned",
       "channels": null
     },
