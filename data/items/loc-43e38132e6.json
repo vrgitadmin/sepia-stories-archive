@@ -15,11 +15,11 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/post-ofc-clerks-calisthenics.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/post-ofc-clerks-calisthenics.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/post-ofc-clerks-calisthenics.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1923: Post office clerks take a calisthenics break, arms stretched in unison on a breezy rooftop above the city — one way desk workers kept moving a century ago.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of thirteen women in 1920s dresses and skirts standing in a line on a rooftop, extending their arms forward in a synchronized calisthenics exercise, with a rooftop railing and distant cityscape behind them.",
   "fetched_at": "2026-12-18T02:17:33.107415+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
@@ -27,5 +27,14 @@
   "lng": null,
   "geo_precision": null,
   "is_photo": true,
-  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-43e38132e6.jpg"
+  "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-43e38132e6.jpg",
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5efqfligt2m",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5efqfligt2m",
+      "at": "2026-12-23T20:27:50.867380+00:00",
+      "error": null
+    }
+  }
 }
