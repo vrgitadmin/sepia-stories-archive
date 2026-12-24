@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T08:24:00.537565+00:00",
+  "generated_at": "2026-12-24T14:20:22.230122+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 72
+    "candidates": 28,
+    "captioned": 28,
+    "published": 73
   },
   "items": [
     {
@@ -245,6 +245,13 @@
           "post_id": "3n56qawsh3k2o",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n56qawsh3k2o",
           "at": "2026-12-21T14:20:04.548091+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2136104635383292325",
+          "url": "https://x.com/SepiaStoriesHQ/status/2136104635383292325",
+          "at": "2026-12-24T14:20:07.049066+00:00",
           "error": null
         }
       }
@@ -3002,6 +3009,39 @@
       }
     },
     {
+      "id": "loc-e9b64848b9",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "C.C. Chase, 3/24/24",
+      "year": 1924,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016848854/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/c-c-chase-3-24-24.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/c-c-chase-3-24-24.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/c-c-chase-3-24-24.webp",
+      "caption": "1924: C.C. Chase sits alone in a marble-walled hearing room, one hand tucked in his coat, papers still scattered on the long tables around him as if a meeting just ended.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A black-and-white photograph of a man in a dark suit seated in a formal hearing room with marble walls, chandelier, and long wooden tables with scattered papers.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5gbnodvxu2c",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5gbnodvxu2c",
+          "at": "2026-12-24T14:20:03.714592+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-f8619e3717",
       "restored_url": null,
       "is_photo": true,
@@ -3867,31 +3907,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1901/st-paul-s-episcopal-church-cleveland-o-hio.webp",
       "caption": "1901, Cleveland, Ohio — St. Paul's Episcopal Church rises in Gothic stone splendor above bare trees and an unpaved street corner, its spired tower dominating the quiet neighborhood.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A Gothic-style stone church with a tall spired tower and arched stained-glass windows, seen across a dirt street with bare trees in Cleveland, Ohio, 1901.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-e9b64848b9",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "C.C. Chase, 3/24/24",
-      "year": 1924,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016848854/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/c-c-chase-3-24-24.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/c-c-chase-3-24-24.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/c-c-chase-3-24-24.webp",
-      "caption": "1924: C.C. Chase sits alone in a marble-walled hearing room, one hand tucked in his coat, papers still scattered on the long tables around him as if a meeting just ended.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A black-and-white photograph of a man in a dark suit seated in a formal hearing room with marble walls, chandelier, and long wooden tables with scattered papers.",
       "status": "captioned",
       "channels": null
     },
