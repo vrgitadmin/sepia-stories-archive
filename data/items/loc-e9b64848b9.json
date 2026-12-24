@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/c-c-chase-3-24-24.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/c-c-chase-3-24-24.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/c-c-chase-3-24-24.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1924: C.C. Chase sits alone in a marble-walled hearing room, one hand tucked in his coat, papers still scattered on the long tables around him as if a meeting just ended.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "A black-and-white photograph of a man in a dark suit seated in a formal hearing room with marble walls, chandelier, and long wooden tables with scattered papers.",
   "fetched_at": "2026-12-19T02:17:53.278809+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5gbnodvxu2c",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5gbnodvxu2c",
+      "at": "2026-12-24T14:20:03.714592+00:00",
+      "error": null
+    }
+  }
 }

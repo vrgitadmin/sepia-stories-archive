@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-24T08:24:00.571642+00:00",
+  "updated_at": "2026-12-24T14:20:07.074869+00:00",
   "candidates": [
     {
       "id": "loc-00431bff9f",
@@ -867,36 +867,6 @@
       "is_photo": true
     },
     {
-      "id": "loc-e9b64848b9",
-      "source": "loc",
-      "title": "C.C. Chase, 3/24/24",
-      "year": 1924,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016848854/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/25500/25518v.jpg#h=736&w=1024",
-      "width": 1024,
-      "height": 736,
-      "r2_key": "1924/c-c-chase-3-24-24.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/c-c-chase-3-24-24.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/c-c-chase-3-24-24.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/c-c-chase-3-24-24.webp",
-      "status": "captioned",
-      "caption": "1924: C.C. Chase sits alone in a marble-walled hearing room, one hand tucked in his coat, papers still scattered on the long tables around him as if a meeting just ended.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A black-and-white photograph of a man in a dark suit seated in a formal hearing room with marble walls, chandelier, and long wooden tables with scattered papers.",
-      "fetched_at": "2026-12-19T02:17:53.278809+00:00",
-      "list": "candidates",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "is_photo": true
-    },
-    {
       "id": "loc-fdbec57b24",
       "source": "loc",
       "title": "Hulling machinery. State rice mill, Crowley, Louisiana",
@@ -1201,6 +1171,13 @@
           "post_id": "3n56qawsh3k2o",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n56qawsh3k2o",
           "at": "2026-12-21T14:20:04.548091+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2136104635383292325",
+          "url": "https://x.com/SepiaStoriesHQ/status/2136104635383292325",
+          "at": "2026-12-24T14:20:07.049066+00:00",
           "error": null
         }
       }
@@ -4530,6 +4507,45 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-e9b64848b9",
+      "source": "loc",
+      "title": "C.C. Chase, 3/24/24",
+      "year": 1924,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016848854/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/npcc/25500/25518v.jpg#h=736&w=1024",
+      "width": 1024,
+      "height": 736,
+      "r2_key": "1924/c-c-chase-3-24-24.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1924/c-c-chase-3-24-24.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1924/c-c-chase-3-24-24.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1924/c-c-chase-3-24-24.webp",
+      "status": "published",
+      "caption": "1924: C.C. Chase sits alone in a marble-walled hearing room, one hand tucked in his coat, papers still scattered on the long tables around him as if a meeting just ended.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A black-and-white photograph of a man in a dark suit seated in a formal hearing room with marble walls, chandelier, and long wooden tables with scattered papers.",
+      "fetched_at": "2026-12-19T02:17:53.278809+00:00",
+      "list": "published",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5gbnodvxu2c",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5gbnodvxu2c",
+          "at": "2026-12-24T14:20:03.714592+00:00",
           "error": null
         }
       }
