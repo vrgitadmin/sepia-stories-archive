@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T03:01:21.891718+00:00",
+  "generated_at": "2026-12-24T08:24:00.537565+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 30,
-    "published": 71
+    "candidates": 29,
+    "captioned": 29,
+    "published": 72
   },
   "items": [
     {
@@ -1163,6 +1163,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n564dd7fbm2v",
           "at": "2026-12-21T08:23:29.875672+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2136014955078160856",
+          "url": "https://x.com/SepiaStoriesHQ/status/2136014955078160856",
+          "at": "2026-12-24T08:23:45.394957+00:00",
+          "error": null
         }
       }
     },
@@ -1442,6 +1449,39 @@
           "post_id": "2132843133280866696",
           "url": "https://x.com/SepiaStoriesHQ/status/2132843133280866696",
           "at": "2026-12-15T14:20:04.227171+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-2f38d3d2f7",
+      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2f38d3d2f7.jpg",
+      "is_photo": true,
+      "title": "Greasing automobile in garage. San Augustine, Texas",
+      "year": 1939,
+      "year_end": null,
+      "location": "united states, san augustine, san augustine county, texas",
+      "city": "San Augustine",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 31.3970365,
+      "lng": -94.1751389,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017782979/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1939/greasing-automobile-in-garage-san-augustine-texa.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1939/greasing-automobile-in-garage-san-augustine-texa.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1939/greasing-automobile-in-garage-san-augustine-texa.webp",
+      "caption": "1939, San Augustine, Texas: a mechanic greases a sedan lifted on a garage hoist, its 1939 Texas license plate still bold, while wrenches and a grease bucket wait on the workbench below.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A mechanic works beneath a 1930s automobile raised on a lift inside a garage, with a Texas license plate on the front bumper and tools and a metal bucket on a workbench.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5fnqiecey23",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5fnqiecey23",
+          "at": "2026-12-24T08:23:43.337258+00:00",
           "error": null
         }
       }
@@ -3200,31 +3240,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1938/decorating-part-of-float-national-rice-festival-.webp",
       "caption": "1938, Crowley, Louisiana: two young women in matching floral-trimmed dresses help drape fabric on a parade float as a man steadies the cloth—all hands on deck for the National Rice Festival.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Two women and a man decorate a parade float with a strip of textured fabric; one woman stands on a raised platform measuring the material.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-2f38d3d2f7",
-      "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-2f38d3d2f7.jpg",
-      "is_photo": true,
-      "title": "Greasing automobile in garage. San Augustine, Texas",
-      "year": 1939,
-      "year_end": null,
-      "location": "united states, san augustine, san augustine county, texas",
-      "city": "San Augustine",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 31.3970365,
-      "lng": -94.1751389,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017782979/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1939/greasing-automobile-in-garage-san-augustine-texa.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1939/greasing-automobile-in-garage-san-augustine-texa.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1939/greasing-automobile-in-garage-san-augustine-texa.webp",
-      "caption": "1939, San Augustine, Texas: a mechanic greases a sedan lifted on a garage hoist, its 1939 Texas license plate still bold, while wrenches and a grease bucket wait on the workbench below.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A mechanic works beneath a 1930s automobile raised on a lift inside a garage, with a Texas license plate on the front bumper and tools and a metal bucket on a workbench.",
       "status": "captioned",
       "channels": null
     },
