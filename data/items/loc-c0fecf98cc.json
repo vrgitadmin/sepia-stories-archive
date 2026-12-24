@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1901/view-from-army-and-navy-hospital-hot-springs-ark.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1901/view-from-army-and-navy-hospital-hot-springs-ark.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1901/view-from-army-and-navy-hospital-hot-springs-ark.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "An old cannon stands guard on the lawn of the Army and Navy Hospital in Hot Springs, Arkansas, 1901, overlooking winding paths, a gazebo, and the town's domed towers below.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of an old cannon on a grassy hillside behind a wrought-iron fence, with a stone gazebo, bare trees, and a view of Hot Springs, Arkansas in the distance.",
   "fetched_at": "2026-12-19T02:17:54.663513+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Hot Springs",
   "country": "United States",
   "country_code": "US",
   "lat": 34.5038393,
   "lng": -93.0552437,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5gw7bw2dh2r",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5gw7bw2dh2r",
+      "at": "2026-12-24T20:27:49.605879+00:00",
+      "error": null
+    }
+  }
 }
