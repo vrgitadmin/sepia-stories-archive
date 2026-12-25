@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T08:23:53.021934+00:00",
+  "generated_at": "2026-12-25T14:20:21.165556+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 75
+    "candidates": 28,
+    "captioned": 28,
+    "published": 76
   },
   "items": [
     {
@@ -2655,6 +2655,46 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5bapw4a7u2r",
           "at": "2026-12-22T14:20:06.620838+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2136467019083939989",
+          "url": "https://x.com/SepiaStoriesHQ/status/2136467019083939989",
+          "at": "2026-12-25T14:20:05.968459+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-a1c7e0d574",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Cyrus E. Wood, 5/15/23",
+      "year": 1923,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016847554/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/cyrus-e-wood-5-15-23.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/cyrus-e-wood-5-15-23.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/cyrus-e-wood-5-15-23.webp",
+      "caption": "1923 portrait of Cyrus E. Wood, photographed on May 15 of that year — a gray-haired gentleman in a three-piece suit and dark tie, gazing pensively past the camera. Source: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white studio portrait of a middle-aged man with gray hair and a mustache, wearing a dark suit, white shirt, and tie, seated in a dimly lit room.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5is4lprgy2d",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5is4lprgy2d",
+          "at": "2026-12-25T14:20:03.627970+00:00",
+          "error": null
         }
       }
     },
@@ -3689,31 +3729,6 @@
           "url": null
         }
       }
-    },
-    {
-      "id": "loc-a1c7e0d574",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Cyrus E. Wood, 5/15/23",
-      "year": 1923,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016847554/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/cyrus-e-wood-5-15-23.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/cyrus-e-wood-5-15-23.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/cyrus-e-wood-5-15-23.webp",
-      "caption": "1923 portrait of Cyrus E. Wood, photographed on May 15 of that year — a gray-haired gentleman in a three-piece suit and dark tie, gazing pensively past the camera. Source: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of a middle-aged man with gray hair and a mustache, wearing a dark suit, white shirt, and tie, seated in a dimly lit room.",
-      "status": "captioned",
-      "channels": null
     },
     {
       "id": "loc-a277e11013",
