@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T14:20:21.165556+00:00",
+  "generated_at": "2026-12-25T20:28:10.974049+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 28,
-    "published": 76
+    "candidates": 27,
+    "captioned": 27,
+    "published": 77
   },
   "items": [
     {
@@ -2207,6 +2207,39 @@
       }
     },
     {
+      "id": "loc-63bf987e43",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "[Poland Spring House from across the lake, Poland Spring, Me.]",
+      "year": 1900,
+      "year_end": null,
+      "location": "poland spring, maine, united states",
+      "city": "Poland Spring",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 44.02669,
+      "lng": -70.3606161,
+      "geo_precision": "city",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016809653/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/poland-spring-house-from-across-the-lake-poland-.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/poland-spring-house-from-across-the-lake-poland-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/poland-spring-house-from-across-the-lake-poland-.webp",
+      "caption": "1900, Poland Spring, Maine: the grand Poland Spring House resort rises above pastures and woods on the far shore of the lake, a summer escape reachable only by water view and winding country road.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph taken across a calm lake, showing the large Poland Spring House hotel perched on a tree-lined hill above rolling fields.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5jgocdc3o23",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5jgocdc3o23",
+          "at": "2026-12-25T20:27:52.572977+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-65b5ea662e",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-65b5ea662e.jpg",
       "is_photo": true,
@@ -2399,6 +2432,13 @@
           "post_id": "3n5bvbz7s652m",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5bvbz7s652m",
           "at": "2026-12-22T20:28:08.720626+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2136559586685399268",
+          "url": "https://x.com/SepiaStoriesHQ/status/2136559586685399268",
+          "at": "2026-12-25T20:27:55.751301+00:00",
           "error": null
         }
       }
@@ -3601,31 +3641,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1899/trademark-registration-by-farbenfabriken-of-elbe.webp",
       "caption": "1899, United States: Farbenfabriken of Elberfeld registers ACAPRIN, an anti-sweat remedy, as trademark No. 32,736. The filing notes the name had been in use since February 1.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A scanned trademark registration document with the word \"ACAPRIN.\" in large capital letters below a printed header reading \"Trade-Mark No. 32,736, Registered Apr. 18, 1899, Farbenfabriken of Elberfeld Company, Antihydroticum.\" A small printed clipping is pasted near the top, handwritten notes run along the margins, and signatures of witnesses and an attorney appear at the bottom.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-63bf987e43",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "[Poland Spring House from across the lake, Poland Spring, Me.]",
-      "year": 1900,
-      "year_end": null,
-      "location": "poland spring, maine, united states",
-      "city": "Poland Spring",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 44.02669,
-      "lng": -70.3606161,
-      "geo_precision": "city",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016809653/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/poland-spring-house-from-across-the-lake-poland-.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/poland-spring-house-from-across-the-lake-poland-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/poland-spring-house-from-across-the-lake-poland-.webp",
-      "caption": "1900, Poland Spring, Maine: the grand Poland Spring House resort rises above pastures and woods on the far shore of the lake, a summer escape reachable only by water view and winding country road.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph taken across a calm lake, showing the large Poland Spring House hotel perched on a tree-lined hill above rolling fields.",
       "status": "captioned",
       "channels": null
     },

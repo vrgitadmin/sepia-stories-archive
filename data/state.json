@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T20:27:55.771275+00:00",
+  "updated_at": "2026-12-25T20:28:11.038741+00:00",
   "candidates": [
     {
       "id": "loc-00431bff9f",
@@ -3393,6 +3393,45 @@
       }
     },
     {
+      "id": "loc-63bf987e43",
+      "source": "loc",
+      "title": "[Poland Spring House from across the lake, Poland Spring, Me.]",
+      "year": 1900,
+      "year_end": null,
+      "location": "poland spring, maine, united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016809653/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17900/4a17916v.jpg#h=814&w=1024",
+      "width": 1024,
+      "height": 814,
+      "r2_key": "1900/poland-spring-house-from-across-the-lake-poland-.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/poland-spring-house-from-across-the-lake-poland-.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/poland-spring-house-from-across-the-lake-poland-.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/poland-spring-house-from-across-the-lake-poland-.webp",
+      "status": "published",
+      "caption": "1900, Poland Spring, Maine: the grand Poland Spring House resort rises above pastures and woods on the far shore of the lake, a summer escape reachable only by water view and winding country road.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph taken across a calm lake, showing the large Poland Spring House hotel perched on a tree-lined hill above rolling fields.",
+      "fetched_at": "2026-12-20T02:17:41.836817+00:00",
+      "list": "published",
+      "city": "Poland Spring",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 44.02669,
+      "lng": -70.3606161,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5jgocdc3o23",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5jgocdc3o23",
+          "at": "2026-12-25T20:27:52.572977+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-65b5ea662e",
       "source": "loc",
       "title": "Bath, G.V.",
@@ -4661,45 +4700,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-63bf987e43",
-      "source": "loc",
-      "title": "[Poland Spring House from across the lake, Poland Spring, Me.]",
-      "year": 1900,
-      "year_end": null,
-      "location": "poland spring, maine, united states",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016809653/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17900/4a17916v.jpg#h=814&w=1024",
-      "width": 1024,
-      "height": 814,
-      "r2_key": "1900/poland-spring-house-from-across-the-lake-poland-.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/poland-spring-house-from-across-the-lake-poland-.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/poland-spring-house-from-across-the-lake-poland-.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/poland-spring-house-from-across-the-lake-poland-.webp",
-      "status": "published",
-      "caption": "1900, Poland Spring, Maine: the grand Poland Spring House resort rises above pastures and woods on the far shore of the lake, a summer escape reachable only by water view and winding country road.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph taken across a calm lake, showing the large Poland Spring House hotel perched on a tree-lined hill above rolling fields.",
-      "fetched_at": "2026-12-20T02:17:41.836817+00:00",
-      "list": "published",
-      "city": "Poland Spring",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 44.02669,
-      "lng": -70.3606161,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5jgocdc3o23",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5jgocdc3o23",
-          "at": "2026-12-25T20:27:52.572977+00:00",
           "error": null
         }
       }
