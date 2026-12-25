@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/glass-case-for-china-and-old-beer-steins-home-of.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/glass-case-for-china-and-old-beer-steins-home-of.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/glass-case-for-china-and-old-beer-steins-home-of.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1937, Two Bit Creek near Deadwood, South Dakota: a curved-glass china cabinet in Jim Hardin's home crowns its ornate plates and stemware with a proud row of old beer steins and figurines.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "A curved-glass wooden china cabinet filled with decorative plates, teacups, and stemware, topped with several ornate beer steins and figurines, with a framed floral picture on the wall above.",
   "fetched_at": "2026-12-20T02:17:39.338365+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "United States",
   "country_code": "US",
   "lat": 39.7837304,
   "lng": -100.445882,
   "geo_precision": "country",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5i676ite323",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5i676ite323",
+      "at": "2026-12-25T08:23:35.529653+00:00",
+      "error": null
+    }
+  }
 }
