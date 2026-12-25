@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1923/cyrus-e-wood-5-15-23.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1923/cyrus-e-wood-5-15-23.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1923/cyrus-e-wood-5-15-23.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1923 portrait of Cyrus E. Wood, photographed on May 15 of that year — a gray-haired gentleman in a three-piece suit and dark tie, gazing pensively past the camera. Source: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white studio portrait of a middle-aged man with gray hair and a mustache, wearing a dark suit, white shirt, and tie, seated in a dimly lit room.",
   "fetched_at": "2026-12-20T02:17:40.537121+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5is4lprgy2d",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5is4lprgy2d",
+      "at": "2026-12-25T14:20:03.627970+00:00",
+      "error": null
+    }
+  }
 }
