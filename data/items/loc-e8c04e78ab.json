@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1901/st-paul-s-episcopal-church-cleveland-o-hio.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1901/st-paul-s-episcopal-church-cleveland-o-hio.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1901/st-paul-s-episcopal-church-cleveland-o-hio.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1901, Cleveland, Ohio — St. Paul's Episcopal Church rises in Gothic stone splendor above bare trees and an unpaved street corner, its spired tower dominating the quiet neighborhood.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "A Gothic-style stone church with a tall spired tower and arched stained-glass windows, seen across a dirt street with bare trees in Cleveland, Ohio, 1901.",
   "fetched_at": "2026-12-21T02:17:49.117936+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Cleveland",
   "country": "United States",
   "country_code": "US",
   "lat": 41.4996574,
   "lng": -81.6936772,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5lx5i35ku2h",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5lx5i35ku2h",
+      "at": "2026-12-26T20:28:01.321522+00:00",
+      "error": null
+    }
+  }
 }
