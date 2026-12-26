@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T08:23:50.595867+00:00",
+  "generated_at": "2026-12-26T14:20:20.590039+00:00",
   "counts": {
-    "candidates": 26,
-    "captioned": 26,
-    "published": 78
+    "candidates": 25,
+    "captioned": 25,
+    "published": 79
   },
   "items": [
     {
@@ -2746,6 +2746,39 @@
       }
     },
     {
+      "id": "loc-adbf645111",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Winslow & Borah, 11/23/22",
+      "year": 1922,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016846953/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/winslow-borah-11-23-22.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/winslow-borah-11-23-22.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/winslow-borah-11-23-22.webp",
+      "caption": "1922: Senator William Borah, right, clutches a stack of newspapers as he walks with Winslow past a columned building—two men in hats deep in the day's headlines.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of two men in overcoats and hats standing outdoors; the older man has a white beard, and the other holds folded newspapers. Chemical staining marks the negative.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5lclin43o23",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5lclin43o23",
+          "at": "2026-12-26T14:20:03.019640+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-aed238eceb",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-aed238eceb.jpg",
       "is_photo": true,
@@ -3204,6 +3237,13 @@
           "post_id": "3n5dr7dp7l32t",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5dr7dp7l32t",
           "at": "2026-12-23T14:20:23.444910+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2136829404999193086",
+          "url": "https://x.com/SepiaStoriesHQ/status/2136829404999193086",
+          "at": "2026-12-26T14:20:05.425651+00:00",
           "error": null
         }
       }
@@ -3857,31 +3897,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1875/trademark-registration-by-e-faber-for-crescent-r.webp",
       "caption": "1875: Eberhard Faber registered trademark No. 3,133 for the Crescent Rubber eraser, a half-moon label reading \"A.W. FABER.\" Clerks filed it under Stationery Miscellany.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A trademark registration sheet headed \"Trade-Mark, E. Faber, Rubber-Eraser, No. 3,133, Registered Nov. 16, 1875,\" with a half-circle label reading \"Crescent Rubber\" and \"A.W. Faber\" in the center. Handwritten witness and applicant signatures, purple \"Stationery Miscellany\" stamps, and pencil notes appear around the edges.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-adbf645111",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Winslow & Borah, 11/23/22",
-      "year": 1922,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016846953/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/winslow-borah-11-23-22.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/winslow-borah-11-23-22.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/winslow-borah-11-23-22.webp",
-      "caption": "1922: Senator William Borah, right, clutches a stack of newspapers as he walks with Winslow past a columned building—two men in hats deep in the day's headlines.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of two men in overcoats and hats standing outdoors; the older man has a white beard, and the other holds folded newspapers. Chemical staining marks the negative.",
       "status": "captioned",
       "channels": null
     },
