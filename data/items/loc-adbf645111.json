@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/winslow-borah-11-23-22.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/winslow-borah-11-23-22.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/winslow-borah-11-23-22.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1922: Senator William Borah, right, clutches a stack of newspapers as he walks with Winslow past a columned building—two men in hats deep in the day's headlines.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white photograph of two men in overcoats and hats standing outdoors; the older man has a white beard, and the other holds folded newspapers. Chemical staining marks the negative.",
   "fetched_at": "2026-12-21T02:17:47.931424+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5lclin43o23",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5lclin43o23",
+      "at": "2026-12-26T14:20:03.019640+00:00",
+      "error": null
+    }
+  }
 }
