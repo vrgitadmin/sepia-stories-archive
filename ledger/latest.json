@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T03:04:22.113001+00:00",
+  "generated_at": "2026-12-26T08:23:50.595867+00:00",
   "counts": {
-    "candidates": 27,
-    "captioned": 27,
-    "published": 77
+    "candidates": 26,
+    "captioned": 26,
+    "published": 78
   },
   "items": [
     {
@@ -2320,6 +2320,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5d5b7vpge2c",
           "at": "2026-12-23T08:23:31.745747+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2136739688731861231",
+          "url": "https://x.com/SepiaStoriesHQ/status/2136739688731861231",
+          "at": "2026-12-26T08:23:35.365295+00:00",
+          "error": null
         }
       }
     },
@@ -3136,6 +3143,39 @@
       }
     },
     {
+      "id": "loc-e1b570d676",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Washing facilities in farmhouse of southern South Dakota",
+      "year": 1937,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017781037/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/washing-facilities-in-farmhouse-of-southern-sout.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/washing-facilities-in-farmhouse-of-southern-sout.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/washing-facilities-in-farmhouse-of-southern-sout.webp",
+      "caption": "1937, southern South Dakota: a farm family's wash corner—a basin on slender iron legs, a small mirror, and a calendar under signs made from old flour sacks. Homesteader walls papered with product labels tell their own story.\nSource: Library of Congress, Prints & Photographs…",
+      "alt_text": "A rustic farmhouse washing area with a metal washstand and basin, a small wall mirror, a paper calendar, and towel holders against walls covered in printed advertising paper, with a covered chamber pot on the floor.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5konzmbek2n",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5konzmbek2n",
+          "at": "2026-12-26T08:23:33.116250+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-e4ec7f2c5c",
       "restored_url": null,
       "is_photo": true,
@@ -3942,31 +3982,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
       "caption": "1935, United States: draft horse harnesses with rings and buckles hang in tidy rows in a stable or tack room, leather straps dangling below, ready for a day's work in the fields.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A black-and-white photograph of numerous horse harness collars with metal rings and hanging leather straps lined up in a row inside a barn.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-e1b570d676",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Washing facilities in farmhouse of southern South Dakota",
-      "year": 1937,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017781037/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1937/washing-facilities-in-farmhouse-of-southern-sout.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1937/washing-facilities-in-farmhouse-of-southern-sout.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1937/washing-facilities-in-farmhouse-of-southern-sout.webp",
-      "caption": "1937, southern South Dakota: a farm family's wash corner—a basin on slender iron legs, a small mirror, and a calendar under signs made from old flour sacks. Homesteader walls papered with product labels tell their own story.\nSource: Library of Congress, Prints & Photographs…",
-      "alt_text": "A rustic farmhouse washing area with a metal washstand and basin, a small wall mirror, a paper calendar, and towel holders against walls covered in printed advertising paper, with a covered chamber pot on the floor.",
       "status": "captioned",
       "channels": null
     },
