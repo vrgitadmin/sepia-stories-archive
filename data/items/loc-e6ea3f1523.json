@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/dollar-a-year-men.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/dollar-a-year-men.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/dollar-a-year-men.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1922: Eleven \"dollar-a-year\" men line up outdoors for a group portrait, business suits punctuated by one uniformed officer standing among them. A symbolic salary, a very real payroll of expertise.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white group photograph of eleven men standing in a row outdoors on gravel, most wearing dark suits, one in a military uniform, with trees and hazy hills behind them.",
   "fetched_at": "2026-12-22T02:17:36.614623+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5nt2guusg2k",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5nt2guusg2k",
+      "at": "2026-12-27T14:20:03.894097+00:00",
+      "error": null
+    }
+  }
 }
