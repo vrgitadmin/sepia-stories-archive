@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T08:23:48.021124+00:00",
+  "generated_at": "2026-12-27T14:20:21.334994+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 29,
-    "published": 81
+    "candidates": 28,
+    "captioned": 28,
+    "published": 82
   },
   "items": [
     {
@@ -3263,6 +3263,39 @@
       }
     },
     {
+      "id": "loc-e6ea3f1523",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Dollar-a-year men",
+      "year": 1922,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016846797/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/dollar-a-year-men.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/dollar-a-year-men.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/dollar-a-year-men.webp",
+      "caption": "1922: Eleven \"dollar-a-year\" men line up outdoors for a group portrait, business suits punctuated by one uniformed officer standing among them. A symbolic salary, a very real payroll of expertise.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white group photograph of eleven men standing in a row outdoors on gravel, most wearing dark suits, one in a military uniform, with trees and hazy hills behind them.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5nt2guusg2k",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5nt2guusg2k",
+          "at": "2026-12-27T14:20:03.894097+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-e8c04e78ab",
       "restored_url": null,
       "is_photo": true,
@@ -3324,6 +3357,13 @@
           "post_id": "3n5gbnodvxu2c",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5gbnodvxu2c",
           "at": "2026-12-24T14:20:03.714592+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2137191795830173948",
+          "url": "https://x.com/SepiaStoriesHQ/status/2137191795830173948",
+          "at": "2026-12-27T14:20:06.147880+00:00",
           "error": null
         }
       }
@@ -4227,31 +4267,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
       "caption": "1935, United States: draft horse harnesses with rings and buckles hang in tidy rows in a stable or tack room, leather straps dangling below, ready for a day's work in the fields.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "A black-and-white photograph of numerous horse harness collars with metal rings and hanging leather straps lined up in a row inside a barn.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-e6ea3f1523",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Dollar-a-year men",
-      "year": 1922,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016846797/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1922/dollar-a-year-men.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1922/dollar-a-year-men.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1922/dollar-a-year-men.webp",
-      "caption": "1922: Eleven \"dollar-a-year\" men line up outdoors for a group portrait, business suits punctuated by one uniformed officer standing among them. A symbolic salary, a very real payroll of expertise.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white group photograph of eleven men standing in a row outdoors on gravel, most wearing dark suits, one in a military uniform, with trees and hazy hills behind them.",
       "status": "captioned",
       "channels": null
     },
