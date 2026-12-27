@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T20:27:52.606074+00:00",
+  "updated_at": "2026-12-27T20:28:07.839916+00:00",
   "candidates": [
     {
       "id": "commons-01499c5d9a",
@@ -2710,6 +2710,45 @@
       }
     },
     {
+      "id": "loc-3adb6627cc",
+      "source": "loc",
+      "title": "U.S. Sub-treasury [Federal Hall], Wall St., New York",
+      "year": 1900,
+      "year_end": null,
+      "location": "new york, new york (state), united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016808417/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a08000/4a08500/4a08575v.jpg#h=806&w=1024",
+      "width": 1024,
+      "height": 806,
+      "r2_key": "1900/u-s-sub-treasury-federal-hall-wall-st-new-york.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/u-s-sub-treasury-federal-hall-wall-st-new-york.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/u-s-sub-treasury-federal-hall-wall-st-new-york.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/u-s-sub-treasury-federal-hall-wall-st-new-york.webp",
+      "status": "published",
+      "caption": "1900, New York City: the U.S. Sub-Treasury on Wall Street stands grandly columned, George Washington's statue watching over empty steps and a quiet street beneath towering early skyscrapers.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white photograph of the U.S. Sub-Treasury building (Federal Hall) on Wall Street, New York, in 1900, with classical columns, wide steps, and a statue of George Washington in front.",
+      "fetched_at": "2026-12-22T02:17:37.863211+00:00",
+      "list": "published",
+      "city": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5ohm2mcgb2h",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5ohm2mcgb2h",
+          "at": "2026-12-27T20:27:49.799758+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-3c94cd6c35",
       "source": "loc",
       "title": "[Five unidentified men], 11/24/22",
@@ -4943,45 +4982,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-3adb6627cc",
-      "source": "loc",
-      "title": "U.S. Sub-treasury [Federal Hall], Wall St., New York",
-      "year": 1900,
-      "year_end": null,
-      "location": "new york, new york (state), united states",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016808417/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a08000/4a08500/4a08575v.jpg#h=806&w=1024",
-      "width": 1024,
-      "height": 806,
-      "r2_key": "1900/u-s-sub-treasury-federal-hall-wall-st-new-york.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1900/u-s-sub-treasury-federal-hall-wall-st-new-york.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1900/u-s-sub-treasury-federal-hall-wall-st-new-york.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/u-s-sub-treasury-federal-hall-wall-st-new-york.webp",
-      "status": "published",
-      "caption": "1900, New York City: the U.S. Sub-Treasury on Wall Street stands grandly columned, George Washington's statue watching over empty steps and a quiet street beneath towering early skyscrapers.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white photograph of the U.S. Sub-Treasury building (Federal Hall) on Wall Street, New York, in 1900, with classical columns, wide steps, and a statue of George Washington in front.",
-      "fetched_at": "2026-12-22T02:17:37.863211+00:00",
-      "list": "published",
-      "city": "New York",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.7127281,
-      "lng": -74.0060152,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5ohm2mcgb2h",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5ohm2mcgb2h",
-          "at": "2026-12-27T20:27:49.799758+00:00",
           "error": null
         }
       }
