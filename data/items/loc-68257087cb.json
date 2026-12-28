@@ -1,0 +1,23 @@
+{
+  "id": "loc-68257087cb",
+  "source": "loc",
+  "title": "[Untitled]",
+  "year": 1935,
+  "year_end": null,
+  "location": "united states",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2017768933/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c51000/8c51700/8c51777v.jpg#h=1024&w=763",
+  "width": 763,
+  "height": 1024,
+  "r2_key": "1935/untitled.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
+  "status": "candidate",
+  "caption": null,
+  "alt_text": null,
+  "fetched_at": "2026-12-28T02:18:17.771953+00:00",
+  "list": "candidates"
+}

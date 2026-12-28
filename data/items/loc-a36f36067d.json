@@ -1,0 +1,23 @@
+{
+  "id": "loc-a36f36067d",
+  "source": "loc",
+  "title": "Edward Stevens Collection",
+  "year": 1941,
+  "year_end": null,
+  "location": "alabama, european theater",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/afc2001001.03712/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:vhp:0037:003712:ph0001001/full/pct:100/0/default.jpg#h=1601&w=2308",
+  "width": 2308,
+  "height": 1601,
+  "r2_key": "1941/edward-stevens-collection.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1941/edward-stevens-collection.jpg",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1941/edward-stevens-collection.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1941/edward-stevens-collection.webp",
+  "status": "candidate",
+  "caption": null,
+  "alt_text": null,
+  "fetched_at": "2026-12-28T02:18:19.931127+00:00",
+  "list": "candidates"
+}
