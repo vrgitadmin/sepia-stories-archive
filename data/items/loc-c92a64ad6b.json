@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/marie-of-roumania-queen.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/marie-of-roumania-queen.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/marie-of-roumania-queen.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Crowned in pearls: Queen Marie of Romania poses regally on a curved staircase, jeweled headband gleaming, a feathery fan trailing at her gown. 1905.",
   "alt_text": "A woman in an ornate gown with a jeweled headband stands on a carpeted curved staircase, holding a large feather fan.",
   "fetched_at": "2026-12-23T02:17:46.859170+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5qdjhvziy2h",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5qdjhvziy2h",
+      "at": "2026-12-28T14:20:07.927924+00:00",
+      "error": null
+    }
+  }
 }
