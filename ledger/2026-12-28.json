@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T08:23:54.768893+00:00",
+  "generated_at": "2026-12-28T14:20:25.762541+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 26,
-    "published": 84
+    "candidates": 28,
+    "captioned": 25,
+    "published": 85
   },
   "items": [
     {
@@ -2789,6 +2789,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5is4lprgy2d",
           "at": "2026-12-25T14:20:03.627970+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2137554202222027054",
+          "url": "https://x.com/SepiaStoriesHQ/status/2137554202222027054",
+          "at": "2026-12-28T14:20:10.541971+00:00",
+          "error": null
         }
       }
     },
@@ -3033,6 +3040,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "loc-c92a64ad6b",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "MARIE OF ROUMANIA, QUEEN",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016862480/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/marie-of-roumania-queen.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/marie-of-roumania-queen.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/marie-of-roumania-queen.webp",
+      "caption": "Crowned in pearls: Queen Marie of Romania poses regally on a curved staircase, jeweled headband gleaming, a feathery fan trailing at her gown. 1905.",
+      "alt_text": "A woman in an ornate gown with a jeweled headband stands on a carpeted curved staircase, holding a large feather fan.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5qdjhvziy2h",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5qdjhvziy2h",
+          "at": "2026-12-28T14:20:07.927924+00:00",
+          "error": null
         }
       }
     },
@@ -4297,31 +4337,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1875/trademark-registration-by-b-bates-for-tonic-beer.webp",
       "caption": "1875: Benjamin Bates signed trademark No. 2,859, claiming \"Tonic Beer\" in bold block letters. Two witnesses added their looping signatures, and it was registered Aug. 31.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "An aged, cream-colored trademark registration document reading \"Trade-Mark. B. Bates. Beer. No. 2,859. Registered Aug. 31, 1875\" with \"TONIC BEER\" printed in large type at the center. Handwritten signatures of two witnesses and the proprietor, Benjamin Bates, appear near the bottom, along with pencil and ink notations.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-c92a64ad6b",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "MARIE OF ROUMANIA, QUEEN",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016862480/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/marie-of-roumania-queen.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/marie-of-roumania-queen.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/marie-of-roumania-queen.webp",
-      "caption": "Crowned in pearls: Queen Marie of Romania poses regally on a curved staircase, jeweled headband gleaming, a feathery fan trailing at her gown. 1905.",
-      "alt_text": "A woman in an ornate gown with a jeweled headband stands on a carpeted curved staircase, holding a large feather fan.",
       "status": "captioned",
       "channels": null
     },
