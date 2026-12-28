@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1938/decorating-part-of-float-national-rice-festival-.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1938/decorating-part-of-float-national-rice-festival-.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1938/decorating-part-of-float-national-rice-festival-.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1938, Crowley, Louisiana: two young women in matching floral-trimmed dresses help drape fabric on a parade float as a man steadies the cloth—all hands on deck for the National Rice Festival.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "Two women and a man decorate a parade float with a strip of textured fabric; one woman stands on a raised platform measuring the material.",
   "fetched_at": "2026-12-24T02:17:59.710512+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Crowley",
   "country": "United States",
   "country_code": "US",
   "lat": 38.3394806,
   "lng": -103.8263042,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5qy2x7gsz2a",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5qy2x7gsz2a",
+      "at": "2026-12-28T20:27:48.997202+00:00",
+      "error": null
+    }
+  }
 }
