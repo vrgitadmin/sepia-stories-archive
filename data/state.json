@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T03:12:26.110937+00:00",
+  "updated_at": "2026-12-28T08:23:39.600125+00:00",
   "candidates": [
     {
       "id": "commons-01499c5d9a",
@@ -857,36 +857,6 @@
       "lng": -100.445882,
       "geo_precision": "country",
       "is_photo": false
-    },
-    {
-      "id": "loc-cecaaae6a0",
-      "source": "loc",
-      "title": "[Untitled]",
-      "year": 1935,
-      "year_end": null,
-      "location": "united states",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017781476/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b20000/8b20500/8b20525v.jpg#h=777&w=1024",
-      "width": 1024,
-      "height": 777,
-      "r2_key": "1935/untitled.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
-      "status": "captioned",
-      "caption": "1935, United States: draft horse harnesses with rings and buckles hang in tidy rows in a stable or tack room, leather straps dangling below, ready for a day's work in the fields.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A black-and-white photograph of numerous horse harness collars with metal rings and hanging leather straps lined up in a row inside a barn.",
-      "fetched_at": "2026-12-23T02:17:45.666406+00:00",
-      "list": "candidates",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "is_photo": true
     },
     {
       "id": "loc-ea20e07f8e",
@@ -4599,6 +4569,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5i676ite323",
           "at": "2026-12-25T08:23:35.529653+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2137464482133872884",
+          "url": "https://x.com/SepiaStoriesHQ/status/2137464482133872884",
+          "at": "2026-12-28T08:23:39.572526+00:00",
+          "error": null
         }
       }
     },
@@ -5052,6 +5029,45 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-cecaaae6a0",
+      "source": "loc",
+      "title": "[Untitled]",
+      "year": 1935,
+      "year_end": null,
+      "location": "united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017781476/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b20000/8b20500/8b20525v.jpg#h=777&w=1024",
+      "width": 1024,
+      "height": 777,
+      "r2_key": "1935/untitled.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
+      "status": "published",
+      "caption": "1935, United States: draft horse harnesses with rings and buckles hang in tidy rows in a stable or tack room, leather straps dangling below, ready for a day's work in the fields.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A black-and-white photograph of numerous horse harness collars with metal rings and hanging leather straps lined up in a row inside a barn.",
+      "fetched_at": "2026-12-23T02:17:45.666406+00:00",
+      "list": "published",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5pplynpxd23",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5pplynpxd23",
+          "at": "2026-12-28T08:23:37.420502+00:00",
           "error": null
         }
       }
