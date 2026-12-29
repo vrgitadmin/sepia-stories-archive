@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/burch-t-g-honorable.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/burch-t-g-honorable.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/burch-t-g-honorable.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "1905: The Honorable T.G. Burch poses for a formal studio portrait, rolling a document between his fingers as he sits against a draped curtain backdrop. Source: Library of Congress, Prints & Photographs Division",
   "alt_text": "Black-and-white studio portrait of a middle-aged balding man in a dark three-piece suit and tie, seated against a curtain, holding a rolled paper in his hands.",
   "fetched_at": "2026-12-24T02:18:00.814940+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "",
   "country_code": "",
   "lat": null,
   "lng": null,
   "geo_precision": null,
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5sbe47xw72a",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5sbe47xw72a",
+      "at": "2026-12-29T08:46:39.613539+00:00",
+      "error": null
+    }
+  }
 }
