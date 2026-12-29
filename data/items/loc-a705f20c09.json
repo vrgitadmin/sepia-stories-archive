@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "A neatly made wooden single bed, 1935, United States — a spare frame and crisp white linens photographed against a bare wall, likely showcasing simple Depression-era furniture design.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "A black-and-white photograph of a plain wooden single bed with white bedding, standing against a light wall on a bare floor.",
   "fetched_at": "2026-12-25T02:18:21.422341+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "",
   "country": "United States",
   "country_code": "US",
   "lat": 39.7837304,
   "lng": -100.445882,
   "geo_precision": "country",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5stydnw5b2n",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5stydnw5b2n",
+      "at": "2026-12-29T14:20:05.485809+00:00",
+      "error": null
+    }
+  }
 }
