@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T08:46:41.718985+00:00",
+  "updated_at": "2026-12-29T08:46:56.977296+00:00",
   "candidates": [
     {
       "id": "commons-01499c5d9a",
@@ -2943,6 +2943,45 @@
       "is_photo": true
     },
     {
+      "id": "loc-421a49ce88",
+      "source": "loc",
+      "title": "BURCH, T.G. HONORABLE",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016862475/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/21400/21430v.jpg#h=1024&w=814",
+      "width": 814,
+      "height": 1024,
+      "r2_key": "1905/burch-t-g-honorable.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/burch-t-g-honorable.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/burch-t-g-honorable.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/burch-t-g-honorable.webp",
+      "status": "published",
+      "caption": "1905: The Honorable T.G. Burch poses for a formal studio portrait, rolling a document between his fingers as he sits against a draped curtain backdrop. Source: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white studio portrait of a middle-aged balding man in a dark three-piece suit and tie, seated against a curtain, holding a rolled paper in his hands.",
+      "fetched_at": "2026-12-24T02:18:00.814940+00:00",
+      "list": "published",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5sbe47xw72a",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5sbe47xw72a",
+          "at": "2026-12-29T08:46:39.613539+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-43e38132e6",
       "source": "loc",
       "title": "Post Ofc. Clerks, calisthenics",
@@ -5146,45 +5185,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "loc-421a49ce88",
-      "source": "loc",
-      "title": "BURCH, T.G. HONORABLE",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016862475/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/21400/21430v.jpg#h=1024&w=814",
-      "width": 814,
-      "height": 1024,
-      "r2_key": "1905/burch-t-g-honorable.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/burch-t-g-honorable.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/burch-t-g-honorable.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/burch-t-g-honorable.webp",
-      "status": "published",
-      "caption": "1905: The Honorable T.G. Burch poses for a formal studio portrait, rolling a document between his fingers as he sits against a draped curtain backdrop. Source: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of a middle-aged balding man in a dark three-piece suit and tie, seated against a curtain, holding a rolled paper in his hands.",
-      "fetched_at": "2026-12-24T02:18:00.814940+00:00",
-      "list": "published",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5sbe47xw72a",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5sbe47xw72a",
-          "at": "2026-12-29T08:46:39.613539+00:00",
           "error": null
         }
       }

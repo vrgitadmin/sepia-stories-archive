@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T03:10:58.802776+00:00",
+  "generated_at": "2026-12-29T08:46:56.910558+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 24,
-    "published": 86
+    "candidates": 29,
+    "captioned": 23,
+    "published": 87
   },
   "items": [
     {
@@ -1792,6 +1792,39 @@
       }
     },
     {
+      "id": "loc-421a49ce88",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "BURCH, T.G. HONORABLE",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "city": "",
+      "country": "",
+      "country_code": "",
+      "lat": null,
+      "lng": null,
+      "geo_precision": null,
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016862475/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/burch-t-g-honorable.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/burch-t-g-honorable.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/burch-t-g-honorable.webp",
+      "caption": "1905: The Honorable T.G. Burch poses for a formal studio portrait, rolling a document between his fingers as he sits against a draped curtain backdrop. Source: Library of Congress, Prints & Photographs Division",
+      "alt_text": "Black-and-white studio portrait of a middle-aged balding man in a dark three-piece suit and tie, seated against a curtain, holding a rolled paper in his hands.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5sbe47xw72a",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5sbe47xw72a",
+          "at": "2026-12-29T08:46:39.613539+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-43e38132e6",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/loc-43e38132e6.jpg",
       "is_photo": true,
@@ -3379,6 +3412,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5konzmbek2n",
           "at": "2026-12-26T08:23:33.116250+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2137832666930217067",
+          "url": "https://x.com/SepiaStoriesHQ/status/2137832666930217067",
+          "at": "2026-12-29T08:46:41.692868+00:00",
+          "error": null
         }
       }
     },
@@ -4000,31 +4040,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1900/alexander-hamilton.webp",
       "caption": "1900: A Detroit Publishing Co. reproduction of John Trumbull's portrait of Alexander Hamilton, held by Yale School of Fine Arts. The canvas weave shows around his lace cravat.\nSource: Library of Congress, Prints & Photographs Division",
       "alt_text": "Black-and-white reproduction of a painted portrait of Alexander Hamilton, shown from the chest up with powdered hair, a ruffled white cravat, and a buttoned coat, gazing upward to the left. Labels read 'Colonel John Trumbull' at top and 'Alexander Hamilton' and 'Yale School of Fine Arts' at bottom.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "loc-421a49ce88",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "BURCH, T.G. HONORABLE",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "city": "",
-      "country": "",
-      "country_code": "",
-      "lat": null,
-      "lng": null,
-      "geo_precision": null,
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016862475/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/burch-t-g-honorable.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/burch-t-g-honorable.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/burch-t-g-honorable.webp",
-      "caption": "1905: The Honorable T.G. Burch poses for a formal studio portrait, rolling a document between his fingers as he sits against a draped curtain backdrop. Source: Library of Congress, Prints & Photographs Division",
-      "alt_text": "Black-and-white studio portrait of a middle-aged balding man in a dark three-piece suit and tie, seated against a curtain, holding a rolled paper in his hands.",
       "status": "captioned",
       "channels": null
     },
