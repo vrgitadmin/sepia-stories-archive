@@ -15,16 +15,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/no-caption.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/no-caption.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/no-caption.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Washington, D.C., 1940: hand raised and glass of water at his fingertips, a witness in a pinstriped three-piece suit takes the oath before a congressional hearing, papers stacked on the table before him.\nSource: Library of Congress, Prints & Photographs Division",
   "alt_text": "A man in glasses and a three-piece suit stands with his right hand raised, taking an oath at a witness table covered with papers and books, in a dim hearing room.",
   "fetched_at": "2026-12-25T02:18:22.476631+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Washington",
   "country": "United States",
   "country_code": "US",
   "lat": 38.8950982,
   "lng": -77.0363849,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5tijwxmp423",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5tijwxmp423",
+      "at": "2026-12-29T20:27:51.327922+00:00",
+      "error": null
+    }
+  }
 }

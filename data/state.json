@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T14:20:23.195037+00:00",
+  "updated_at": "2026-12-29T20:27:53.599721+00:00",
   "candidates": [
     {
       "id": "commons-01499c5d9a",
@@ -806,36 +806,6 @@
       "alt_text": null,
       "fetched_at": "2026-12-28T02:18:21.173578+00:00",
       "list": "candidates"
-    },
-    {
-      "id": "loc-efc10c5c17",
-      "source": "loc",
-      "title": "No caption",
-      "year": 1940,
-      "year_end": null,
-      "location": "district of columbia, washington (d.c.), washington d.c., united states",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2016877343/",
-      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/28300/28397v.jpg#h=1024&w=811",
-      "width": 811,
-      "height": 1024,
-      "r2_key": "1940/no-caption.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/no-caption.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/no-caption.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/no-caption.webp",
-      "status": "captioned",
-      "caption": "Washington, D.C., 1940: hand raised and glass of water at his fingertips, a witness in a pinstriped three-piece suit takes the oath before a congressional hearing, papers stacked on the table before him.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A man in glasses and a three-piece suit stands with his right hand raised, taking an oath at a witness table covered with papers and books, in a dim hearing room.",
-      "fetched_at": "2026-12-25T02:18:22.476631+00:00",
-      "list": "candidates",
-      "city": "Washington",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 38.8950982,
-      "lng": -77.0363849,
-      "geo_precision": "city",
-      "is_photo": true
     },
     {
       "id": "loc-f3dcbb49cb",
@@ -4957,6 +4927,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5lx5i35ku2h",
           "at": "2026-12-26T20:28:01.321522+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2138009129235214722",
+          "url": "https://x.com/SepiaStoriesHQ/status/2138009129235214722",
+          "at": "2026-12-29T20:27:53.567823+00:00",
+          "error": null
         }
       }
     },
@@ -5201,6 +5178,45 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "loc-efc10c5c17",
+      "source": "loc",
+      "title": "No caption",
+      "year": 1940,
+      "year_end": null,
+      "location": "district of columbia, washington (d.c.), washington d.c., united states",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2016877343/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/28300/28397v.jpg#h=1024&w=811",
+      "width": 811,
+      "height": 1024,
+      "r2_key": "1940/no-caption.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1940/no-caption.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1940/no-caption.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1940/no-caption.webp",
+      "status": "published",
+      "caption": "Washington, D.C., 1940: hand raised and glass of water at his fingertips, a witness in a pinstriped three-piece suit takes the oath before a congressional hearing, papers stacked on the table before him.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A man in glasses and a three-piece suit stands with his right hand raised, taking an oath at a witness table covered with papers and books, in a dim hearing room.",
+      "fetched_at": "2026-12-25T02:18:22.476631+00:00",
+      "list": "published",
+      "city": "Washington",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5tijwxmp423",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5tijwxmp423",
+          "at": "2026-12-29T20:27:51.327922+00:00",
           "error": null
         }
       }
