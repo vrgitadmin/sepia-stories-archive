@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T08:46:56.910558+00:00",
+  "generated_at": "2026-12-29T14:20:23.130590+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 23,
-    "published": 87
+    "candidates": 28,
+    "captioned": 22,
+    "published": 88
   },
   "items": [
     {
@@ -2873,6 +2873,39 @@
       }
     },
     {
+      "id": "loc-a705f20c09",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "[Untitled]",
+      "year": 1935,
+      "year_end": null,
+      "location": "united states",
+      "city": "",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "geo_precision": "country",
+      "source_name": "Library of Congress, Prints & Photographs Division",
+      "license": "Public domain",
+      "source_url": "https://www.loc.gov/item/2017768956/",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
+      "caption": "A neatly made wooden single bed, 1935, United States — a spare frame and crisp white linens photographed against a bare wall, likely showcasing simple Depression-era furniture design.\nSource: Library of Congress, Prints & Photographs Division",
+      "alt_text": "A black-and-white photograph of a plain wooden single bed with white bedding, standing against a light wall on a bare floor.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5stydnw5b2n",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5stydnw5b2n",
+          "at": "2026-12-29T14:20:05.485809+00:00",
+          "error": null
+        }
+      }
+    },
+    {
       "id": "loc-adbf645111",
       "restored_url": null,
       "is_photo": true,
@@ -2901,6 +2934,13 @@
           "post_id": "3n5lclin43o23",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5lclin43o23",
           "at": "2026-12-26T14:20:03.019640+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2137916579270873261",
+          "url": "https://x.com/SepiaStoriesHQ/status/2137916579270873261",
+          "at": "2026-12-29T14:20:07.939946+00:00",
           "error": null
         }
       }
@@ -4343,31 +4383,6 @@
       "caption": null,
       "alt_text": null,
       "status": "candidate",
-      "channels": null
-    },
-    {
-      "id": "loc-a705f20c09",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "[Untitled]",
-      "year": 1935,
-      "year_end": null,
-      "location": "united states",
-      "city": "",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 39.7837304,
-      "lng": -100.445882,
-      "geo_precision": "country",
-      "source_name": "Library of Congress, Prints & Photographs Division",
-      "license": "Public domain",
-      "source_url": "https://www.loc.gov/item/2017768956/",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1935/untitled.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1935/untitled.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1935/untitled.webp",
-      "caption": "A neatly made wooden single bed, 1935, United States — a spare frame and crisp white linens photographed against a bare wall, likely showcasing simple Depression-era furniture design.\nSource: Library of Congress, Prints & Photographs Division",
-      "alt_text": "A black-and-white photograph of a plain wooden single bed with white bedding, standing against a light wall on a bare floor.",
-      "status": "captioned",
       "channels": null
     },
     {
