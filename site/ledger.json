@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T03:11:38.254940+00:00",
+  "generated_at": "2026-12-30T08:23:54.044976+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 21,
-    "published": 89
+    "candidates": 29,
+    "captioned": 20,
+    "published": 90
   },
   "items": [
     {
@@ -899,6 +899,39 @@
           "post_id": "2136377311020663041",
           "url": "https://x.com/SepiaStoriesHQ/status/2136377311020663041",
           "at": "2026-12-25T08:23:37.820041+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "commons-f70bbce472",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Exterior view of the Nadeau Hotel on Spring Street and First Street, Los Angeles, ca.1905 (CHS-5290A)",
+      "year": 1905,
+      "year_end": 1905,
+      "location": "",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 34.0536923,
+      "lng": -118.2427676,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street,_Los_Angeles,_ca.1905_(CHS-5290A).jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
+      "caption": "ca. 1905: Los Angeles' grand Nadeau Hotel stands at Spring and First, its rooftop sign towering over streetcar tracks below while pedestrians and horse carts crowd the corner storefronts.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photograph of the four-story Nadeau Hotel on a street corner in Los Angeles, with arched windows, striped awnings over ground-floor shops, streetcar tracks, overhead wires, and people and horse-drawn carts on the sidewalk.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5uqjsh7cs2k",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5uqjsh7cs2k",
+          "at": "2026-12-30T08:23:36.361623+00:00",
           "error": null
         }
       }
@@ -3729,6 +3762,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5n74u342h2x",
           "at": "2026-12-27T08:23:30.060228+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2138189254404477374",
+          "url": "https://x.com/SepiaStoriesHQ/status/2138189254404477374",
+          "at": "2026-12-30T08:23:38.824586+00:00",
+          "error": null
         }
       }
     },
@@ -4020,31 +4060,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/first-congregational-church-on-hope-street-ca-19.webp",
       "caption": "Los Angeles, ca. 1905: First Congregational Church rises in Gothic splendor on Hope Street, its towering spired bell tower and grand stained-glass window greeting worshippers beneath the palm trees.",
       "alt_text": "Black-and-white photograph of the Gothic Revival First Congregational Church on Hope Street, featuring a tall crenellated bell tower, large arched stained-glass window, and palm trees along the street.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "commons-f70bbce472",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Exterior view of the Nadeau Hotel on Spring Street and First Street, Los Angeles, ca.1905 (CHS-5290A)",
-      "year": 1905,
-      "year_end": 1905,
-      "location": "",
-      "city": "Los Angeles",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 34.0536923,
-      "lng": -118.2427676,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street,_Los_Angeles,_ca.1905_(CHS-5290A).jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
-      "caption": "ca. 1905: Los Angeles' grand Nadeau Hotel stands at Spring and First, its rooftop sign towering over streetcar tracks below while pedestrians and horse carts crowd the corner storefronts.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photograph of the four-story Nadeau Hotel on a street corner in Los Angeles, with arched windows, striped awnings over ground-floor shops, streetcar tracks, overhead wires, and people and horse-drawn carts on the sidewalk.",
       "status": "captioned",
       "channels": null
     },

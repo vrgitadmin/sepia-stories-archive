@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T08:23:38.852548+00:00",
+  "updated_at": "2026-12-30T08:23:54.114354+00:00",
   "candidates": [
     {
       "id": "commons-01499c5d9a",
@@ -1890,6 +1890,46 @@
           "post_id": "2136377311020663041",
           "url": "https://x.com/SepiaStoriesHQ/status/2136377311020663041",
           "at": "2026-12-25T08:23:37.820041+00:00",
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "commons-f70bbce472",
+      "source": "commons",
+      "title": "Exterior view of the Nadeau Hotel on Spring Street and First Street, Los Angeles, ca.1905 (CHS-5290A)",
+      "year": 1905,
+      "year_end": 1905,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street,_Los_Angeles,_ca.1905_(CHS-5290A).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street%2C_Los_Angeles%2C_ca.1905_%28CHS-5290A%29.jpg/1920px-Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street%2C_Los_Angeles%2C_ca.1905_%28CHS-5290A%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street%2C_Los_Angeles%2C_ca.1905_%28CHS-5290A%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000,
+      "height": 2388,
+      "r2_key": "1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
+      "status": "published",
+      "caption": "ca. 1905: Los Angeles' grand Nadeau Hotel stands at Spring and First, its rooftop sign towering over streetcar tracks below while pedestrians and horse carts crowd the corner storefronts.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photograph of the four-story Nadeau Hotel on a street corner in Los Angeles, with arched windows, striped awnings over ground-floor shops, streetcar tracks, overhead wires, and people and horse-drawn carts on the sidewalk.",
+      "fetched_at": "2026-12-27T02:18:37.242158+00:00",
+      "list": "published",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 34.0536923,
+      "lng": -118.2427676,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5uqjsh7cs2k",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5uqjsh7cs2k",
+          "at": "2026-12-30T08:23:36.361623+00:00",
           "error": null
         }
       }
@@ -5265,46 +5305,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "commons-f70bbce472",
-      "source": "commons",
-      "title": "Exterior view of the Nadeau Hotel on Spring Street and First Street, Los Angeles, ca.1905 (CHS-5290A)",
-      "year": 1905,
-      "year_end": 1905,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street,_Los_Angeles,_ca.1905_(CHS-5290A).jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street%2C_Los_Angeles%2C_ca.1905_%28CHS-5290A%29.jpg/1920px-Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street%2C_Los_Angeles%2C_ca.1905_%28CHS-5290A%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Exterior_view_of_the_Nadeau_Hotel_on_Spring_Street_and_First_Street%2C_Los_Angeles%2C_ca.1905_%28CHS-5290A%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3000,
-      "height": 2388,
-      "r2_key": "1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/exterior-view-of-the-nadeau-hotel-on-spring-stre.webp",
-      "status": "published",
-      "caption": "ca. 1905: Los Angeles' grand Nadeau Hotel stands at Spring and First, its rooftop sign towering over streetcar tracks below while pedestrians and horse carts crowd the corner storefronts.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photograph of the four-story Nadeau Hotel on a street corner in Los Angeles, with arched windows, striped awnings over ground-floor shops, streetcar tracks, overhead wires, and people and horse-drawn carts on the sidewalk.",
-      "fetched_at": "2026-12-27T02:18:37.242158+00:00",
-      "list": "published",
-      "city": "Los Angeles",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 34.0536923,
-      "lng": -118.2427676,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5uqjsh7cs2k",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5uqjsh7cs2k",
-          "at": "2026-12-30T08:23:36.361623+00:00",
           "error": null
         }
       }
