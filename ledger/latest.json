@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T08:23:54.044976+00:00",
+  "generated_at": "2026-12-30T14:20:23.326725+00:00",
   "counts": {
-    "candidates": 29,
-    "captioned": 20,
-    "published": 90
+    "candidates": 28,
+    "captioned": 19,
+    "published": 91
   },
   "items": [
     {
@@ -860,6 +860,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "commons-e0f78fde6e",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "First Congregational Church on Hope Street, ca.1905 (CHS-1777)",
+      "year": 1905,
+      "year_end": 1905,
+      "location": "",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 34.0536923,
+      "lng": -118.2427676,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:First_Congregational_Church_on_Hope_Street,_ca.1905_(CHS-1777).jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/first-congregational-church-on-hope-street-ca-19.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/first-congregational-church-on-hope-street-ca-19.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/first-congregational-church-on-hope-street-ca-19.webp",
+      "caption": "Los Angeles, ca. 1905: First Congregational Church rises in Gothic splendor on Hope Street, its towering spired bell tower and grand stained-glass window greeting worshippers beneath the palm trees.",
+      "alt_text": "Black-and-white photograph of the Gothic Revival First Congregational Church on Hope Street, featuring a tall crenellated bell tower, large arched stained-glass window, and palm trees along the street.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5vehb2i5e2m",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5vehb2i5e2m",
+          "at": "2026-12-30T14:20:05.841562+00:00",
+          "error": null
         }
       }
     },
@@ -3565,6 +3598,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5nt2guusg2k",
           "at": "2026-12-27T14:20:03.894097+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2138278967476138033",
+          "url": "https://x.com/SepiaStoriesHQ/status/2138278967476138033",
+          "at": "2026-12-30T14:20:08.054773+00:00",
+          "error": null
         }
       }
     },
@@ -4035,31 +4075,6 @@
       "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/hastings-street-at-cambie-street-in-vancouver-bc.webp",
       "caption": "Vancouver, 1905: a mother and child watch a streetcar roll past the brick Arcade Building at Hastings and Cambie, while a horse-drawn wagon clips along the muddy, rutted street.",
       "alt_text": "Black-and-white photo of Hastings and Cambie Streets in Vancouver in 1905, showing brick buildings, a streetcar, a horse-drawn wagon, and a woman with a child in the foreground.",
-      "status": "captioned",
-      "channels": null
-    },
-    {
-      "id": "commons-e0f78fde6e",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "First Congregational Church on Hope Street, ca.1905 (CHS-1777)",
-      "year": 1905,
-      "year_end": 1905,
-      "location": "",
-      "city": "Los Angeles",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 34.0536923,
-      "lng": -118.2427676,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:First_Congregational_Church_on_Hope_Street,_ca.1905_(CHS-1777).jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/first-congregational-church-on-hope-street-ca-19.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/first-congregational-church-on-hope-street-ca-19.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/first-congregational-church-on-hope-street-ca-19.webp",
-      "caption": "Los Angeles, ca. 1905: First Congregational Church rises in Gothic splendor on Hope Street, its towering spired bell tower and grand stained-glass window greeting worshippers beneath the palm trees.",
-      "alt_text": "Black-and-white photograph of the Gothic Revival First Congregational Church on Hope Street, featuring a tall crenellated bell tower, large arched stained-glass window, and palm trees along the street.",
       "status": "captioned",
       "channels": null
     },
