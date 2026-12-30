@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T20:27:52.881183+00:00",
+  "updated_at": "2026-12-30T20:28:08.109903+00:00",
   "candidates": [
     {
       "id": "commons-01499c5d9a",
@@ -1726,6 +1726,46 @@
       "list": "published",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-ccb69b5525.jpg",
       "is_photo": true
+    },
+    {
+      "id": "commons-defb1a96d9",
+      "source": "commons",
+      "title": "Hastings street at Cambie street in Vancouver, BC, in 1905",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hastings_street_at_Cambie_street_in_Vancouver,_BC,_in_1905.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hastings_street_at_Cambie_street_in_Vancouver%2C_BC%2C_in_1905.jpg/1920px-Hastings_street_at_Cambie_street_in_Vancouver%2C_BC%2C_in_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hastings_street_at_Cambie_street_in_Vancouver%2C_BC%2C_in_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1430,
+      "r2_key": "1905/hastings-street-at-cambie-street-in-vancouver-bc.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/hastings-street-at-cambie-street-in-vancouver-bc.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/hastings-street-at-cambie-street-in-vancouver-bc.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/hastings-street-at-cambie-street-in-vancouver-bc.webp",
+      "status": "published",
+      "caption": "Vancouver, 1905: a mother and child watch a streetcar roll past the brick Arcade Building at Hastings and Cambie, while a horse-drawn wagon clips along the muddy, rutted street.",
+      "alt_text": "Black-and-white photo of Hastings and Cambie Streets in Vancouver in 1905, showing brick buildings, a streetcar, a horse-drawn wagon, and a woman with a child in the foreground.",
+      "fetched_at": "2026-12-27T02:18:40.285031+00:00",
+      "list": "published",
+      "city": "Vancouver",
+      "country": "Canada",
+      "country_code": "CA",
+      "lat": 49.2608724,
+      "lng": -123.113952,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5vyytozoo2a",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5vyytozoo2a",
+          "at": "2026-12-30T20:27:50.605288+00:00",
+          "error": null
+        }
+      }
     },
     {
       "id": "commons-e0c1fa4784",
@@ -5297,46 +5337,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "commons-defb1a96d9",
-      "source": "commons",
-      "title": "Hastings street at Cambie street in Vancouver, BC, in 1905",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hastings_street_at_Cambie_street_in_Vancouver,_BC,_in_1905.jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hastings_street_at_Cambie_street_in_Vancouver%2C_BC%2C_in_1905.jpg/1920px-Hastings_street_at_Cambie_street_in_Vancouver%2C_BC%2C_in_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hastings_street_at_Cambie_street_in_Vancouver%2C_BC%2C_in_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1920,
-      "height": 1430,
-      "r2_key": "1905/hastings-street-at-cambie-street-in-vancouver-bc.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/hastings-street-at-cambie-street-in-vancouver-bc.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/hastings-street-at-cambie-street-in-vancouver-bc.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/hastings-street-at-cambie-street-in-vancouver-bc.webp",
-      "status": "published",
-      "caption": "Vancouver, 1905: a mother and child watch a streetcar roll past the brick Arcade Building at Hastings and Cambie, while a horse-drawn wagon clips along the muddy, rutted street.",
-      "alt_text": "Black-and-white photo of Hastings and Cambie Streets in Vancouver in 1905, showing brick buildings, a streetcar, a horse-drawn wagon, and a woman with a child in the foreground.",
-      "fetched_at": "2026-12-27T02:18:40.285031+00:00",
-      "list": "published",
-      "city": "Vancouver",
-      "country": "Canada",
-      "country_code": "CA",
-      "lat": 49.2608724,
-      "lng": -123.113952,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5vyytozoo2a",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5vyytozoo2a",
-          "at": "2026-12-30T20:27:50.605288+00:00",
           "error": null
         }
       }
