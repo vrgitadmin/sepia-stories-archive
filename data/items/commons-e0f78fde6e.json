@@ -16,16 +16,25 @@
   "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/first-congregational-church-on-hope-street-ca-19.jpg",
   "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/first-congregational-church-on-hope-street-ca-19.webp",
   "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/first-congregational-church-on-hope-street-ca-19.webp",
-  "status": "captioned",
+  "status": "published",
   "caption": "Los Angeles, ca. 1905: First Congregational Church rises in Gothic splendor on Hope Street, its towering spired bell tower and grand stained-glass window greeting worshippers beneath the palm trees.",
   "alt_text": "Black-and-white photograph of the Gothic Revival First Congregational Church on Hope Street, featuring a tall crenellated bell tower, large arched stained-glass window, and palm trees along the street.",
   "fetched_at": "2026-12-27T02:18:38.914708+00:00",
-  "list": "candidates",
+  "list": "published",
   "city": "Los Angeles",
   "country": "United States",
   "country_code": "US",
   "lat": 34.0536923,
   "lng": -118.2427676,
   "geo_precision": "city",
-  "is_photo": true
+  "is_photo": true,
+  "channels": {
+    "bluesky": {
+      "status": "published",
+      "post_id": "3n5vehb2i5e2m",
+      "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5vehb2i5e2m",
+      "at": "2026-12-30T14:20:05.841562+00:00",
+      "error": null
+    }
+  }
 }
