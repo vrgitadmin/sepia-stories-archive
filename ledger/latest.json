@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T14:20:39.356187+00:00",
+  "generated_at": "2026-12-31T20:28:02.007994+00:00",
   "counts": {
-    "candidates": 28,
-    "captioned": 16,
-    "published": 94
+    "candidates": 27,
+    "captioned": 15,
+    "published": 95
   },
   "items": [
     {
@@ -195,6 +195,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "commons-393bf38aed",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Meridian Street Carhouse, March 1905",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meridian_Street_Carhouse,_March_1905.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/meridian-street-carhouse-march-1905.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/meridian-street-carhouse-march-1905.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/meridian-street-carhouse-march-1905.webp",
+      "caption": "March 1905: the old Meridian Street carhouse in East Boston, its track-worn cobbles still humming with streetcar traffic. A sign beside it advertises \"The Noddle\" — the old nickname for Noddle Island, as East Boston was once known.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photograph of a low wooden streetcar barn beside a dentist's office on a cobblestone street with embedded tracks, dated March 1905.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5yjhkvayi2t",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5yjhkvayi2t",
+          "at": "2026-12-31T20:27:44.246078+00:00",
+          "error": null
         }
       }
     },
@@ -1588,6 +1621,13 @@
           "post_id": "3n5qy2x7gsz2a",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5qy2x7gsz2a",
           "at": "2026-12-28T20:27:48.997202+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2138733876453294133",
+          "url": "https://x.com/SepiaStoriesHQ/status/2138733876453294133",
+          "at": "2026-12-31T20:27:46.780539+00:00",
           "error": null
         }
       }
@@ -4022,31 +4062,6 @@
           "error": null
         }
       }
-    },
-    {
-      "id": "commons-393bf38aed",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Meridian Street Carhouse, March 1905",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "city": "Boston",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 42.3588336,
-      "lng": -71.0578303,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Meridian_Street_Carhouse,_March_1905.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/meridian-street-carhouse-march-1905.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/meridian-street-carhouse-march-1905.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/meridian-street-carhouse-march-1905.webp",
-      "caption": "March 1905: the old Meridian Street carhouse in East Boston, its track-worn cobbles still humming with streetcar traffic. A sign beside it advertises \"The Noddle\" — the old nickname for Noddle Island, as East Boston was once known.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photograph of a low wooden streetcar barn beside a dentist's office on a cobblestone street with embedded tracks, dated March 1905.",
-      "status": "captioned",
-      "channels": null
     },
     {
       "id": "commons-60bc317a82",

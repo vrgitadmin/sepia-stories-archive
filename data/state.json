@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T20:27:46.827544+00:00",
+  "updated_at": "2026-12-31T20:28:02.099033+00:00",
   "candidates": [
     {
       "id": "commons-60bc317a82",
@@ -1005,6 +1005,46 @@
       "list": "published",
       "restored_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/restored/commons-2f1a6b8915.jpg",
       "is_photo": true
+    },
+    {
+      "id": "commons-393bf38aed",
+      "source": "commons",
+      "title": "Meridian Street Carhouse, March 1905",
+      "year": 1905,
+      "year_end": null,
+      "location": "",
+      "source_name": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meridian_Street_Carhouse,_March_1905.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Meridian_Street_Carhouse%2C_March_1905.jpg/1920px-Meridian_Street_Carhouse%2C_March_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Meridian_Street_Carhouse%2C_March_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000,
+      "height": 2464,
+      "r2_key": "1905/meridian-street-carhouse-march-1905.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/meridian-street-carhouse-march-1905.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/meridian-street-carhouse-march-1905.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/meridian-street-carhouse-march-1905.webp",
+      "status": "published",
+      "caption": "March 1905: the old Meridian Street carhouse in East Boston, its track-worn cobbles still humming with streetcar traffic. A sign beside it advertises \"The Noddle\" — the old nickname for Noddle Island, as East Boston was once known.\nSource: Wikimedia Commons",
+      "alt_text": "Black-and-white photograph of a low wooden streetcar barn beside a dentist's office on a cobblestone street with embedded tracks, dated March 1905.",
+      "fetched_at": "2026-12-27T02:18:45.639248+00:00",
+      "list": "published",
+      "city": "Boston",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 42.3588336,
+      "lng": -71.0578303,
+      "geo_precision": "city",
+      "is_photo": true,
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5yjhkvayi2t",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5yjhkvayi2t",
+          "at": "2026-12-31T20:27:44.246078+00:00",
+          "error": null
+        }
+      }
     },
     {
       "id": "commons-52b4fcb40f",
@@ -5414,46 +5454,6 @@
           "post_id": "2133298353542709322",
           "url": "https://x.com/SepiaStoriesHQ/status/2133298353542709322",
           "at": "2026-12-16T20:28:57.198577+00:00",
-          "error": null
-        }
-      }
-    },
-    {
-      "id": "commons-393bf38aed",
-      "source": "commons",
-      "title": "Meridian Street Carhouse, March 1905",
-      "year": 1905,
-      "year_end": null,
-      "location": "",
-      "source_name": "Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Meridian_Street_Carhouse,_March_1905.jpg",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Meridian_Street_Carhouse%2C_March_1905.jpg/1920px-Meridian_Street_Carhouse%2C_March_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_url_original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Meridian_Street_Carhouse%2C_March_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3000,
-      "height": 2464,
-      "r2_key": "1905/meridian-street-carhouse-march-1905.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/meridian-street-carhouse-march-1905.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/meridian-street-carhouse-march-1905.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/meridian-street-carhouse-march-1905.webp",
-      "status": "published",
-      "caption": "March 1905: the old Meridian Street carhouse in East Boston, its track-worn cobbles still humming with streetcar traffic. A sign beside it advertises \"The Noddle\" — the old nickname for Noddle Island, as East Boston was once known.\nSource: Wikimedia Commons",
-      "alt_text": "Black-and-white photograph of a low wooden streetcar barn beside a dentist's office on a cobblestone street with embedded tracks, dated March 1905.",
-      "fetched_at": "2026-12-27T02:18:45.639248+00:00",
-      "list": "published",
-      "city": "Boston",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 42.3588336,
-      "lng": -71.0578303,
-      "geo_precision": "city",
-      "is_photo": true,
-      "channels": {
-        "bluesky": {
-          "status": "published",
-          "post_id": "3n5yjhkvayi2t",
-          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5yjhkvayi2t",
-          "at": "2026-12-31T20:27:44.246078+00:00",
           "error": null
         }
       }
