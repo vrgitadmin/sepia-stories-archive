@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T03:13:15.121389+00:00",
+  "generated_at": "2026-12-31T08:24:06.727776+00:00",
   "counts": {
-    "candidates": 30,
-    "captioned": 18,
-    "published": 92
+    "candidates": 29,
+    "captioned": 17,
+    "published": 93
   },
   "items": [
     {
@@ -809,6 +809,39 @@
         "site": {
           "status": "listed",
           "url": null
+        }
+      }
+    },
+    {
+      "id": "commons-d7363f51e1",
+      "restored_url": null,
+      "is_photo": true,
+      "title": "Madison Square, 23rd Street & Broadway, NY City A",
+      "year": 1905,
+      "year_end": 1905,
+      "location": "",
+      "city": "New York City",
+      "country": "United States",
+      "country_code": "US",
+      "lat": 40.7127281,
+      "lng": -74.0060152,
+      "geo_precision": "city",
+      "source_name": "Wikimedia Commons",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Madison_Square,_23rd_Street_%26_Broadway,_NY_City_A.jpg",
+      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/madison-square-23rd-street-broadway-ny-city-a.jpg",
+      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/madison-square-23rd-street-broadway-ny-city-a.webp",
+      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/madison-square-23rd-street-broadway-ny-city-a.webp",
+      "caption": "New York City, 1905: horse wagons, early autos and strollers share the cobbled crossing at Madison Square, where 23rd Street meets Broadway. A giant 'PAIN SOAP' billboard looms on the building across the square.\nSource: Wikimedia Commons",
+      "alt_text": "Sepia postcard of Madison Square in New York City around 1905, showing horse-drawn wagons, early automobiles, and pedestrians at 23rd Street and Broadway, with large commercial buildings including a Paine Soap billboard.",
+      "status": "published",
+      "channels": {
+        "bluesky": {
+          "status": "published",
+          "post_id": "3n5xaz4bm4t2e",
+          "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5xaz4bm4t2e",
+          "at": "2026-12-31T08:23:49.290616+00:00",
+          "error": null
         }
       }
     },
@@ -3365,6 +3398,13 @@
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5pplynpxd23",
           "at": "2026-12-28T08:23:37.420502+00:00",
           "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2138551695986585637",
+          "url": "https://x.com/SepiaStoriesHQ/status/2138551695986585637",
+          "at": "2026-12-31T08:23:51.573633+00:00",
+          "error": null
         }
       }
     },
@@ -4066,31 +4106,6 @@
       "caption": null,
       "alt_text": null,
       "status": "candidate",
-      "channels": null
-    },
-    {
-      "id": "commons-d7363f51e1",
-      "restored_url": null,
-      "is_photo": true,
-      "title": "Madison Square, 23rd Street & Broadway, NY City A",
-      "year": 1905,
-      "year_end": 1905,
-      "location": "",
-      "city": "New York City",
-      "country": "United States",
-      "country_code": "US",
-      "lat": 40.7127281,
-      "lng": -74.0060152,
-      "geo_precision": "city",
-      "source_name": "Wikimedia Commons",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Madison_Square,_23rd_Street_%26_Broadway,_NY_City_A.jpg",
-      "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1905/madison-square-23rd-street-broadway-ny-city-a.jpg",
-      "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1905/madison-square-23rd-street-broadway-ny-city-a.webp",
-      "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1905/madison-square-23rd-street-broadway-ny-city-a.webp",
-      "caption": "New York City, 1905: horse wagons, early autos and strollers share the cobbled crossing at Madison Square, where 23rd Street meets Broadway. A giant 'PAIN SOAP' billboard looms on the building across the square.\nSource: Wikimedia Commons",
-      "alt_text": "Sepia postcard of Madison Square in New York City around 1905, showing horse-drawn wagons, early automobiles, and pedestrians at 23rd Street and Broadway, with large commercial buildings including a Paine Soap billboard.",
-      "status": "captioned",
       "channels": null
     },
     {
