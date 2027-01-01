@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T02:27:53.374409+00:00",
+  "updated_at": "2027-01-01T08:23:25.408270+00:00",
   "candidates": [
     {
       "id": "commons-60bc317a82",
@@ -3200,6 +3200,13 @@
           "post_id": "3n5sbe47xw72a",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5sbe47xw72a",
           "at": "2026-12-29T08:46:39.613539+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2138913974007521560",
+          "url": "https://x.com/SepiaStoriesHQ/status/2138913974007521560",
+          "at": "2027-01-01T08:23:25.389400+00:00",
           "error": null
         }
       }
