@@ -1,0 +1,23 @@
+{
+  "id": "loc-03acb6912b",
+  "source": "loc",
+  "title": "NO CAPTION",
+  "year": 1914,
+  "year_end": null,
+  "location": "",
+  "source_name": "Library of Congress, Prints & Photographs Division",
+  "license": "Public domain",
+  "source_url": "https://www.loc.gov/item/2016853656/",
+  "image_url": "https://tile.loc.gov/storage-services/service/pnp/hec/06300/06369v.jpg#h=744&w=1024",
+  "width": 1024,
+  "height": 744,
+  "r2_key": "1914/no-caption.jpg",
+  "r2_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/1914/no-caption.jpg",
+  "thumb_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/thumb/1914/no-caption.webp",
+  "display_url": "https://pub-2aec0995e9a3480ba042e5cff074e260.r2.dev/disp/1914/no-caption.webp",
+  "status": "candidate",
+  "caption": null,
+  "alt_text": null,
+  "fetched_at": "2027-01-01T02:17:52.725663+00:00",
+  "list": "candidates"
+}
