@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:28:18.828009+00:00",
+  "generated_at": "2027-01-02T08:23:42.656294+00:00",
   "counts": {
     "candidates": 30,
     "captioned": 15,
@@ -1097,6 +1097,13 @@
           "post_id": "3n5uqjsh7cs2k",
           "url": "https://bsky.app/profile/sepiastories.bsky.social/post/3n5uqjsh7cs2k",
           "at": "2026-12-30T08:23:36.361623+00:00",
+          "error": null
+        },
+        "x": {
+          "status": "published",
+          "post_id": "2139276370601709961",
+          "url": "https://x.com/SepiaStoriesHQ/status/2139276370601709961",
+          "at": "2027-01-02T08:23:27.502979+00:00",
           "error": null
         }
       }
